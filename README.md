@@ -2,13 +2,15 @@
 
 AI 安全知识图谱数据集。企业、开源项目、文章、标准与数据集，以及它们之间的标签关系。
 
-[AISec123](https://aisec123.github.io/) 是它的第一个消费方，但数据本身不绑定任何前端：
+[aisecwiki.github.io](https://aisecwiki.github.io/) 是它的第一个消费方，但数据本身不绑定任何前端：
 `entries.json` 是一个纯 JSON 文件，任何项目都可以直接拿去用。
+
+仓库已随组织更名迁至 `AISecWiki`（曾用名 AISecpedia、AISec123），旧 URL 由 GitHub 自动 301。
 
 ## 数据地址
 
 ```
-https://raw.githubusercontent.com/AISec123/AISecDB/main/entries.json
+https://raw.githubusercontent.com/AISecWiki/AISecDB/main/entries.json
 ```
 
 `raw.githubusercontent.com` 带 `access-control-allow-origin: *`，可以直接在浏览器里 fetch。
@@ -62,18 +64,18 @@ schema.json     JSON Schema（draft-07），字段定义与约束
 - 文章只收技术拆解、威胁分析和行业报告，不收新闻稿和软文。
 - 收录与任何商业展示位无关。
 
-漏了或写错了，[开 issue](https://github.com/AISec123/AISecDB/issues/new) 或直接提 PR。
+漏了或写错了，[开 issue](https://github.com/AISecWiki/AISecDB/issues/new) 或直接提 PR。
 
 ## 消费
 
 ```bash
-curl -s https://raw.githubusercontent.com/AISec123/AISecDB/main/entries.json | jq '.entries | length'
+curl -s https://raw.githubusercontent.com/AISecWiki/AISecDB/main/entries.json | jq '.entries | length'
 ```
 
 按标签找关联实体（这才是「图谱」的部分）：
 
 ```bash
-curl -s https://raw.githubusercontent.com/AISec123/AISecDB/main/entries.json \
+curl -s https://raw.githubusercontent.com/AISecWiki/AISecDB/main/entries.json \
   | jq -r '.entries[] | select(.tags | index("MCP")) | .name'
 ```
 
@@ -85,18 +87,18 @@ curl -s https://raw.githubusercontent.com/AISec123/AISecDB/main/entries.json \
 - 可以复制、分发、修改，**限非商业用途**
 - 必须署名并附许可链接，说明改过没有
 - 衍生数据必须沿用同一许可，不能改宽松
-- 商业使用需另行授权，[开 issue](https://github.com/AISec123/AISecDB/issues/new) 联系
+- 商业使用需另行授权，[开 issue](https://github.com/AISecWiki/AISecDB/issues/new) 联系
 
 **`schema.json`** 采用 MIT —— 它描述的是格式，不是内容，随便用。
 
 引用格式：
 
-> AISec123. AISecDB: AI 安全知识图谱数据集. 2026. https://github.com/AISec123/AISecDB
+> AISecWiki. AISecDB: AI 安全知识图谱数据集. 2026. https://github.com/AISecWiki/AISecDB
 
 注意这不是 CC0 / CC BY 那种开放许可：商用要授权，所以部分只收开放许可的数据聚合站不会收录。
 各公司的名称、产品名与 logo 归其所有者，不在本许可范围内。全文见 [LICENSE](LICENSE)。
 
 ## 相关
 
-- [aisec123.github.io](https://aisec123.github.io/) —— 基于本数据集的站点
-- [Scanners-Box](https://github.com/We5ter/Scanners-Box) —— 每日推荐专栏
+- [aisecwiki.github.io](https://aisecwiki.github.io/) —— 基于本数据集构建的站点
+- [AISecWiki/aisecwiki.github.io](https://github.com/AISecWiki/aisecwiki.github.io) —— 站点源码
