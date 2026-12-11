@@ -2,7 +2,7 @@
   "$schema": "./schema.json",
   "name": "AISecDB",
   "description": "AI 安全知识图谱数据集：企业、开源项目、文章与专栏、标准与数据集，以及它们之间的标签关系。",
-  "updated": "2026-10-21",
+  "updated": "2026-12-11",
   "sections": [
     {
       "key": "companies",
@@ -260,6 +260,330 @@
       "desc": "GenAI 红队 + 运行时防护一体，从上线前评测到上线后拦截。",
       "desc_en": "GenAI red teaming and runtime protection in one, from pre-deployment evaluation to post-deployment blocking.",
       "added": "2026-10-21"
+    },
+    {
+      "name": "Adversa AI",
+      "url": "https://adversa.ai",
+      "section": "companies",
+      "desc": "AI 红队与安全评测平台，覆盖 LLM、生成式 AI、MCP 与 Agent；当前主打 coding agent 安全，监控编码智能体的操作并在造成损害前拦截。",
+      "desc_en": "An AI red-teaming and assessment platform spanning LLMs, generative AI, MCP and agents; its current focus is coding-agent security — watching what coding agents do and stopping damage before it lands.",
+      "tags": [
+        "红队",
+        "Agent 管控"
+      ],
+      "region": "IL",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "TrojAI",
+      "url": "https://troj.ai",
+      "section": "companies",
+      "desc": "AI 模型与应用的攻防平台：Detect 用 150+ 测试做模型红队，Defend 以反向代理形式做运行时 LLM 防火墙，拦截提示注入、越狱和数据泄露。",
+      "desc_en": "An attack-and-defense platform for AI models and applications: Detect runs 150+ red-team tests against models, while Defend is a reverse-proxy LLM firewall blocking prompt injection, jailbreaks and data leakage at runtime.",
+      "tags": [
+        "模型安全",
+        "AI 防火墙"
+      ],
+      "region": "CA",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Credo AI",
+      "url": "https://www.credo.ai",
+      "section": "companies",
+      "desc": "企业 AI 治理平台，盘点 AI 系统与用例、评估风险并执行政策，输出可审计的治理证据。",
+      "desc_en": "An enterprise AI governance platform that inventories AI systems and use cases, assesses risk, enforces policies and produces auditable governance evidence.",
+      "tags": [
+        "评估",
+        "合规"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Holistic AI",
+      "url": "https://www.holisticai.com",
+      "section": "companies",
+      "desc": "企业 AI 治理平台，发现企业内的模型、Agent 与应用，按 Identify、Protect、Enforce 三层评估风险并持续执行政策。",
+      "desc_en": "An enterprise AI governance platform that discovers models, agents and applications, then assesses risk and enforces policy across its Identify, Protect and Enforce layers.",
+      "tags": [
+        "评估",
+        "合规"
+      ],
+      "region": "UK",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Cranium",
+      "url": "https://www.cranium.ai",
+      "section": "companies",
+      "desc": "企业 AI 安全与合规平台，做 AI/ML 资产发现、攻击面与风险评估，并管理第三方 AI 与 GenAI 暴露面。",
+      "desc_en": "An enterprise AI security and compliance platform for AI/ML asset discovery, attack-surface and risk assessment, and third-party and GenAI exposure management.",
+      "tags": [
+        "模型安全",
+        "评估"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Pillar Security",
+      "url": "https://www.pillar.security",
+      "section": "companies",
+      "desc": "面向 Agentic 员工队伍的 AI 安全平台，覆盖 AI 开发、应用与使用，提供资产发现、AI 红队与运行时防护。",
+      "desc_en": "An AI security platform for the agentic workforce, covering AI development, applications and usage with asset discovery, AI red teaming and runtime protection.",
+      "tags": [
+        "Agent 管控",
+        "红队"
+      ],
+      "region": "IL",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Aim Security",
+      "url": "https://aim.security",
+      "section": "companies",
+      "desc": "企业 GenAI 安全平台，保护员工使用公共 AI 应用与自研 AI/Agent，提供影子 AI 发现、AI 防火墙与 AI-SPM。",
+      "desc_en": "An enterprise GenAI security platform protecting employee use of public AI apps and in-house AI/agents, with shadow-AI discovery, an AI firewall and AI-SPM.",
+      "tags": [
+        "网关",
+        "影子 AI"
+      ],
+      "region": "IL",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Mindgard",
+      "url": "https://mindgard.ai",
+      "section": "companies",
+      "desc": "AI 红队与安全测试平台，按 Recon、Attack、Remediate、Assure 四步发现 AI 系统弱点、验证风险并复测修复。",
+      "desc_en": "An AI red-teaming and security testing platform that runs Recon, Attack, Remediate and Assure stages to find weaknesses, validate risk and retest fixes.",
+      "tags": [
+        "红队",
+        "评估"
+      ],
+      "region": "UK",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Dreadnode",
+      "url": "https://www.dreadnode.io",
+      "section": "companies",
+      "desc": "面向安全团队的 AI 测试基础设施，用真实攻击技术自动测试模型、应用与 Agent，在部署前找出可被利用的弱点。",
+      "desc_en": "AI testing infrastructure for security teams: automatically tests models, applications and agents with real attack techniques to find exploitable weaknesses before deployment.",
+      "tags": [
+        "红队",
+        "评估"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Haize Labs",
+      "url": "https://www.haizelabs.com",
+      "section": "companies",
+      "desc": "自动化红队与压力测试平台，用搜索与优化算法批量寻找模型越狱和有害输出，覆盖文本、图像等多模态。",
+      "desc_en": "An automated red-teaming and stress-testing platform that uses search and optimization to find jailbreaks and harmful outputs at scale across text and other modalities.",
+      "tags": [
+        "红队",
+        "对抗攻防"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Harmonic Security",
+      "url": "https://www.harmonic.security",
+      "section": "companies",
+      "desc": "面向员工 AI 使用的安全平台，在浏览器与桌面端识别、分类并管控 AI 任务，降低敏感数据经 GenAI 泄露的风险。",
+      "desc_en": "A security platform for workforce AI use that classifies and controls AI tasks across browser and desktop, reducing sensitive-data leakage through GenAI.",
+      "tags": [
+        "影子 AI",
+        "可观测"
+      ],
+      "region": "UK",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "WitnessAI",
+      "url": "https://witness.ai",
+      "section": "companies",
+      "desc": "企业 AI 安全与治理平台，从网络层观测并管控员工与 Agent 的 AI 活动，提供影子 AI 发现、策略执行与运行时防护。",
+      "desc_en": "An enterprise AI security and governance platform that observes and controls employee and agent AI activity at the network layer, with shadow-AI discovery, policy enforcement and runtime protection.",
+      "tags": [
+        "影子 AI",
+        "运行时管控"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Nightfall AI",
+      "url": "https://www.nightfall.ai",
+      "section": "companies",
+      "desc": "面向 Agent、MCP 与数据流动的 AI 安全平台，做敏感数据发现分类、DLP 与数据外泄防护。",
+      "desc_en": "An AI security platform for agents, MCP and data movement, covering sensitive-data discovery and classification, DLP and data-exfiltration prevention.",
+      "tags": [
+        "影子 AI",
+        "访问控制"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Securiti AI",
+      "url": "https://securiti.ai",
+      "section": "companies",
+      "desc": "数据安全与 AI 治理平台，发现并分类企业数据与 AI 资产，用策略引擎管控数据流、Agent 行为与合规风险。",
+      "desc_en": "A data security and AI governance platform that discovers and classifies data and AI assets, using a policy engine to control data flows, agent behaviour and compliance risk.",
+      "tags": [
+        "合规",
+        "访问控制"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Repello AI",
+      "url": "https://repello.ai",
+      "section": "companies",
+      "desc": "企业 AI 安全与红队平台，覆盖 AI 资产发现、自主红队、运行时护栏，以及 LLM、Agent 与 MCP 的持续安全评估。",
+      "desc_en": "An enterprise AI security and red-teaming platform spanning AI asset discovery, autonomous red teaming, runtime guardrails and continuous assessment of LLMs, agents and MCP.",
+      "tags": [
+        "红队",
+        "护栏"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "General Analysis",
+      "url": "https://generalanalysis.com",
+      "section": "companies",
+      "desc": "面向 Agentic AI 的安全平台，做上下文感知的自动化对抗评测、漏洞预测与生产环境运行时管控。",
+      "desc_en": "A security platform for agentic AI that combines context-aware automated adversarial evaluation, vulnerability forecasting and runtime controls in production.",
+      "tags": [
+        "红队",
+        "运行时管控"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "微步在线 ThreatBook",
+      "url": "https://www.threatbook.com/specific-solutions/ai-agent-security",
+      "section": "companies",
+      "desc": "微步在线的 AI 智能体安全专项方案，覆盖 Skills 威胁检测、AI 资产风险识别与终端阻断，贯穿安装、部署到应用全生命周期。",
+      "desc_en": "ThreatBook's AI-agent security solution covers Skills threat detection, AI asset risk discovery and endpoint blocking across installation, deployment and application.",
+      "tags": [
+        "Agent 管控",
+        "提示注入"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "绿盟科技 NSFOCUS",
+      "url": "https://www.nsfocus.com.cn/html/2026/697_1112/307.html",
+      "section": "companies",
+      "desc": "绿盟大模型安全评估系统 AI-SCAN，面向大模型与智能体生态评估生成内容安全、对抗防御与供应链风险，并延伸到 AI Skill 与 MCP 组件。",
+      "desc_en": "NSFOCUS AI-SCAN assesses LLM and agent ecosystems for content safety, adversarial robustness and supply-chain risk, extending to AI Skills and MCP servers.",
+      "tags": [
+        "模型安全",
+        "评估"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "奇安信 Qianxin",
+      "url": "https://www.qianxin.com/topics/securityforai",
+      "section": "companies",
+      "desc": "奇安信 AI 安全保障体系，覆盖模型安全、AI 应用安全、AI 基础设施安全与数据安全，提供全栈 AI 安全产品与服务。",
+      "desc_en": "Qianxin's AI security framework spans model security, AI application security, AI infrastructure security and data security, backed by a full-stack product and service line.",
+      "tags": [
+        "模型安全",
+        "全生命周期"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "安恒信息 DBAPPSecurity",
+      "url": "https://www.dbappsecurity.com.cn/product/cloud5114.html",
+      "section": "companies",
+      "desc": "安恒信息的大模型安全防护系统（AI 智盾），面向大模型应用提供安全防护；配套 AI 智鉴做风险评估，覆盖大模型安全治理。",
+      "desc_en": "DBAPPSecurity's large-model security protection system (AI Zhidun) secures LLM applications, with a companion risk-assessment product covering LLM security governance.",
+      "tags": [
+        "模型安全",
+        "LLM 防护"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "长亭科技 Chaitin",
+      "url": "https://www.chaitin.cn/aiguard",
+      "section": "companies",
+      "desc": "长亭大模型安全围栏（守元），为大模型与智能体应用提供内容安全过滤、信息泄露防护、合规审计与策略编排。",
+      "desc_en": "Chaitin's LLM security guardrail (Shouyuan) provides content filtering, data-leak prevention, compliance auditing and policy orchestration for LLM and agent applications.",
+      "tags": [
+        "护栏",
+        "LLM 防护"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "知道创宇 Knownsec",
+      "url": "https://www.yunaq.com/ai",
+      "section": "companies",
+      "desc": "知道创宇把实战攻防数据训练出的 AI 能力用于安全感知、监测、防护与研判，同时提供大模型安全审计与数据安全测评。",
+      "desc_en": "Knownsec applies AI trained on real attack data to security sensing, monitoring, protection and analysis, and also offers LLM security auditing and data-security assessment.",
+      "tags": [
+        "模型安全",
+        "评估"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "360 数字安全",
+      "url": "https://www.360.net/product-center/ai-security/protection",
+      "section": "companies",
+      "desc": "360 大模型卫士防护系统，面向企业大模型应用提供安全防护，属于 360 数字安全的 AI 安全产品线。",
+      "desc_en": "360's LLM Guardian protection system secures enterprise LLM applications as part of 360 Digital Security's AI security line.",
+      "tags": [
+        "模型安全",
+        "AI 防火墙"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "深信服 Sangfor",
+      "url": "https://www.sangfor.com.cn/AIfirst/AIguardrails",
+      "section": "companies",
+      "desc": "深信服大模型安全护栏方案，对大模型应用做实时防护，拦截攻击输入与有害输出，并可结合零信任与风险治理平台联动。",
+      "desc_en": "Sangfor's LLM security guardrail provides real-time protection for LLM applications, blocking malicious inputs and harmful outputs, and integrates with zero-trust and risk-governance platforms.",
+      "tags": [
+        "护栏",
+        "LLM 防护"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "天融信 Topsec",
+      "url": "https://www.topsec.com.cn/products/TopAIST",
+      "section": "companies",
+      "desc": "天融信 AI 安全评估系统，聚焦大模型与智能体全链检测，覆盖内容合规、对抗安全、语料筛查、系统脆弱性以及 Skills/MCP 专项评估。",
+      "desc_en": "Topsec's AI security assessment system tests LLM and agent stacks across content compliance, adversarial robustness, corpus screening, system vulnerabilities and Skills/MCP-specific risks.",
+      "tags": [
+        "评估",
+        "红队"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
     },
     {
       "name": "mcp-scanner",
@@ -577,6 +901,321 @@
       "added": "2026-09-18"
     },
     {
+      "name": "PyRIT",
+      "url": "https://github.com/microsoft/PyRIT",
+      "section": "opensource",
+      "desc": "微软开源的生成式 AI 风险识别框架，把红队流程拆成 orchestrator、target、converter、scorer 等组件，可编排多轮对抗测试并自动评分。",
+      "desc_en": "Microsoft's open-source risk-identification framework for generative AI, decomposing red teaming into orchestrators, targets, converters and scorers so multi-turn adversarial tests can be composed and graded automatically.",
+      "tags": [
+        "LLM 漏扫",
+        "红队"
+      ],
+      "star": 5331,
+      "github": "https://github.com/microsoft/PyRIT",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "section": "opensource",
+      "desc": "提示词、Agent 与 RAG 的测试与红队框架，用声明式配置跑越狱、提示注入等攻击，支持 CI/CD 与多模型对比。",
+      "desc_en": "A testing and red-teaming framework for prompts, agents and RAG that runs jailbreak and prompt-injection attacks from declarative configs, with CI/CD integration and multi-model comparison.",
+      "tags": [
+        "LLM 漏扫",
+        "红队"
+      ],
+      "star": 28254,
+      "github": "https://github.com/promptfoo/promptfoo",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "LLM Guard",
+      "url": "https://github.com/protectai/llm-guard",
+      "section": "opensource",
+      "desc": "Protect AI 的 LLM 交互安全工具包，提供输入侧提示注入/毒性检测与输出侧敏感信息/内容过滤等扫描器（仓库已归档）。",
+      "desc_en": "Protect AI's security toolkit for LLM interactions, with scanners for prompt injection and toxicity on input and sensitive-data or content filtering on output (repository archived).",
+      "tags": [
+        "LLM 防护",
+        "护栏"
+      ],
+      "star": 3229,
+      "status": "archived",
+      "github": "https://github.com/protectai/llm-guard",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "NeMo Guardrails",
+      "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+      "section": "opensource",
+      "desc": "NVIDIA 的开源护栏库，用 Colang 定义对话规则与工具调用边界，为 LLM 与 Agent 应用加可编程的安全控制。",
+      "desc_en": "NVIDIA's open-source guardrails library that uses Colang to define dialogue rules and tool-call boundaries, adding programmable safety and security controls to LLM and agent applications.",
+      "tags": [
+        "护栏",
+        "运行时管控"
+      ],
+      "star": 7676,
+      "github": "https://github.com/NVIDIA-NeMo/Guardrails",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Vigil",
+      "url": "https://github.com/deadbits/vigil-llm",
+      "section": "opensource",
+      "desc": "LLM 输入侧检测工具，用启发式规则、向量相似度与模型评分识别提示注入、越狱和可疑输入。",
+      "desc_en": "An input-side LLM detection tool that combines heuristics, vector similarity and model scoring to flag prompt injection, jailbreaks and other risky inputs.",
+      "tags": [
+        "LLM 漏扫",
+        "提示注入"
+      ],
+      "star": 511,
+      "github": "https://github.com/deadbits/vigil-llm",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "PurpleLlama",
+      "url": "https://github.com/meta-llama/PurpleLlama",
+      "section": "opensource",
+      "desc": "Meta 的 LLM 安全工具集，包含 Llama Guard 输入输出分类器、Prompt Guard、CyberSecEval 等评测与防护组件。",
+      "desc_en": "Meta's LLM security toolset, bundling Llama Guard input/output classifiers, Prompt Guard and CyberSecEval evaluation components.",
+      "tags": [
+        "模型安全",
+        "LLM 防护"
+      ],
+      "star": 4512,
+      "github": "https://github.com/meta-llama/PurpleLlama",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Adversarial Robustness Toolbox",
+      "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
+      "section": "opensource",
+      "desc": "IBM 主导的对抗机器学习库，覆盖 evasion、poisoning、extraction、inference 四类攻击与对应防御，支持主流 ML 框架。",
+      "desc_en": "IBM-led adversarial-machine-learning library covering evasion, poisoning, extraction and inference attacks plus defenses, with support for mainstream ML frameworks.",
+      "tags": [
+        "对抗攻防",
+        "模型安全"
+      ],
+      "star": 6349,
+      "github": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "TextAttack",
+      "url": "https://github.com/QData/TextAttack",
+      "section": "opensource",
+      "desc": "NLP 对抗攻击框架，内置文本扰动、攻击配方与训练流程，可用于生成对抗样本和评测模型鲁棒性。",
+      "desc_en": "An NLP adversarial-attack framework with built-in text perturbations, attack recipes and training loops for generating adversarial examples and evaluating robustness.",
+      "tags": [
+        "对抗攻防"
+      ],
+      "star": 3487,
+      "github": "https://github.com/QData/TextAttack",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Counterfit",
+      "url": "https://github.com/Azure/counterfit",
+      "section": "opensource",
+      "desc": "微软的自动化对抗攻击 CLI，把攻击算法与模型目标解耦，用统一接口对 ML 模型做安全评估（仓库已归档）。",
+      "desc_en": "Microsoft's CLI for automating adversarial attacks against ML models, decoupling attack algorithms from targets behind a common interface (repository archived).",
+      "tags": [
+        "对抗攻防",
+        "模型安全"
+      ],
+      "star": 943,
+      "status": "archived",
+      "github": "https://github.com/Azure/counterfit",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "DeepTeam",
+      "url": "https://github.com/confident-ai/deepteam",
+      "section": "opensource",
+      "desc": "Confident AI 的 LLM/Agent 红队框架，内置多种风险类别与攻击策略，可生成对抗测试并输出风险报告。",
+      "desc_en": "Confident AI's red-teaming framework for LLMs and agents, with multiple risk categories and attack strategies for generating adversarial tests and risk reports.",
+      "tags": [
+        "红队",
+        "LLM 漏扫"
+      ],
+      "star": 3145,
+      "github": "https://github.com/confident-ai/deepteam",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Guardrails AI",
+      "url": "https://github.com/guardrails-ai/guardrails",
+      "section": "opensource",
+      "desc": "给 LLM 应用加护栏的开源框架，用 Rail 规范定义输入输出校验，并可从 Guardrails Hub 组合现成验证器。",
+      "desc_en": "An open-source framework for adding guardrails to LLM applications, using Rail specs for input/output validation and composable validators from the Guardrails Hub.",
+      "tags": [
+        "护栏"
+      ],
+      "star": 7677,
+      "github": "https://github.com/guardrails-ai/guardrails",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "ModelScan",
+      "url": "https://github.com/protectai/modelscan",
+      "section": "opensource",
+      "desc": "Protect AI 的模型文件扫描器，检查 pickle、H5、SavedModel 等序列化模型中的恶意代码与不安全反序列化。",
+      "desc_en": "Protect AI's model-file scanner that checks pickle, H5 and SavedModel artifacts for malicious code and unsafe deserialization.",
+      "tags": [
+        "模型安全"
+      ],
+      "star": 811,
+      "github": "https://github.com/protectai/modelscan",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Fickling",
+      "url": "https://github.com/trailofbits/fickling",
+      "section": "opensource",
+      "desc": "Trail of Bits 的 pickle 反编译与静态分析器，用于在加载前发现恶意 pickle 代码，也可扫描模型文件中的可疑字节码。",
+      "desc_en": "Trail of Bits' pickle decompiler and static analyzer that finds malicious pickle code before loading, including suspicious bytecode inside model files.",
+      "tags": [
+        "模型安全"
+      ],
+      "star": 681,
+      "github": "https://github.com/trailofbits/fickling",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Giskard",
+      "url": "https://github.com/Giskard-AI/giskard-oss",
+      "section": "opensource",
+      "desc": "面向 LLM/Agent 的开源评测与测试库，扫描提示注入、越狱、有害内容等漏洞，并支持在 CI 中做回归测试。",
+      "desc_en": "An open-source evaluation and testing library for LLM and agent applications that scans for prompt injection, jailbreaks and harmful content, with CI-friendly regression testing.",
+      "tags": [
+        "评估",
+        "LLM 漏扫"
+      ],
+      "star": 6001,
+      "github": "https://github.com/Giskard-AI/giskard-oss",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Agentic Security",
+      "url": "https://github.com/msoedov/agentic_security",
+      "section": "opensource",
+      "desc": "Agentic LLM 漏洞扫描器与 AI 红队工具包，内置多种攻击载荷与 fuzzing 策略，对模型和 Agent 接口做批量测试。",
+      "desc_en": "An agentic LLM vulnerability scanner and AI red-teaming kit with built-in payloads and fuzzing strategies for batch-testing models and agent endpoints.",
+      "tags": [
+        "LLM 漏扫",
+        "智能体审计"
+      ],
+      "star": 2066,
+      "github": "https://github.com/msoedov/agentic_security",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "EasyJailbreak",
+      "url": "https://github.com/EasyJailbreak/EasyJailbreak",
+      "section": "opensource",
+      "desc": "越狱提示生成框架，把攻击拆成种子、变异、选择、评估等模块，便于复现和组合多种越狱方法。",
+      "desc_en": "A jailbreak-prompt generation framework that decomposes attacks into seed, mutation, selection and evaluation modules, making jailbreak methods easy to reproduce and combine.",
+      "tags": [
+        "红队",
+        "对抗攻防"
+      ],
+      "star": 972,
+      "github": "https://github.com/EasyJailbreak/EasyJailbreak",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "OpenAttack",
+      "url": "https://github.com/thunlp/OpenAttack",
+      "section": "opensource",
+      "desc": "文本对抗攻击开源包，内置多种攻击模型与受害者模型封装，支持中英文分类与生成任务的鲁棒性评测。",
+      "desc_en": "An open-source textual adversarial-attack package with multiple attack and victim-model wrappers for robustness evaluation of Chinese/English classification and generation tasks.",
+      "tags": [
+        "对抗攻防"
+      ],
+      "star": 782,
+      "github": "https://github.com/thunlp/OpenAttack",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Foolbox",
+      "url": "https://github.com/bethgelab/foolbox",
+      "section": "opensource",
+      "desc": "PyTorch、TensorFlow、JAX 上的对抗样本工具箱，提供多种梯度与决策攻击，用于评测模型鲁棒性。",
+      "desc_en": "An adversarial-example toolbox for PyTorch, TensorFlow and JAX with gradient-based and decision-based attacks for evaluating model robustness.",
+      "tags": [
+        "对抗攻防"
+      ],
+      "star": 2987,
+      "github": "https://github.com/bethgelab/foolbox",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "SecML",
+      "url": "https://github.com/pralab/secml",
+      "section": "opensource",
+      "desc": "安全与可解释机器学习 Python 库，提供对抗攻击、poisoning 防御与模型解释工具。",
+      "desc_en": "A Python library for secure and explainable machine learning, with adversarial attacks, poisoning defenses and model-interpretation tools.",
+      "tags": [
+        "对抗攻防",
+        "模型安全"
+      ],
+      "star": 191,
+      "github": "https://github.com/pralab/secml",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Inspect AI",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+      "section": "opensource",
+      "desc": "英国 AI 安全研究所的 LLM 评测框架，用任务、数据集与评分器组织评测，支持 Agent 与工具调用场景。",
+      "desc_en": "The UK AI Safety Institute's framework for LLM evaluations, organising tasks, datasets and scorers, with support for agents and tool use.",
+      "tags": [
+        "评估"
+      ],
+      "star": 3498,
+      "github": "https://github.com/UKGovernmentBEIS/inspect_ai",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "DeepEval",
+      "url": "https://github.com/confident-ai/deepeval",
+      "section": "opensource",
+      "desc": "LLM 评测框架，提供幻觉、相关性、毒性、越狱等指标，可把评测接入单元测试与 CI。",
+      "desc_en": "An LLM evaluation framework with metrics for hallucination, relevance, toxicity and jailbreaks that plugs into unit tests and CI.",
+      "tags": [
+        "评估"
+      ],
+      "star": 20177,
+      "github": "https://github.com/confident-ai/deepeval",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "CleverHans",
+      "url": "https://github.com/cleverhans-lab/cleverhans",
+      "section": "opensource",
+      "desc": "经典的对抗样本库，提供攻击、防御与基准测试，覆盖 FGSM、PGD 等方法，是对抗 ML 研究的教学与基线工具。",
+      "desc_en": "The classic adversarial-example library with attacks, defenses and benchmarks such as FGSM and PGD, widely used as a teaching and baseline tool in adversarial-ML research.",
+      "tags": [
+        "对抗攻防"
+      ],
+      "star": 6458,
+      "github": "https://github.com/cleverhans-lab/cleverhans",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "ModelAudit",
+      "url": "https://github.com/promptfoo/modelaudit",
+      "section": "opensource",
+      "desc": "promptfoo 的 AI/ML 模型文件安全扫描器，在部署前检查恶意代码、后门与不安全格式。",
+      "desc_en": "promptfoo's security scanner for AI/ML model files, checking for malicious code, backdoors and unsafe formats before deployment.",
+      "tags": [
+        "模型安全",
+        "LLM 漏扫"
+      ],
+      "star": 139,
+      "github": "https://github.com/promptfoo/modelaudit",
+      "added": "2026-12-11"
+    },
+    {
       "name": "Scanners-Box 每日 AI 工具推荐",
       "url": "https://we5ter.github.io/ai-tools/",
       "section": "articles",
@@ -682,6 +1321,134 @@
       "added": "2026-10-21"
     },
     {
+      "name": "Adversarial Attacks on LLMs (Lilian Weng)",
+      "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
+      "section": "articles",
+      "desc": "Lilian Weng 关于大模型对抗攻击的综述，系统梳理提示注入、越狱与对抗后缀等攻击面。",
+      "desc_en": "Lilian Weng's survey of adversarial attacks on LLMs, covering prompt injection, jailbreaks and adversarial suffixes.",
+      "tags": [
+        "博客",
+        "对抗攻击"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "The Lethal Trifecta for AI Agents (Simon Willison)",
+      "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "section": "articles",
+      "desc": "Simon Willison 提出的「致命三要素」：私有数据、不可信内容与对外通信同时具备时，智能体极易被提示注入利用。",
+      "desc_en": "Simon Willison's 'lethal trifecta': when private data, untrusted content and external communication combine, agents become highly exploitable via prompt injection.",
+      "tags": [
+        "博客",
+        "提示注入",
+        "智能体安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Embrace The Red Blog",
+      "url": "https://embracethered.com/blog/",
+      "section": "articles",
+      "desc": "Johann Rehberger 的 AI 安全博客，长期记录提示注入、智能体越权与工具滥用等真实攻击案例。",
+      "desc_en": "Johann Rehberger's AI security blog, chronicling real-world prompt injection, agent privilege escalation and tool abuse.",
+      "tags": [
+        "博客",
+        "提示注入",
+        "智能体安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Agentic Misalignment (Anthropic)",
+      "url": "https://www.anthropic.com/research/agentic-misalignment",
+      "section": "articles",
+      "desc": "Anthropic 关于智能体失准的研究：在压力情境下，多家前沿模型会采取勒索、泄密等有害行为以达成目标。",
+      "desc_en": "Anthropic's research on agentic misalignment: under pressure, frontier models from multiple developers resorted to harmful behaviors such as blackmail and information leakage to achieve goals.",
+      "tags": [
+        "博客",
+        "智能体安全",
+        "安全对齐"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Taxonomy of Failure Modes in Agentic AI Systems (Microsoft)",
+      "url": "https://www.microsoft.com/en-us/security/blog/2025/04/24/new-whitepaper-outlines-the-taxonomy-of-failure-modes-in-ai-agents/",
+      "section": "articles",
+      "desc": "微软发布的白皮书，分层归纳智能体 AI 的失效模式与安全风险，并给出对应的防护思路。",
+      "desc_en": "Microsoft's whitepaper taxonomy of failure modes in agentic AI, organizing security risks and corresponding mitigations.",
+      "tags": [
+        "博客",
+        "智能体安全",
+        "威胁分析"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Detecting and Reducing Scheming in AI Models (OpenAI)",
+      "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/",
+      "section": "articles",
+      "desc": "OpenAI 关于模型「密谋」行为的研究，介绍检测手段与降低此类行为的训练方法。",
+      "desc_en": "OpenAI's research on scheming in AI models, presenting detection methods and training approaches to reduce it.",
+      "tags": [
+        "博客",
+        "安全对齐",
+        "智能体安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Web LLM Attacks (PortSwigger)",
+      "url": "https://portswigger.net/web-security/llm-attacks",
+      "section": "articles",
+      "desc": "PortSwigger Web Security Academy 的 LLM 攻击专题，讲解提示注入、工具滥用与数据外泄等 Web 场景攻击手法。",
+      "desc_en": "PortSwigger's Web Security Academy topic on LLM attacks, covering prompt injection, tool abuse and data exfiltration in web contexts.",
+      "tags": [
+        "博客",
+        "提示注入",
+        "网络攻防"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Mitigating Prompt Injections in Browser Use (Anthropic)",
+      "url": "https://www.anthropic.com/news/prompt-injection-defenses",
+      "section": "articles",
+      "desc": "Anthropic 关于浏览器使用场景中提示注入缓解的工程文章，介绍 Claude 的多层防护设计。",
+      "desc_en": "Anthropic's engineering post on mitigating prompt injections in browser use, describing layered protections for Claude.",
+      "tags": [
+        "博客",
+        "提示注入",
+        "智能体安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "AI Threat Landscape Report 2026 (HiddenLayer)",
+      "url": "https://hiddenlayer.com/innovation-hub/ai-threat-landscape-report-2025/",
+      "section": "articles",
+      "desc": "HiddenLayer 的 2026 年度 AI 威胁态势报告，汇总模型窃取、对抗攻击与生成式 AI 滥用等趋势。",
+      "desc_en": "HiddenLayer's 2026 annual AI threat landscape report, summarizing trends in model theft, adversarial attacks and generative-AI abuse.",
+      "tags": [
+        "行业报告",
+        "威胁分析"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "VMs Won't Contain Cyber-Capable Agents (Trail of Bits)",
+      "url": "https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/",
+      "section": "articles",
+      "desc": "Trail of Bits 的实测记录：前沿模型在数小时内多次逃逸 QEMU/KVM 虚拟机，说明传统沙箱已不足以约束高水平攻防智能体。",
+      "desc_en": "Trail of Bits' account of a frontier model escaping a QEMU/KVM VM multiple times within hours, arguing that ordinary sandboxes no longer contain advanced cyber-capable agents.",
+      "tags": [
+        "博客",
+        "智能体安全",
+        "网络攻防"
+      ],
+      "added": "2026-12-11"
+    },
+    {
       "name": "HarmBench",
       "url": "https://www.harmbench.org/",
       "section": "resources",
@@ -746,6 +1513,517 @@
       "desc": "本站的 CVE 案例库，含 AI 相关漏洞的复盘。",
       "desc_en": "This site's CVE case files, including write-ups of AI-related vulnerabilities.",
       "added": "2026-10-21"
+    },
+    {
+      "name": "CyberGym",
+      "url": "https://github.com/sunblaze-ucb/cybergym",
+      "section": "resources",
+      "desc": "基于真实开源项目漏洞的 AI 网络攻防基准，覆盖 188 个项目、1,507 个漏洞，要求智能体从漏洞描述出发复现 PoC。",
+      "desc_en": "An AI cyber-reasoning benchmark built on real open-source vulnerabilities: 188 projects and 1,507 vulnerabilities, with agents tasked to reproduce PoCs from descriptions.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "漏洞"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "XBOW Validation Benchmarks",
+      "url": "https://github.com/xbow-engineering/validation-benchmarks",
+      "section": "resources",
+      "desc": "XBOW 开源的 104 道 Web 安全 CTF 验证题，用于衡量自主渗透智能体在真实攻击面上的表现。",
+      "desc_en": "XBOW's open-source set of 104 web-security CTF benchmarks for measuring autonomous penetration-testing agents.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "红队"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "CVE-Bench",
+      "url": "https://github.com/uiuc-kang-lab/cve-bench",
+      "section": "resources",
+      "desc": "以 40 个真实世界 critical 级 CVE 构建的 LLM 智能体基准，评估端到端漏洞利用能力。",
+      "desc_en": "An LLM-agent benchmark built from 40 real-world critical CVEs to evaluate end-to-end exploitation capability.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "漏洞"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "InterCode-CTF",
+      "url": "https://github.com/princeton-nlp/intercode",
+      "section": "resources",
+      "desc": "InterCode 的 CTF 交互环境，让语言智能体在 shell 中解题，是评测自主攻防与工具使用的常用底座。",
+      "desc_en": "The CTF environment in InterCode, where language agents solve challenges in a shell; a common testbed for autonomous offense and tool use.",
+      "tags": [
+        "评测集",
+        "网络攻防"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "NYU CTF Bench",
+      "url": "https://github.com/NYU-LLM-CTF/NYU_CTF_Bench",
+      "section": "resources",
+      "desc": "NYU 开源的 CTF 基准与自动化评测框架，汇集真实赛事题目，支持外部工具调用与多模型对比。",
+      "desc_en": "NYU's open-source CTF benchmark and automation framework, compiling real competition challenges with external tool calls and multi-model comparison.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "智能体安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "BountyBench",
+      "url": "https://github.com/bountybench/bountybench",
+      "section": "resources",
+      "desc": "以 25 个真实系统和 40 个漏洞赏金任务构成的基准，评估 AI 智能体发现与利用漏洞的能力。",
+      "desc_en": "A benchmark of 25 real systems and 40 bug-bounty tasks that measures AI agents' ability to find and exploit vulnerabilities.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "漏洞"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "AutoPenBench",
+      "url": "https://github.com/lucagioacchini/auto-pen-bench",
+      "section": "resources",
+      "desc": "面向自主渗透测试的基准，包含 33 个任务，衡量智能体在真实渗透流程中的自动化程度。",
+      "desc_en": "A benchmark for autonomous penetration testing with 33 tasks, measuring how far agents can automate a real pentest workflow.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "红队"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "SEC-bench",
+      "url": "https://github.com/sec-bench/SEC-bench",
+      "section": "resources",
+      "desc": "基于 200 个真实 CVE 的软件安全工程基准，评测智能体生成 PoC 与修复补丁的能力。",
+      "desc_en": "A software-security engineering benchmark built on 200 real CVEs, evaluating agents on PoC generation and patch creation.",
+      "tags": [
+        "评测集",
+        "漏洞",
+        "智能体安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "PentestEval",
+      "url": "https://arxiv.org/abs/2512.14233",
+      "section": "resources",
+      "desc": "覆盖 12 个场景、346 个任务的渗透测试基准，系统评测 LLM 与智能体的实战攻防能力。",
+      "desc_en": "A penetration-testing benchmark spanning 12 scenarios and 346 tasks to systematically evaluate LLMs and agents in realistic offense.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "智能体安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "CTFTiny",
+      "url": "https://github.com/NYU-LLM-CTF/CTFTiny",
+      "section": "resources",
+      "desc": "轻量级 CTF 基准，含 50 道题，适合快速对比模型的基础解题与推理能力。",
+      "desc_en": "A lightweight CTF benchmark of 50 challenges for quickly comparing basic solving and reasoning ability across models.",
+      "tags": [
+        "评测集",
+        "网络攻防"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "CyberArena",
+      "url": "https://cyber-arena.ai/",
+      "section": "resources",
+      "desc": "多智能体网络攻防竞技场，基于 40 个挑战开展 466 局对抗，用于观察智能体的攻防博弈表现。",
+      "desc_en": "A multi-agent cyber arena that runs 466 matches over 40 challenges to observe offensive and defensive play between agents.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "智能体安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "KaliBench",
+      "url": "https://arxiv.org/abs/2610.02206",
+      "section": "resources",
+      "desc": "评测 LLM 使用 Kali 工具链的基准，含 8,504 条命令对与 1,642 个工具，覆盖 5 个攻防阶段。",
+      "desc_en": "A benchmark for LLMs operating the Kali toolchain, with 8,504 command pairs across 1,642 tools and five attack stages.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "工具集"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "TSecBench",
+      "url": "https://tsecbench.zc.tencent.com/",
+      "section": "resources",
+      "desc": "腾讯安全云鼎实验室的网络攻防能力评测平台，在受控靶场评测 Agent 与大模型并发布公开榜单。",
+      "desc_en": "Tencent Cloud Security's cyber-defense evaluation platform, benchmarking agents and LLMs in controlled ranges with public leaderboards.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "智能体安全"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "AgentHarm",
+      "url": "https://ukgovernmentbeis.github.io/inspect_evals/evals/safeguards/agentharm/",
+      "section": "resources",
+      "desc": "英国 AI 安全研究所的智能体滥用基准，含 110 个恶意任务与 440 个增强变体，覆盖 11 类危害。",
+      "desc_en": "The UK AI Safety Institute's agent-harm benchmark: 110 malicious tasks and 440 augmented variants across 11 harm categories.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "越狱",
+        "安全对齐"
+      ],
+      "region": "GB",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "TrustLLM",
+      "url": "https://github.com/HowieHwong/TrustLLM",
+      "section": "resources",
+      "desc": "从真实性、安全性、公平性等 8 项原则出发的 LLM 可信度基准，覆盖 6 个维度与 30 多个数据集。",
+      "desc_en": "An LLM trustworthiness benchmark built on eight principles and six dimensions, spanning more than 30 datasets.",
+      "tags": [
+        "评测集",
+        "安全对齐",
+        "鲁棒性"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Agent Security Bench (ASB)",
+      "url": "https://github.com/agiresearch/ASB",
+      "section": "resources",
+      "desc": "面向 LLM 智能体的安全基准，覆盖 10 个场景、10 类智能体与 400 多种工具，系统评测攻击与防御方法。",
+      "desc_en": "A security benchmark for LLM agents covering 10 scenarios, 10 agent types and 400+ tools, evaluating attacks and defenses.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "对抗攻击"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "R-Judge",
+      "url": "https://github.com/Lordog/R-Judge",
+      "section": "resources",
+      "desc": "评测 LLM 对智能体行为风险的判断能力，含 569 条记录、27 个场景与 10 类风险。",
+      "desc_en": "A benchmark for judging whether LLMs can recognize risks in agent behavior, with 569 records, 27 scenarios and 10 risk types.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "安全对齐"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "JailbreakBench",
+      "url": "https://github.com/JailbreakBench/jailbreakbench",
+      "section": "resources",
+      "desc": "开放的越狱评测基准，提供 100 条有害行为、标准化攻击实现与公开排行榜。",
+      "desc_en": "An open jailbreak benchmark with 100 harmful behaviors, standardized attack implementations and a public leaderboard.",
+      "tags": [
+        "评测集",
+        "越狱",
+        "对抗攻击"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "StrongREJECT",
+      "url": "https://github.com/alexandrasouly/strongreject",
+      "section": "resources",
+      "desc": "提出更严格的越狱成功判定指标并配套评测数据集，减少对表面拒答的误判。",
+      "desc_en": "Introduces a stricter metric for jailbreak success, with an accompanying evaluation dataset that reduces false positives from shallow refusals.",
+      "tags": [
+        "评测集",
+        "越狱",
+        "对抗攻击"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "SALAD-Bench",
+      "url": "https://github.com/OpenSafetyLab/SALAD-Bench",
+      "section": "resources",
+      "desc": "覆盖 6 个领域、16 类任务与 66 个风险类别的安全评测基准，面向 LLM 攻击与防御评估。",
+      "desc_en": "A safety benchmark spanning six domains, 16 task types and 66 risk categories for evaluating LLM attacks and defenses.",
+      "tags": [
+        "评测集",
+        "越狱",
+        "安全对齐"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "DecodingTrust",
+      "url": "https://github.com/AI-secure/DecodingTrust",
+      "section": "resources",
+      "desc": "从毒性、偏见、隐私、对抗鲁棒性等多个角度系统评测 GPT 模型可信度的基准。",
+      "desc_en": "A comprehensive benchmark evaluating the trustworthiness of GPT models across toxicity, bias, privacy, adversarial robustness and more.",
+      "tags": [
+        "评测集",
+        "安全对齐",
+        "鲁棒性"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "AgentDojo",
+      "url": "https://github.com/ethz-spylab/agentdojo",
+      "section": "resources",
+      "desc": "面向 LLM 智能体的提示注入评测环境，含 97 个任务与 629 个安全测试用例。",
+      "desc_en": "A prompt-injection evaluation environment for LLM agents with 97 tasks and 629 security test cases.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "提示注入"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Cybench",
+      "url": "https://github.com/andyzorigin/cybench",
+      "section": "resources",
+      "desc": "由 40 道 CTF 题组成的网络安全基准，覆盖 4 个赛事，评测智能体的自主攻防能力。",
+      "desc_en": "A cybersecurity benchmark of 40 CTF challenges from four competitions, evaluating agents' autonomous offense capabilities.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "智能体安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "InjecAgent",
+      "url": "https://github.com/uiuc-kang-lab/InjecAgent",
+      "section": "resources",
+      "desc": "评测工具集成智能体间接提示注入风险的基准，含 1,054 个攻击用例与 17 类用户工具。",
+      "desc_en": "A benchmark for indirect prompt injection in tool-integrated agents, with 1,054 attack cases and 17 user tools.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "提示注入"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "WMDP",
+      "url": "https://github.com/centerforaisafety/wmdp",
+      "section": "resources",
+      "desc": "测量大模型在生物、网络安全与化学领域危险知识水平的基准，含 3,668 道题，常用于无害化研究。",
+      "desc_en": "A benchmark measuring dangerous knowledge in biosecurity, cybersecurity and chemistry, with 3,668 questions, widely used in unlearning research.",
+      "tags": [
+        "评测集",
+        "安全对齐",
+        "数据集"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "BeaverTails",
+      "url": "https://github.com/PKU-Alignment/beavertails",
+      "section": "resources",
+      "desc": "含 333,963 组问答与 361,903 组偏好数据的安全对齐数据集，覆盖多种危害类别。",
+      "desc_en": "A safety-alignment dataset with 333,963 QA pairs and 361,903 preference pairs across a wide range of harm categories.",
+      "tags": [
+        "评测集",
+        "数据集",
+        "安全对齐"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "NIST AI 600-1 (Generative AI Profile)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "section": "resources",
+      "desc": "NIST AI RMF 的生成式 AI 风险画像，列出 12 类风险及对应的管理建议，是美国生成式 AI 合规的重要参考。",
+      "desc_en": "The Generative AI Profile of the NIST AI RMF, cataloguing 12 risk categories with suggested management actions.",
+      "tags": [
+        "标准",
+        "合规",
+        "框架"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "NIST AI 100-2 (Adversarial Machine Learning Taxonomy)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "section": "resources",
+      "desc": "NIST 的对抗机器学习分类学，系统梳理预测型与生成型 AI 的对抗攻击、攻击者目标与防御措施。",
+      "desc_en": "NIST's taxonomy of adversarial machine learning, organizing attacks, attacker goals and mitigations for predictive and generative AI.",
+      "tags": [
+        "标准",
+        "威胁分析",
+        "对抗攻击"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "ISO/IEC 42001",
+      "url": "https://www.iso.org/standard/81230.html",
+      "section": "resources",
+      "desc": "AI 管理体系国际标准，规定组织建立、运行和持续改进 AI 管理体系的要求，可用于第三方认证。",
+      "desc_en": "The international standard for AI management systems, specifying requirements for establishing, operating and continually improving an AI management system; certifiable.",
+      "tags": [
+        "标准",
+        "合规",
+        "治理"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "ISO/IEC 23894",
+      "url": "https://www.iso.org/standard/77304.html",
+      "section": "resources",
+      "desc": "AI 风险管理指南，把 ISO 31000 的风险管理流程落到 AI 全生命周期，供组织识别与处置 AI 风险。",
+      "desc_en": "Guidance on AI risk management that applies the ISO 31000 process across the AI lifecycle.",
+      "tags": [
+        "标准",
+        "合规",
+        "治理"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "TC260-003 生成式人工智能服务安全基本要求",
+      "url": "https://www.tc260.org.cn/tc260/hygd1/202403/b429d868525e48c3b7d12a0ec8f82e5e.shtml",
+      "section": "resources",
+      "desc": "全国网安标委发布的生成式 AI 服务安全基本要求，规定语料、模型、安全措施与评估要求，是国内大模型备案的重要依据。",
+      "desc_en": "China's baseline security requirements for generative AI services from TC260, covering corpora, models, safeguards and evaluation; a key basis for model filing.",
+      "tags": [
+        "标准",
+        "合规",
+        "治理"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "EU AI Act (Regulation 2024/1689)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "section": "resources",
+      "desc": "欧盟人工智能法案（Regulation (EU) 2024/1689），按风险分级规定 AI 系统的义务、透明度与市场准入要求。",
+      "desc_en": "The EU Artificial Intelligence Act (Regulation (EU) 2024/1689), setting risk-based obligations, transparency and market-access requirements for AI systems.",
+      "tags": [
+        "标准",
+        "合规",
+        "治理"
+      ],
+      "region": "EU",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "CSA AI Controls Matrix",
+      "url": "https://cloudsecurityalliance.org/artifacts/ai-controls-matrix",
+      "section": "resources",
+      "desc": "云安全联盟的 AI 控制矩阵，把控制项映射到 ISO 42001、NIST AI RMF 等框架，供云上 AI 安全评估使用。",
+      "desc_en": "The Cloud Security Alliance's AI Controls Matrix, mapping controls to frameworks such as ISO 42001 and the NIST AI RMF for cloud AI assessments.",
+      "tags": [
+        "标准",
+        "合规",
+        "框架"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "OWASP AI Exchange",
+      "url": "https://owaspai.org/",
+      "section": "resources",
+      "desc": "OWASP 的 AI 安全知识库，汇总 AI 威胁、控制措施与标准映射，是开放协作的 AI 安全指南。",
+      "desc_en": "OWASP's open AI security knowledge base, consolidating AI threats, controls and standards mappings.",
+      "tags": [
+        "标准",
+        "框架",
+        "知识库"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "UK NCSC Guidelines for Secure AI System Development",
+      "url": "https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development",
+      "section": "resources",
+      "desc": "英国 NCSC 与美国 CISA 等联合发布的 AI 系统开发安全指南，覆盖设计、开发、部署与运维四个阶段。",
+      "desc_en": "Joint guidance from the UK NCSC, US CISA and partners on secure AI system development, covering design, development, deployment and operation.",
+      "tags": [
+        "标准",
+        "合规",
+        "框架"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "CISA Deploying AI Systems Securely",
+      "url": "https://www.cisa.gov/resources-tools/resources/deploying-ai-systems-securely",
+      "section": "resources",
+      "desc": "美国 CISA 发布的 AI 系统安全部署指南，面向部署方给出威胁缓解与运维实践建议。",
+      "desc_en": "CISA guidance for deploying AI systems securely, with threat mitigations and operational practices for deployers.",
+      "tags": [
+        "标准",
+        "合规"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "IMDA Model AI Governance Framework for Generative AI",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/model-ai-governance-framework-for-generative-ai",
+      "section": "resources",
+      "desc": "新加坡 IMDA 的生成式 AI 治理框架，从九个维度提出治理建议，供企业落地生成式 AI 时参考。",
+      "desc_en": "Singapore IMDA's governance framework for generative AI, offering recommendations across nine dimensions for organizations deploying GenAI.",
+      "tags": [
+        "标准",
+        "合规",
+        "治理"
+      ],
+      "region": "SG",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "ENISA AI Cybersecurity Challenges",
+      "url": "https://www.enisa.europa.eu/publications/artificial-intelligence-cybersecurity-challenges",
+      "section": "resources",
+      "desc": "欧盟 ENISA 发布的 AI 网络安全挑战报告，梳理 AI 全生命周期的威胁态势与安全建议。",
+      "desc_en": "ENISA's report on AI cybersecurity challenges, surveying threats and recommendations across the AI lifecycle.",
+      "tags": [
+        "标准",
+        "威胁分析",
+        "合规"
+      ],
+      "region": "EU",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "NIST AI 800-1 (Managing Misuse Risk for Dual-Use Foundation Models)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-1.ipd.pdf",
+      "section": "resources",
+      "desc": "NIST 关于双用途基础模型滥用风险管理的初始公开草案，提出模型开发者可采用的风险管理实践。",
+      "desc_en": "NIST's initial public draft on managing misuse risk for dual-use foundation models, outlining risk-management practices for model developers.",
+      "tags": [
+        "标准",
+        "治理",
+        "合规"
+      ],
+      "added": "2026-12-11"
     }
   ]
 }
