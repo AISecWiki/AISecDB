@@ -15,11 +15,14 @@ LICENSE         数据与 Schema 的许可
 - `$schema`：可选的 Schema 引用，指向 `schema.json`。
 - `name`、`description`、`updated`：数据集名称、说明和最后修改日期（YYYY-MM-DD）。
 - `sections`：板块数组，顺序即展示顺序。每项包含 `key`、`zh`、`en`，可选 `color`、`desc`、`desc_en`。
-- `entries`：实体数组。当前 147 条，按板块分为：
+- `entries`：实体数组。当前 205 条，按板块分为：
   - `companies` AI 安全公司 41 条
   - `opensource` 开源项目 44 条
   - `articles` 文章与专栏 18 条
   - `resources` 标准与数据集 44 条
+  - `scholars` AI 安全学者 28 条
+  - `journals` 期刊 12 条
+  - `conferences` 会议 18 条
 
 实体字段：
 
@@ -47,7 +50,7 @@ curl -s https://raw.githubusercontent.com/AISecWiki/AISecDB/main/entries.json \
   | jq -r '.entries[] | select(.tags | index("MCP")) | .name'
 ```
 
-在站点中使用：aisecwiki.github.io 通过 `scripts/pull-data.js` 把 `entries.json` 同步为 `data/entries.js`，再由 `scripts/gen-static.js` 预渲染，当前只保留 `resources` 板块。更新数据后依次运行：
+在站点中使用：aisecwiki.github.io 通过 `scripts/pull-data.js` 把 `entries.json` 同步为 `data/entries.js`，再由 `scripts/gen-static.js` 预渲染，当前保留 `resources`、`scholars`、`journals`、`conferences` 板块。更新数据后依次运行：
 
 ```bash
 node scripts/pull-data.js --local ../AISecDB/entries.json

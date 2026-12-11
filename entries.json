@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "name": "AISecDB",
-  "description": "AI 安全知识图谱数据集：企业、开源项目、文章与专栏、标准与数据集，以及它们之间的标签关系。",
+  "description": "AI 安全知识图谱数据集：企业、开源项目、文章与专栏、标准与数据集、学者、期刊与会议，以及它们之间的标签关系。",
   "updated": "2026-12-11",
   "sections": [
     {
@@ -35,6 +35,30 @@
       "color": "#FB5607",
       "desc": "框架、威胁矩阵、评测集 —— 写方案和做检测时绕不开的那几份。",
       "desc_en": "Frameworks, threat matrices and eval sets — the handful you cannot avoid when writing a plan or building detections."
+    },
+    {
+      "key": "scholars",
+      "zh": "AI 安全学者",
+      "en": "Scholars",
+      "color": "#3A86FF",
+      "desc": "把研究方向和代表工作对上号的人。按方向索引，顺着论文和项目找到源头。",
+      "desc_en": "The people behind the work, indexed by research direction, so a paper or project leads back to its source."
+    },
+    {
+      "key": "journals",
+      "zh": "期刊",
+      "en": "Journals",
+      "color": "#FFBE0B",
+      "desc": "发 AI 安全论文的期刊。投稿、审稿和追进展之前，先认准这几本。",
+      "desc_en": "Journals that publish AI security work — know the venues before you submit, review or follow the field."
+    },
+    {
+      "key": "conferences",
+      "zh": "会议",
+      "en": "Conferences",
+      "color": "#2A9D8F",
+      "desc": "论文首发和同行见面的地方：顶会、专业会议与研讨会。",
+      "desc_en": "Where papers debut and the community meets: top conferences, specialized venues and workshops."
     }
   ],
   "entries": [
@@ -2022,6 +2046,824 @@
         "标准",
         "治理",
         "合规"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Dawn Song",
+      "url": "https://dawnsong.io/",
+      "section": "scholars",
+      "desc": "加州大学伯克利分校计算机科学教授，研究 AI 安全、对抗机器学习与隐私，近年重点转向智能体安全和大模型攻防。",
+      "desc_en": "Professor of Computer Science at UC Berkeley working on AI security, adversarial machine learning and privacy, with recent focus on agentic AI security and LLM attacks.",
+      "tags": [
+        "LLM 安全",
+        "对抗攻防",
+        "隐私",
+        "智能体安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Bo Li",
+      "url": "https://aisecure.github.io/",
+      "section": "scholars",
+      "desc": "伊利诺伊大学厄巴纳-香槟分校计算机科学副教授，研究 AI 安全与可信机器学习，覆盖对抗鲁棒性、后门和大模型安全评估。",
+      "desc_en": "Associate Professor of Computer Science at UIUC working on AI security and trustworthy machine learning, including adversarial robustness, backdoors and LLM safety evaluation.",
+      "tags": [
+        "模型安全",
+        "对抗攻防",
+        "LLM 安全",
+        "评估",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Florian Tramèr",
+      "url": "https://floriantramer.com/",
+      "section": "scholars",
+      "desc": "苏黎世联邦理工学院计算机科学助理教授，研究机器学习安全与隐私，关注大模型的对抗行为和长期安全威胁。",
+      "desc_en": "Assistant Professor of Computer Science at ETH Zurich working on machine learning security and privacy, with a focus on adversarial LLM behavior and long-term threats.",
+      "tags": [
+        "LLM 安全",
+        "隐私",
+        "对抗攻防",
+        "学者"
+      ],
+      "region": "CH",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Nicolas Papernot",
+      "url": "https://www.papernot.fr/",
+      "section": "scholars",
+      "desc": "多伦多大学电气与计算机工程、计算机科学副教授，研究机器学习与安全、隐私的交叉，涵盖对抗样本、模型窃取与隐私保护。",
+      "desc_en": "Associate Professor at the University of Toronto working at the intersection of security, privacy and machine learning, including adversarial examples, model stealing and privacy protection.",
+      "tags": [
+        "对抗攻防",
+        "隐私",
+        "模型安全",
+        "学者"
+      ],
+      "region": "CA",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Aleksander Mądry",
+      "url": "https://madry.mit.edu/",
+      "section": "scholars",
+      "desc": "麻省理工学院电气工程与计算机科学教授，研究对抗鲁棒性、优化与可信机器学习，目前借调至 OpenAI。",
+      "desc_en": "Professor of EECS at MIT working on adversarial robustness, optimization and trustworthy machine learning; currently on leave at OpenAI.",
+      "tags": [
+        "对抗攻防",
+        "鲁棒性",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Zico Kolter",
+      "url": "https://zicokolter.com/",
+      "section": "scholars",
+      "desc": "卡内基梅隆大学机器学习系教授兼主任，研究深度学习鲁棒性、安全性以及数据对模型行为的影响。",
+      "desc_en": "Professor and Director of the Machine Learning Department at Carnegie Mellon University, working on deep learning robustness, safety and how data shapes model behavior.",
+      "tags": [
+        "鲁棒性",
+        "模型安全",
+        "评估",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Somesh Jha",
+      "url": "https://pages.cs.wisc.edu/~jha/",
+      "section": "scholars",
+      "desc": "威斯康星大学麦迪逊分校计算机科学教授，研究对抗机器学习、隐私与形式化安全方法的交叉。",
+      "desc_en": "Professor of Computer Sciences at the University of Wisconsin–Madison working at the intersection of adversarial machine learning, privacy and formal security methods.",
+      "tags": [
+        "对抗攻防",
+        "隐私",
+        "鲁棒性",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Vitaly Shmatikov",
+      "url": "https://www.cs.cornell.edu/~shmat/",
+      "section": "scholars",
+      "desc": "康奈尔科技校区教授，研究机器学习隐私与安全，包括成员推断、模型泄露和大模型隐私风险。",
+      "desc_en": "Professor at Cornell Tech working on machine learning privacy and security, including membership inference, model leakage and privacy risks of large language models.",
+      "tags": [
+        "隐私",
+        "成员推断",
+        "LLM 安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Reza Shokri",
+      "url": "https://www.comp.nus.edu.sg/~reza/",
+      "section": "scholars",
+      "desc": "新加坡国立大学计算机科学副教授，研究数据隐私与可信机器学习，聚焦隐私风险度量、成员推断和隐私保护学习。",
+      "desc_en": "Associate Professor of Computer Science at the National University of Singapore working on data privacy and trustworthy machine learning, including privacy risk measurement, membership inference and privacy-preserving learning.",
+      "tags": [
+        "隐私",
+        "成员推断",
+        "联邦学习",
+        "学者"
+      ],
+      "region": "SG",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Martin Vechev",
+      "url": "https://www.sri.inf.ethz.ch/people/martin",
+      "section": "scholars",
+      "desc": "苏黎世联邦理工学院计算机科学教授，领导 SRI 实验室，研究 AI 安全、可信机器学习与程序分析。",
+      "desc_en": "Full Professor of Computer Science at ETH Zurich leading the SRI Lab, working on AI safety, trustworthy machine learning and program analysis.",
+      "tags": [
+        "模型安全",
+        "鲁棒性",
+        "LLM 安全",
+        "学者"
+      ],
+      "region": "CH",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Nicholas Carlini",
+      "url": "https://nicholas.carlini.com/",
+      "section": "scholars",
+      "desc": "Anthropic 研究科学家，研究机器学习与计算机安全的交叉，聚焦大模型攻击、对抗样本和模型窃取。",
+      "desc_en": "Research Scientist at Anthropic working at the intersection of machine learning and computer security, with a focus on LLM attacks, adversarial examples and model stealing.",
+      "tags": [
+        "LLM 安全",
+        "对抗攻防",
+        "红队",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Dan Hendrycks",
+      "url": "https://danhendrycks.com/",
+      "section": "scholars",
+      "desc": "AI 安全中心（Center for AI Safety）执行主任，研究 AI 安全、鲁棒性与风险评估，主导 MMLU 等评测基准。",
+      "desc_en": "Executive Director of the Center for AI Safety, working on AI safety, robustness and risk evaluation, and leading benchmarks such as MMLU.",
+      "tags": [
+        "安全对齐",
+        "评估",
+        "评测集",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Jacob Steinhardt",
+      "url": "https://jsteinhardt.stat.berkeley.edu/",
+      "section": "scholars",
+      "desc": "加州大学伯克利分校统计与电气工程/计算机科学副教授，研究 AI 对齐、鲁棒性与前沿模型行为理解。",
+      "desc_en": "Associate Professor of Statistics and EECS at UC Berkeley working on AI alignment, robustness and understanding the behavior of frontier models.",
+      "tags": [
+        "安全对齐",
+        "评估",
+        "鲁棒性",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Percy Liang",
+      "url": "https://cs.stanford.edu/~pliang/",
+      "section": "scholars",
+      "desc": "斯坦福大学计算机科学教授，研究基础模型、机器学习鲁棒性与可信评测，主导 HELM 等评测工作。",
+      "desc_en": "Professor of Computer Science at Stanford University working on foundation models, machine learning robustness and trustworthy evaluation, including the HELM benchmark.",
+      "tags": [
+        "LLM 安全",
+        "评测集",
+        "鲁棒性",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Kai-Wei Chang",
+      "url": "http://web.cs.ucla.edu/~kwchang/",
+      "section": "scholars",
+      "desc": "加州大学洛杉矶分校计算机科学教授，研究可信自然语言处理与大模型系统，关注鲁棒性、公平性和安全评测。",
+      "desc_en": "Professor of Computer Science at UCLA working on trustworthy natural language processing and LLM systems, with a focus on robustness, fairness and safety evaluation.",
+      "tags": [
+        "LLM 安全",
+        "评估",
+        "鲁棒性",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Emiliano De Cristofaro",
+      "url": "https://emilianodc.com/",
+      "section": "scholars",
+      "desc": "加州大学河滨分校计算机科学教授，研究安全与隐私技术，近年关注大模型隐私泄露与滥用测量。",
+      "desc_en": "Professor of Computer Science at UC Riverside working on security and privacy technologies, with recent focus on LLM privacy leakage and abuse measurement.",
+      "tags": [
+        "隐私",
+        "LLM 安全",
+        "数据安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Yevgeniy Vorobeychik",
+      "url": "https://engineering.washu.edu/faculty/Yevgeniy-Vorobeychik.html",
+      "section": "scholars",
+      "desc": "圣路易斯华盛顿大学计算机科学与工程教授，研究博弈论与对抗机器学习，构建可信 AI 系统。",
+      "desc_en": "Professor of Computer Science and Engineering at Washington University in St. Louis, working on game theory and adversarial machine learning for trustworthy AI systems.",
+      "tags": [
+        "对抗攻防",
+        "鲁棒性",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Siwei Lyu",
+      "url": "https://cse.buffalo.edu/~siweilyu/",
+      "section": "scholars",
+      "desc": "纽约州立大学布法罗分校杰出教授，研究媒体取证与深伪检测，关注生成式 AI 的安全和真实性验证。",
+      "desc_en": "SUNY Distinguished Professor at the University at Buffalo working on media forensics and deepfake detection, with a focus on the security and authenticity of generative AI.",
+      "tags": [
+        "深伪检测",
+        "模型安全",
+        "数据安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Huan Zhang",
+      "url": "https://huan-zhang.com/",
+      "section": "scholars",
+      "desc": "伊利诺伊大学厄巴纳-香槟分校电子与计算机工程助理教授，研究可信 AI、神经网络形式化验证与对抗鲁棒性。",
+      "desc_en": "Assistant Professor of ECE at UIUC working on trustworthy AI, formal verification of neural networks and adversarial robustness.",
+      "tags": [
+        "鲁棒性",
+        "对抗攻防",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Sijia Liu",
+      "url": "https://lsjxjtu.github.io/",
+      "section": "scholars",
+      "desc": "密歇根州立大学计算机科学与工程副教授，研究可信机器学习、对抗鲁棒性与大模型安全优化。",
+      "desc_en": "Associate Professor of Computer Science and Engineering at Michigan State University working on trustworthy machine learning, adversarial robustness and LLM security optimization.",
+      "tags": [
+        "对抗攻防",
+        "鲁棒性",
+        "LLM 安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Xiangyu Zhang",
+      "url": "https://www.cs.purdue.edu/homes/xyzhang/",
+      "section": "scholars",
+      "desc": "普渡大学计算机科学教授，研究 AI 安全、软件分析与网络取证，专注软件及 AI 系统中的漏洞检测和故障诊断。",
+      "desc_en": "Professor of Computer Science at Purdue University working on AI security, software analysis and cyber forensics, with a focus on vulnerability detection and failure diagnosis in software and AI systems.",
+      "tags": [
+        "模型安全",
+        "漏洞",
+        "网络攻防",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Jun Zhu",
+      "url": "https://ml.cs.tsinghua.edu.cn/~jun/index.shtml",
+      "section": "scholars",
+      "desc": "清华大学计算机科学与技术系教授，研究概率机器学习、贝叶斯深度学习与对抗鲁棒性。",
+      "desc_en": "Professor in the Department of Computer Science and Technology at Tsinghua University, working on probabilistic machine learning, Bayesian deep learning and adversarial robustness.",
+      "tags": [
+        "对抗攻防",
+        "鲁棒性",
+        "模型安全",
+        "学者"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Minlie Huang",
+      "url": "https://coai.cs.tsinghua.edu.cn/hml",
+      "section": "scholars",
+      "desc": "清华大学计算机科学与技术系教授，研究自然语言处理、对话系统与大模型，关注 AI 对齐、安全和伦理。",
+      "desc_en": "Full Professor in the Department of Computer Science and Technology at Tsinghua University, working on NLP, dialogue systems and LLMs, with a focus on AI alignment, safety and ethics.",
+      "tags": [
+        "LLM 安全",
+        "安全对齐",
+        "评估",
+        "学者"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Qiang Yang",
+      "url": "https://www.cse.ust.hk/~qyang/",
+      "section": "scholars",
+      "desc": "香港科技大学计算机科学与工程荣休教授，研究迁移学习与联邦学习，关注分布式机器学习中的数据隐私。",
+      "desc_en": "Professor Emeritus of Computer Science and Engineering at HKUST, working on transfer learning and federated learning, with a focus on data privacy in distributed machine learning.",
+      "tags": [
+        "联邦学习",
+        "隐私",
+        "数据安全",
+        "学者"
+      ],
+      "region": "HK",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Baoyuan Wu",
+      "url": "https://sai.cuhk.edu.cn/en/teacher/121",
+      "section": "scholars",
+      "desc": "香港中文大学（深圳）人工智能学院副教授，研究人工智能安全与隐私、可信 AI 及计算机视觉，涵盖对抗攻击和后门。",
+      "desc_en": "Associate Professor at the School of Artificial Intelligence, CUHK-Shenzhen, working on AI security and privacy, trustworthy AI and computer vision, including adversarial attacks and backdoors.",
+      "tags": [
+        "对抗攻防",
+        "后门",
+        "模型安全",
+        "学者"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Yisen Wang",
+      "url": "https://yisenwang.github.io/",
+      "section": "scholars",
+      "desc": "北京大学智能学院助理教授，研究学习理论、AI 安全与大模型推理，关注对抗鲁棒性和后门攻防。",
+      "desc_en": "Tenure-track Assistant Professor at the School of Intelligence Science and Technology, Peking University, working on learning theory, AI safety and LLM reasoning, including adversarial robustness and backdoor attacks.",
+      "tags": [
+        "对抗攻防",
+        "后门",
+        "LLM 安全",
+        "学者"
+      ],
+      "region": "CN",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Mario Fritz",
+      "url": "https://cispa.de/en/people/mario.fritz",
+      "section": "scholars",
+      "desc": "CISPA 亥姆霍兹信息安全中心教授、萨尔大学教授，研究可信 AI，聚焦信息安全与机器学习的交叉。",
+      "desc_en": "Professor at the CISPA Helmholtz Center for Information Security and Saarland University, working on trustworthy AI at the intersection of information security and machine learning.",
+      "tags": [
+        "模型安全",
+        "隐私",
+        "对抗攻防",
+        "学者"
+      ],
+      "region": "DE",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Yarin Gal",
+      "url": "https://www.cs.ox.ac.uk/people/yarin.gal/website/",
+      "section": "scholars",
+      "desc": "牛津大学机器学习教授，领导 OATML 团队，研究 AI 安全、不确定性量化与大模型风险评估。",
+      "desc_en": "Professor of Machine Learning at the University of Oxford, leading the OATML group, working on AI safety, uncertainty quantification and LLM risk assessment.",
+      "tags": [
+        "安全对齐",
+        "LLM 安全",
+        "评估",
+        "学者"
+      ],
+      "region": "UK",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "IEEE Transactions on Dependable and Secure Computing (TDSC)",
+      "url": "https://www.computer.org/csdl/journal/tq",
+      "section": "journals",
+      "desc": "IEEE Computer Society 旗下的可靠与安全计算汇刊，覆盖系统可靠性、安全与隐私保护，是系统安全方向的重要期刊。",
+      "desc_en": "IEEE Computer Society's transactions on dependable and secure computing, covering system dependability, security and privacy.",
+      "tags": [
+        "期刊",
+        "系统安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "IEEE Transactions on Information Forensics and Security (TIFS)",
+      "url": "https://www.computer.org/csdl/journal/tf",
+      "section": "journals",
+      "desc": "IEEE 的信息取证与安全汇刊，覆盖数字取证、隐私保护、生物识别与对抗攻击等方向。",
+      "desc_en": "IEEE's transactions on information forensics and security, covering digital forensics, privacy, biometrics and adversarial attacks.",
+      "tags": [
+        "期刊",
+        "隐私",
+        "系统安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "IEEE Security & Privacy",
+      "url": "https://www.computer.org/csdl/magazine/sp",
+      "section": "journals",
+      "desc": "IEEE Computer Society 的安全与隐私杂志，兼顾研究前沿与工程实践，覆盖系统安全、隐私与应用安全。",
+      "desc_en": "IEEE Computer Society's security and privacy magazine, bridging research and practice across systems security, privacy and applied security.",
+      "tags": [
+        "期刊",
+        "系统安全",
+        "隐私"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "ACM Transactions on Privacy and Security (TOPS)",
+      "url": "https://dl.acm.org/journal/tops",
+      "section": "journals",
+      "desc": "ACM 的隐私与安全汇刊，覆盖隐私保护、系统安全、应用密码学与安全分析。",
+      "desc_en": "ACM's transactions on privacy and security, covering privacy protection, systems security, applied cryptography and security analysis.",
+      "tags": [
+        "期刊",
+        "隐私",
+        "系统安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Digital Threats: Research and Practice (DTRAP)",
+      "url": "https://dl.acm.org/journal/dtrap",
+      "section": "journals",
+      "desc": "ACM 的数字威胁研究与实践期刊，关注网络威胁、防御技术与真实安全实践。",
+      "desc_en": "ACM's journal on digital threats, focusing on cyber threats, defenses and real-world security practice.",
+      "tags": [
+        "期刊",
+        "系统安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Computers & Security",
+      "url": "https://www.sciencedirect.com/journal/computers-and-security",
+      "section": "journals",
+      "desc": "Elsevier 出版的网络安全期刊，覆盖系统安全、网络攻防、隐私与应用安全等方向。",
+      "desc_en": "Elsevier's computers and security journal, covering systems security, network defense, privacy and applied security.",
+      "tags": [
+        "期刊",
+        "系统安全",
+        "网络攻防"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Journal of Cybersecurity",
+      "url": "https://academic.oup.com/cybersecurity",
+      "section": "journals",
+      "desc": "牛津大学出版社的跨学科网络安全期刊，涵盖技术、社会、政策与治理层面的安全问题。",
+      "desc_en": "Oxford University Press's interdisciplinary cybersecurity journal, spanning technical, social, policy and governance dimensions.",
+      "tags": [
+        "期刊",
+        "系统安全",
+        "治理"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Cybersecurity (Springer)",
+      "url": "https://link.springer.com/journal/42400",
+      "section": "journals",
+      "desc": "Springer 出版的网络安全期刊，覆盖网络、系统、数据与应用安全。",
+      "desc_en": "Springer's cybersecurity journal, covering network, system, data and application security.",
+      "tags": [
+        "期刊",
+        "系统安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "International Journal of Information Security",
+      "url": "https://link.springer.com/journal/10207",
+      "section": "journals",
+      "desc": "Springer 的信息安全国际期刊，覆盖密码学、系统安全、隐私与安全协议。",
+      "desc_en": "Springer's International Journal of Information Security, covering cryptography, systems security, privacy and security protocols.",
+      "tags": [
+        "期刊",
+        "隐私",
+        "系统安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "AI and Ethics",
+      "url": "https://link.springer.com/journal/43681",
+      "section": "journals",
+      "desc": "Springer 的 AI 伦理期刊，关注 AI 治理、安全、公平与责任等议题。",
+      "desc_en": "Springer's AI and Ethics journal, addressing AI governance, safety, fairness and accountability.",
+      "tags": [
+        "期刊",
+        "AI 安全",
+        "治理"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "EURASIP Journal on Information Security",
+      "url": "https://link.springer.com/journal/13635",
+      "section": "journals",
+      "desc": "EURASIP 与 Springer 合作的信息安全期刊，覆盖密码、网络安全与隐私保护。",
+      "desc_en": "EURASIP's information security journal, published with Springer, covering cryptography, network security and privacy.",
+      "tags": [
+        "期刊",
+        "系统安全",
+        "隐私"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Journal of Surveillance, Security and Safety",
+      "url": "https://www.oaepublish.com/jsss",
+      "section": "journals",
+      "desc": "OAE Publishing 的开放获取期刊，覆盖监控、网络安全、安全工程与机器学习应用。",
+      "desc_en": "OAE Publishing's open-access journal covering surveillance, cybersecurity, security engineering and machine-learning applications.",
+      "tags": [
+        "期刊",
+        "系统安全",
+        "网络攻防"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "IEEE Symposium on Security and Privacy (S&P)",
+      "url": "https://www.ieee-security.org/TC/SP-Index.html",
+      "section": "conferences",
+      "desc": "IEEE 计算机学会安全与隐私技术委员会主办的旗舰学术会议，覆盖系统安全、隐私、密码与 AI 安全，是安全领域四大顶会之一。",
+      "desc_en": "IEEE Computer Society's flagship security and privacy symposium, covering systems security, privacy, cryptography and AI security; one of the four top security conferences.",
+      "tags": [
+        "会议",
+        "顶会",
+        "系统安全",
+        "学术"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "ACM Conference on Computer and Communications Security (CCS)",
+      "url": "https://www.sigsac.org/ccs.html",
+      "section": "conferences",
+      "desc": "ACM SIGSAC 主办的旗舰安全会议，覆盖计算机与通信安全全领域，与 S&P、USENIX Security、NDSS 并称安全四大顶会。",
+      "desc_en": "ACM SIGSAC's flagship security conference, covering all areas of computer and communications security; one of the four top security conferences.",
+      "tags": [
+        "会议",
+        "顶会",
+        "系统安全",
+        "学术"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "USENIX Security Symposium",
+      "url": "https://www.usenix.org/conferences/byname/108",
+      "section": "conferences",
+      "desc": "USENIX 主办的旗舰安全学术会议，侧重系统、网络与实用安全研究，是安全四大顶会之一。",
+      "desc_en": "USENIX's flagship security symposium, emphasizing systems, network and practical security research; one of the four top security conferences.",
+      "tags": [
+        "会议",
+        "顶会",
+        "系统安全",
+        "学术"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Network and Distributed System Security Symposium (NDSS)",
+      "url": "https://www.ndss-symposium.org/",
+      "section": "conferences",
+      "desc": "Internet Society 主办的网络与分布式系统安全研讨会，聚焦网络、系统与新兴安全议题，是安全四大顶会之一。",
+      "desc_en": "The Internet Society's symposium on network and distributed system security, covering networks, systems and emerging security topics; one of the four top security conferences.",
+      "tags": [
+        "会议",
+        "顶会",
+        "网络攻防",
+        "学术"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "IEEE European Symposium on Security and Privacy (EuroS&P)",
+      "url": "https://eurosp2026.ieee-security.org/",
+      "section": "conferences",
+      "desc": "IEEE 的欧洲安全与隐私学术会议，覆盖系统安全、隐私、密码与机器学习安全。",
+      "desc_en": "IEEE's European symposium on security and privacy, covering systems security, privacy, cryptography and machine-learning security.",
+      "tags": [
+        "会议",
+        "学术",
+        "系统安全",
+        "隐私"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "International Symposium on Research in Attacks, Intrusions and Defenses (RAID)",
+      "url": "https://raid2026.org/",
+      "section": "conferences",
+      "desc": "聚焦入侵检测、攻击分析与恶意代码防御的国际学术会议，强调实战与系统安全。",
+      "desc_en": "An international symposium on intrusion detection, attack analysis and malware defense, with an emphasis on practical systems security.",
+      "tags": [
+        "会议",
+        "学术",
+        "网络攻防"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Annual Computer Security Applications Conference (ACSAC)",
+      "url": "https://www.acsac.org/",
+      "section": "conferences",
+      "desc": "IEEE 计算机学会的应用安全年度会议，关注可落地的安全技术、工程实践与案例。",
+      "desc_en": "IEEE Computer Society's annual applied security conference, focused on deployable security technology and engineering practice.",
+      "tags": [
+        "会议",
+        "学术",
+        "系统安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "European Symposium on Research in Computer Security (ESORICS)",
+      "url": "https://sites.google.com/di.uniroma1.it/esorics2026/",
+      "section": "conferences",
+      "desc": "欧洲历史最久的计算机安全学术会议之一，覆盖系统、网络、隐私与 AI 安全，2026 年在罗马举办。",
+      "desc_en": "One of Europe's longest-running computer security symposia, covering systems, networks, privacy and AI security; held in Rome in 2026.",
+      "tags": [
+        "会议",
+        "学术",
+        "系统安全",
+        "隐私"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "ACM Asia Conference on Computer and Communications Security (AsiaCCS)",
+      "url": "https://asiaccs2025.hust.edu.vn/",
+      "section": "conferences",
+      "desc": "ACM SIGSAC 的亚洲计算机与通信安全会议，覆盖系统、网络、隐私与机器学习安全。",
+      "desc_en": "ACM SIGSAC's Asian conference on computer and communications security, covering systems, networks, privacy and machine-learning security.",
+      "tags": [
+        "会议",
+        "学术",
+        "系统安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Black Hat",
+      "url": "https://www.blackhat.com/",
+      "section": "conferences",
+      "desc": "Informa 主办的工业安全会议，以 Briefings、培训与 Arsenal 工具展示为主，覆盖漏洞研究与实战攻防。",
+      "desc_en": "Informa's industry security conference, built around Briefings, trainings and Arsenal tool demos, covering vulnerability research and hands-on offense.",
+      "tags": [
+        "会议",
+        "工业",
+        "网络攻防"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "DEF CON",
+      "url": "https://defcon.org/",
+      "section": "conferences",
+      "desc": "历史悠久的黑客与安全社区大会，涵盖攻防研究、硬件安全、社会工程与 AI 安全等议题。",
+      "desc_en": "A long-running hacker and security community conference covering offense research, hardware security, social engineering and AI security.",
+      "tags": [
+        "会议",
+        "工业",
+        "网络攻防"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "NeurIPS Datasets and Benchmarks Track",
+      "url": "https://datasets-benchmarks-proceedings.neurips.cc/",
+      "section": "conferences",
+      "desc": "NeurIPS 的数据集与基准 track，发布和评测机器学习数据集与基准，近年成为 AI 安全评测的重要发表场所。",
+      "desc_en": "The Datasets and Benchmarks track of NeurIPS, publishing and evaluating machine-learning datasets and benchmarks, including AI safety and security evaluations.",
+      "tags": [
+        "会议",
+        "学术",
+        "评测集",
+        "AI 安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "International Conference on Learning Representations (ICLR)",
+      "url": "https://iclr.cc/",
+      "section": "conferences",
+      "desc": "深度学习领域的国际学术会议，近年大量收录对抗鲁棒性、模型对齐与 AI 安全研究。",
+      "desc_en": "An international conference on learning representations, with a growing body of work on adversarial robustness, alignment and AI security.",
+      "tags": [
+        "会议",
+        "学术",
+        "AI 安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "International Conference on Machine Learning (ICML)",
+      "url": "https://icml.cc/",
+      "section": "conferences",
+      "desc": "机器学习领域顶级学术会议，覆盖对抗攻击、模型隐私、鲁棒性与安全对齐等方向。",
+      "desc_en": "A leading machine-learning conference covering adversarial attacks, model privacy, robustness and safety alignment.",
+      "tags": [
+        "会议",
+        "学术",
+        "AI 安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "ACM Workshop on Artificial Intelligence and Security (AISec)",
+      "url": "https://aisec.cc/",
+      "section": "conferences",
+      "desc": "ACM CCS 旗下的 AI 与安全研讨会，聚焦机器学习在安全攻防中的应用及 AI 系统自身安全。",
+      "desc_en": "An ACM CCS workshop on AI and security, covering machine learning for security as well as the security of AI systems.",
+      "tags": [
+        "会议",
+        "研讨会",
+        "AI 安全"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Conference on Applied Machine Learning for Information Security (CAMLIS)",
+      "url": "https://www.camlis.org/",
+      "section": "conferences",
+      "desc": "面向应用机器学习的网络安全会议，连接学术界与产业界，关注 ML 在检测、攻防与情报中的应用。",
+      "desc_en": "A conference on applied machine learning for information security, connecting academia and industry on ML for detection, defense and intelligence.",
+      "tags": [
+        "会议",
+        "研讨会",
+        "AI 安全",
+        "网络攻防"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)",
+      "url": "https://satml.org/",
+      "section": "conferences",
+      "desc": "IEEE 的安全与可信机器学习会议，聚焦模型鲁棒性、隐私、可解释性与对齐。",
+      "desc_en": "IEEE's conference on secure and trustworthy machine learning, focusing on robustness, privacy, interpretability and alignment.",
+      "tags": [
+        "会议",
+        "学术",
+        "AI 安全",
+        "隐私"
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "name": "USENIX Workshop on Offensive Technologies (WOOT)",
+      "url": "https://www.usenix.org/conference/woot26",
+      "section": "conferences",
+      "desc": "USENIX Security 旗下的攻防安全研讨会，关注漏洞利用、攻防工具与实战安全研究。",
+      "desc_en": "USENIX Security's workshop on offensive technologies, covering exploitation, offensive tooling and practical security research.",
+      "tags": [
+        "会议",
+        "研讨会",
+        "网络攻防"
       ],
       "added": "2026-12-11"
     }
