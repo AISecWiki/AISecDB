@@ -1,36 +1,3 @@
-AISecDB —— AI 安全知识图谱数据集
-Copyright (c) 2026 AISec123
-https://github.com/AISec123/AISecDB
-
-======================================================================
-一、数据：CC BY-NC-SA 4.0
-======================================================================
-
-entries.json 中的实体信息、描述、标签与板块编排，按 Creative Commons
-Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）
-许可提供。
-
-许可摘要（中文，非法律文本）：
-  https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans
-许可全文（英文，权威版本）：
-  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
-
-要点：
-
-- 署名：保留 AISec123 与来源链接，并注明是否修改过。
-- 非商业：不得用于商业目的。商业授权需另行取得，请在
-  https://github.com/AISec123/AISecDB/issues 联系我们。
-- 相同方式共享：修改、合并后的数据必须以同一许可分发。
-- 无担保：数据按「现状」提供，不保证准确、完整或适用于特定用途。
-- 商标与第三方权利不在本许可范围内。各公司名称、产品名与 logo
-  归其各自所有者。
-
-说明：以上只是要点摘要，以 CC BY-NC-SA 4.0 全文为准。
-
-======================================================================
-二、schema.json：MIT
-======================================================================
-
 MIT License
 
 Copyright (c) 2026 AISec123

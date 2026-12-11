@@ -58,4 +58,4 @@ node scripts/gen-static.js
 
 > AISecWiki. AISecDB: AI 安全知识图谱数据集. 2026. https://github.com/AISecWiki/AISecDB
 
-数据采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)（非商业使用、署名、相同方式共享）；`schema.json` 采用 MIT。全文见 [`LICENSE`](./LICENSE)。
+本项目（含数据与 Schema）采用 MIT 许可证，全文见 [`LICENSE`](./LICENSE)。
