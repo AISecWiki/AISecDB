@@ -15,12 +15,12 @@ LICENSE         数据与 Schema 的许可
 - `$schema`：可选的 Schema 引用，指向 `schema.json`。
 - `name`、`description`、`updated`：数据集名称、说明和最后修改日期（YYYY-MM-DD）。
 - `sections`：板块数组，顺序即展示顺序。每项包含 `key`、`zh`、`en`，可选 `color`、`desc`、`desc_en`。
-- `entries`：实体数组。当前 205 条，按板块分为：
+- `entries`：实体数组。当前 224 条，按板块分为：
   - `companies` AI 安全公司 41 条
   - `opensource` 开源项目 44 条
   - `articles` 文章与专栏 18 条
   - `resources` 标准与数据集 44 条
-  - `scholars` AI 安全学者 28 条
+  - `scholars` AI 安全学者 47 条
   - `journals` 期刊 12 条
   - `conferences` 会议 18 条
 
@@ -28,6 +28,8 @@ LICENSE         数据与 Schema 的许可
 
 - 必填：`name`、`url`、`section`。
 - 可选：`desc`、`desc_en`、`tags`、`star`、`region`、`logo`、`post`、`github`、`status`、`added`。
+- 学者补充字段（可选，其它板块可省略）：`affiliation` / `affiliation_en`（单位）、`role` / `role_en`（职位）、`bio` / `bio_en`（详细简介，缺省回落 `desc`）、`research` / `research_en`（研究方向数组）、`highlights` / `highlights_en`（代表性信息数组）。带 `_en` 的字段缺省回落中文，站点的学者详情弹窗按字段是否存在逐行显隐。
+- 期刊/会议补充字段（可选）：`venue`（AMiner 场馆元数据对象），可含 `id`、`name` / `name_en` / `name_zh`、`type` / `type_label`、`issn` / `eissn`、`jif`、`publisher` 以及 `ccf` / `cas` / `jcr` / `other_categories` 分区数组（每项含 `category`、`quartile`、`year`，`other_categories` 另含 `source`）；空值不写入对应字段。
 - `section` 必须指向 `sections[].key`；`logo` 只接受 `assets/logos/` 开头的本地路径；`tags` 是跨板块的关联标签。
 - 完整字段与约束见 [`schema.json`](./schema.json)。
 

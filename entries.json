@@ -2,7 +2,7 @@
   "$schema": "./schema.json",
   "name": "AISecDB",
   "description": "AI 安全知识图谱数据集：企业、开源项目、文章与专栏、标准与数据集、学者、期刊与会议，以及它们之间的标签关系。",
-  "updated": "2026-12-11",
+  "updated": "2026-12-17",
   "sections": [
     {
       "key": "companies",
@@ -2055,6 +2055,43 @@
       "section": "scholars",
       "desc": "加州大学伯克利分校计算机科学教授，研究 AI 安全、对抗机器学习与隐私，近年重点转向智能体安全和大模型攻防。",
       "desc_en": "Professor of Computer Science at UC Berkeley working on AI security, adversarial machine learning and privacy, with recent focus on agentic AI security and LLM attacks.",
+      "affiliation": "加州大学伯克利分校电子工程与计算机科学系",
+      "affiliation_en": "Department of Electrical Engineering and Computer Science, University of California, Berkeley",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "Her research interest lies in AI safety and security, Agentic AI, deep learning, security and privacy, and decentralization technology. She is the recipient of numerous awards including the MacArthur Fellowship, the Guggenheim Fellowship, Schmidt Sciences AI2050 Senior Fellow, the NSF CAREER Award, the Alfred P. Sloan Research Fellowship, the MIT Technology Review TR-35 Award, ACM SIGSAC Outstanding Innovation Award, and more than 10 Test-of-Time Awards and Best Paper Awards from top conferences in Computer Security and Deep Learning. She has been recognized as Most Influential Scholar (AMiner Award), for being the most cited scholar in computer security. She is an ACM Fellow and an IEEE Fellow, and an Elected Member of American Academy of Arts and Sciences. She obtained her Ph.D. degree from UC Berkeley. She is also a serial entrepreneur and has been named on the Female Founder 100 List by Inc. and Wired25 List of Innovators.",
+      "research": [
+        "差分隐私",
+        "深度学习",
+        "隐私计算",
+        "区块链",
+        "对抗样本",
+        "入侵检测",
+        "安全分析",
+        "主题建模",
+        "隐私",
+        "神经机器翻译"
+      ],
+      "research_en": [
+        "Differential Privacy",
+        "Deep Learning",
+        "Privacy-preserving Computation",
+        "Blockchain",
+        "Adversarial Examples",
+        "Intrusion Detection",
+        "Security Analysis",
+        "Topic Modeling",
+        "Privacy",
+        "Neural Machine Translation"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 163、论文 736 篇、被引 162,863 次",
+        "AI 2000「Security and Privacy」榜单第 6 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 163, 736 publications, 162,863 citations",
+        "AI 2000 Security and Privacy ranking #6 (2023)"
+      ],
       "tags": [
         "LLM 安全",
         "对抗攻防",
@@ -2071,6 +2108,40 @@
       "section": "scholars",
       "desc": "伊利诺伊大学厄巴纳-香槟分校计算机科学副教授，研究 AI 安全与可信机器学习，覆盖对抗鲁棒性、后门和大模型安全评估。",
       "desc_en": "Associate Professor of Computer Science at UIUC working on AI security and trustworthy machine learning, including adversarial robustness, backdoors and LLM safety evaluation.",
+      "affiliation_en": "Department of Computer Science, Siebel School of Computing and Data Science, The Grainger College of Engineering, University of Illinois Urbana-Champaign;Virtue AI",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "My research focuses on trustworthy machine learning, with an emphasis on robustness, privacy, generalization, and their interconnections. We believe that closing today's trustworthiness gap in ML requires us to tackle these grappled problems in a holistic framework, driven by fundamental research focusing on not only each problem but also their underlying interactions. The long-term goal for our group, Secure learning lab (SL2), is to make machine learning systems robust, private, and generalizable with guarantees for different real-world applications. We have worked on exploring different types of adversarial attacks, including evasion and poisoning attacks in digital and physical worlds, under various constraints. We have developed and will continue to explore robust learning systems based on game-theoretic analysis, knowledge-enabled logical reasoning, and properties of learning tasks. Our work directly benefits applications such as computer vision, natural language processing, safe autonomous driving, and trustworthy agentic systems.",
+      "research": [
+        "对抗样本",
+        "深度学习",
+        "鲁棒性",
+        "联邦学习",
+        "对抗鲁棒性",
+        "隐私",
+        "表示学习",
+        "认证鲁棒性",
+        "差分隐私",
+        "深度神经网络"
+      ],
+      "research_en": [
+        "Adversarial Examples",
+        "Deep Learning",
+        "Robustness",
+        "Federated Learning",
+        "Adversarial Robustness",
+        "Privacy",
+        "Representation Learning",
+        "Certified Robustness",
+        "Differential Privacy",
+        "Deep Neural Networks"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 94、论文 438 篇、被引 48,075 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 94, 438 publications, 48,075 citations"
+      ],
       "tags": [
         "模型安全",
         "对抗攻防",
@@ -2087,6 +2158,42 @@
       "section": "scholars",
       "desc": "苏黎世联邦理工学院计算机科学助理教授，研究机器学习安全与隐私，关注大模型的对抗行为和长期安全威胁。",
       "desc_en": "Assistant Professor of Computer Science at ETH Zurich working on machine learning security and privacy, with a focus on adversarial LLM behavior and long-term threats.",
+      "affiliation_en": "Department of Computer Science, Eidgenössische Technische Hochschule Zürich",
+      "role": "助理教授",
+      "role_en": "Assistant Professor",
+      "bio_en": "My research interests lie in Computer Security, Machine Learning and Cryptography. In my current work, I study the worst-case behavior of Deep Learning systems from an adversarial perspective, to understand and mitigate long-term threats to the safety and privacy of users.",
+      "research": [
+        "对抗样本",
+        "差分隐私",
+        "大语言模型",
+        "鲁棒性",
+        "深度学习",
+        "防御方法",
+        "记忆化",
+        "隐私",
+        "安全",
+        "隐私计算"
+      ],
+      "research_en": [
+        "Adversarial Examples",
+        "Differential Privacy",
+        "Large Language Models",
+        "Robustness",
+        "Deep Learning",
+        "Defenses",
+        "Memorization",
+        "Privacy",
+        "Security",
+        "Privacy-preserving Computation"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 65、论文 147 篇、被引 65,724 次",
+        "AI 2000「Security and Privacy」榜单第 71 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 65, 147 publications, 65,724 citations",
+        "AI 2000 Security and Privacy ranking #71 (2023)"
+      ],
       "tags": [
         "LLM 安全",
         "隐私",
@@ -2102,6 +2209,42 @@
       "section": "scholars",
       "desc": "多伦多大学电气与计算机工程、计算机科学副教授，研究机器学习与安全、隐私的交叉，涵盖对抗样本、模型窃取与隐私保护。",
       "desc_en": "Associate Professor at the University of Toronto working at the intersection of security, privacy and machine learning, including adversarial examples, model stealing and privacy protection.",
+      "affiliation_en": "The Edward S. Rogers Sr. Department of Electrical and Computer Engineering, Faculty of Applied Science and Engineering, University of Toronto;Department of Computer Science, University of Toronto;Faculty of Law, University of Toronto",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "bio_en": "My research interests are at the intersection of security, privacy, and machine learning. If you would like to learn more about my research, I recommend reading the blog posts I co-authored on cleverhans.io, for example about proof-of-learning, collaborative learning beyond federation, dataset inference, machine unlearning, differentially private ML, or adversarial examples. I was named an Alfred P. Sloan Research Fellow in Computer Science in 2022, a Member of the Royal Society of Canada College in 2023, and an AI2050 Early Career Fellow By Schmidt Sciences in 2024. I received the McCharles Prize for Early Career Research Distinction and the ACM SIGSAC Outstanding Early-Career Researcher Award, both in 2024. I received the Samsung AI Researcher of the Year Award and the Steacie Prize in 2025. My research has been cited in the press: e.g., the BBC, New York Times, Popular Science, The Atlantic, the Wall Street Journal and Wired. I am serving as Program Co-Chair of the 47th and 48th IEEE Symposium on Security and Privacy in 2026 and 2027. I co-founded and served as a Program Co-Chair of the IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) in 2023 and 2024.",
+      "research": [
+        "对抗样本",
+        "差分隐私",
+        "机器学习",
+        "深度学习",
+        "隐私",
+        "联邦学习",
+        "行为分析",
+        "安全分析",
+        "对抗机器学习",
+        "防御方法"
+      ],
+      "research_en": [
+        "Adversarial Examples",
+        "Differential Privacy",
+        "Machine Learning",
+        "Deep Learning",
+        "Privacy",
+        "Federated Learning",
+        "Behavioral Analysis",
+        "Security Analysis",
+        "Adversarial Machine Learning",
+        "Defenses"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 62、论文 207 篇、被引 55,838 次",
+        "AI 2000「Security and Privacy」榜单第 36 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 62, 207 publications, 55,838 citations",
+        "AI 2000 Security and Privacy ranking #36 (2023)"
+      ],
       "tags": [
         "对抗攻防",
         "隐私",
@@ -2117,6 +2260,40 @@
       "section": "scholars",
       "desc": "麻省理工学院电气工程与计算机科学教授，研究对抗鲁棒性、优化与可信机器学习，目前借调至 OpenAI。",
       "desc_en": "Professor of EECS at MIT working on adversarial robustness, optimization and trustworthy machine learning; currently on leave at OpenAI.",
+      "affiliation_en": "OpenAI;Department of Electrical Engineering and Computer Science, Massachusetts Institute of Technology",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "My research spans machine learning, optimization and algorithmic graph theory. In particular, I have a strong interest in building on the existing machine learning techniques to forge a decision-making toolkit that is reliable and well-understood enough to be safely and responsibly deployed in the real world.",
+      "research": [
+        "对抗样本",
+        "鲁棒性",
+        "迁移学习",
+        "组合优化",
+        "表示学习",
+        "深度学习",
+        "元学习",
+        "在线算法",
+        "近似算法",
+        "鲁棒学习"
+      ],
+      "research_en": [
+        "Adversarial Examples",
+        "Robustness",
+        "Transfer Learning",
+        "Combinatorial Optimization",
+        "Representation Learning",
+        "Deep Learning",
+        "Meta Learning",
+        "Online Algorithms",
+        "Approximation Algorithms",
+        "Robust Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 62、论文 132 篇、被引 59,734 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 62, 132 publications, 59,734 citations"
+      ],
       "tags": [
         "对抗攻防",
         "鲁棒性",
@@ -2132,6 +2309,40 @@
       "section": "scholars",
       "desc": "卡内基梅隆大学机器学习系教授兼主任，研究深度学习鲁棒性、安全性以及数据对模型行为的影响。",
       "desc_en": "Professor and Director of the Machine Learning Department at Carnegie Mellon University, working on deep learning robustness, safety and how data shapes model behavior.",
+      "affiliation_en": "Machine Learning Department, School of Computer Science, Carnegie Mellon University;Computer Science Department, Carnegie Mellon University;Bosch USA;Gray Swan AI",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "My group’s work focuses on machine learning very broadly. Much of our work aims at making deep learning algorithms more robust, safer, and understanding how data impacts how models function. To these ends, we have worked on methods for assessing and improving the robustness of deep learning systems, building complex “modules” (such as optimization solvers) within the loop of deep architectures, and building new types of architectures for deep networks.",
+      "research": [
+        "对抗样本",
+        "鲁棒性",
+        "深度学习",
+        "强化学习",
+        "泛化",
+        "半监督学习",
+        "表示学习",
+        "凸优化",
+        "迁移学习",
+        "对抗鲁棒性"
+      ],
+      "research_en": [
+        "Adversarial Examples",
+        "Robustness",
+        "Deep Learning",
+        "Reinforcement Learning",
+        "Generalization",
+        "Semi-supervised Learning",
+        "Representation Learning",
+        "Convex Optimization",
+        "Transfer Learning",
+        "Adversarial Robustness"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 91、论文 321 篇、被引 69,394 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 91, 321 publications, 69,394 citations"
+      ],
       "tags": [
         "鲁棒性",
         "模型安全",
@@ -2147,6 +2358,42 @@
       "section": "scholars",
       "desc": "威斯康星大学麦迪逊分校计算机科学教授，研究对抗机器学习、隐私与形式化安全方法的交叉。",
       "desc_en": "Professor of Computer Sciences at the University of Wisconsin–Madison working at the intersection of adversarial machine learning, privacy and formal security methods.",
+      "affiliation_en": "Department of Computer Sciences, School of Computer, Data & Information Sciences, University of Wisconsin-Madison",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "My main area of research is information security, formal methods, and programming languages. Recently, I have become very interested in adversarial machine learning (AML) (i.e., what happens to machine learning in presence of adversaries). For example, it is not hard to fool a deep neural network (DNN) to recognize a slightly modified stop sign as a yield sign. I am interested in the following questions: what are the ramifications of these attacks? Can these attacks be defended against. There are also connections between AML and explainability of ML algorithms.",
+      "research": [
+        "差分隐私",
+        "隐私计算",
+        "对抗样本",
+        "模型检验",
+        "位置隐私",
+        "深度学习",
+        "鲁棒性",
+        "安全分析",
+        "安全多方计算",
+        "隐私保护"
+      ],
+      "research_en": [
+        "Differential Privacy",
+        "Privacy-preserving Computation",
+        "Adversarial Examples",
+        "Model Checking",
+        "Location Privacy",
+        "Deep Learning",
+        "Robustness",
+        "Security Analysis",
+        "Secure Multi-party Computation",
+        "Privacy Preservation"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 89、论文 430 篇、被引 55,192 次",
+        "AI 2000「Security and Privacy」榜单第 4 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 89, 430 publications, 55,192 citations",
+        "AI 2000 Security and Privacy ranking #4 (2023)"
+      ],
       "tags": [
         "对抗攻防",
         "隐私",
@@ -2162,6 +2409,42 @@
       "section": "scholars",
       "desc": "康奈尔科技校区教授，研究机器学习隐私与安全，包括成员推断、模型泄露和大模型隐私风险。",
       "desc_en": "Professor at Cornell Tech working on machine learning privacy and security, including membership inference, model leakage and privacy risks of large language models.",
+      "affiliation_en": "Cornell Tech, Cornell University",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "He received the Caspar Bowden PET Award for Outstanding Research in Privacy Enhancing Technologies three times, in 2008, 2014, and 2018, and was a runner-up in 2013. Dr. Shmatikov’s research group won the Test-of-Time Awards from the IEEE Symposium on Security and Privacy (S&P / “Oakland”) and the ACM Conference on Computer and Communications Security (CCS), multiple Best Practical Paper and Best Student Paper Awards from IEEE S&P and NDSS, and the NYU-Poly AT&T Best Applied Security Paper Award.",
+      "research": [
+        "差分隐私",
+        "安全多方计算",
+        "可搜索加密",
+        "隐私",
+        "隐私计算",
+        "属性基加密",
+        "安全",
+        "匿名性",
+        "安全分析",
+        "深度学习"
+      ],
+      "research_en": [
+        "Differential Privacy",
+        "Secure Multi-party Computation",
+        "Searchable Encryption",
+        "Privacy",
+        "Privacy-preserving Computation",
+        "Attribute-based Encryption",
+        "Security",
+        "Anonymity",
+        "Security Analysis",
+        "Deep Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 74、论文 172 篇、被引 46,094 次",
+        "AI 2000「Security and Privacy」榜单第 17 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 74, 172 publications, 46,094 citations",
+        "AI 2000 Security and Privacy ranking #17 (2023)"
+      ],
       "tags": [
         "隐私",
         "成员推断",
@@ -2177,6 +2460,41 @@
       "section": "scholars",
       "desc": "新加坡国立大学计算机科学副教授，研究数据隐私与可信机器学习，聚焦隐私风险度量、成员推断和隐私保护学习。",
       "desc_en": "Associate Professor of Computer Science at the National University of Singapore working on data privacy and trustworthy machine learning, including privacy risk measurement, membership inference and privacy-preserving learning.",
+      "affiliation_en": "Department of Computer Science, School of Computing, National University of Singapore;Google",
+      "role_en": "Dean's Chair Associate Professor",
+      "bio_en": "My research is in data privacy and trustworthy machine learning. I am interested in designing methods to quantitatively measure the privacy risks of data processing algorithms, and build scalable schemes for generalizable machine learning models that are also privacy-preserving, robust, interpretable, and fair. Our research is on analyzing the trade-offs between different pillars of trust in machine learning for practical scenarios, and on resolving such conflicts with rigorous mathematical guarantees.",
+      "research": [
+        "差分隐私",
+        "位置隐私",
+        "成员推断攻击",
+        "隐私",
+        "深度学习",
+        "隐私保护",
+        "隐私计算",
+        "联邦学习",
+        "数据隐私",
+        "基于位置的服务"
+      ],
+      "research_en": [
+        "Differential Privacy",
+        "Location Privacy",
+        "Membership Inference Attacks",
+        "Privacy",
+        "Deep Learning",
+        "Privacy Preservation",
+        "Privacy-preserving Computation",
+        "Federated Learning",
+        "Data Privacy",
+        "Location-based Services"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 50、论文 110 篇、被引 27,183 次",
+        "AI 2000「Security and Privacy」榜单第 34 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 50, 110 publications, 27,183 citations",
+        "AI 2000 Security and Privacy ranking #34 (2023)"
+      ],
       "tags": [
         "隐私",
         "成员推断",
@@ -2192,6 +2510,39 @@
       "section": "scholars",
       "desc": "苏黎世联邦理工学院计算机科学教授，领导 SRI 实验室，研究 AI 安全、可信机器学习与程序分析。",
       "desc_en": "Full Professor of Computer Science at ETH Zurich leading the SRI Lab, working on AI safety, trustworthy machine learning and program analysis.",
+      "affiliation_en": "Department of Computer Science, Eidgenossische Technische Hochschule Zurich",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "抽象解释",
+        "算法",
+        "并发",
+        "隐私",
+        "验证",
+        "对抗鲁棒性",
+        "软件缺陷预测",
+        "大语言模型",
+        "鲁棒性",
+        "认证鲁棒性"
+      ],
+      "research_en": [
+        "Abstract Interpretation",
+        "Algorithms",
+        "Concurrency",
+        "Privacy",
+        "Verification",
+        "Adversarial Robustness",
+        "Software Defect Prediction",
+        "Large Language Models",
+        "Robustness",
+        "Certified Robustness"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 73、论文 306 篇、被引 22,244 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 73, 306 publications, 22,244 citations"
+      ],
       "tags": [
         "模型安全",
         "鲁棒性",
@@ -2207,6 +2558,41 @@
       "section": "scholars",
       "desc": "Anthropic 研究科学家，研究机器学习与计算机安全的交叉，聚焦大模型攻击、对抗样本和模型窃取。",
       "desc_en": "Research Scientist at Anthropic working at the intersection of machine learning and computer security, with a focus on LLM attacks, adversarial examples and model stealing.",
+      "affiliation_en": "Anthropic",
+      "role_en": "Research Scientist",
+      "bio_en": "My papers developing flaws in machine learning models have received best paper awards at IEEE S&P (once1), USENIX Security (twice1,2), and ICML (three times1,2,3), and have been covered in the popular press by the New York Times, the BBC, Nature Magazine, Science Magazine, Wired, and Popular Science. When not otherwise busy with research, I write lots of useless code ranging from an obfuscated Tic-Tac-Toe Game written in a single call to printf (which won the IOCCC 2020 Best of Show), to a Doom clone in 13k of WebGL + JavaScript, to a fully functional CPU built on top of Conway's Game of Life, to a 2-ply chess engine implemented with a sequence of regular expressions.",
+      "research": [
+        "对抗样本",
+        "防御方法",
+        "差分隐私",
+        "鲁棒性",
+        "深度学习",
+        "机器学习",
+        "主题建模",
+        "隐私计算",
+        "大语言模型",
+        "隐私"
+      ],
+      "research_en": [
+        "Adversarial Examples",
+        "Defenses",
+        "Differential Privacy",
+        "Robustness",
+        "Deep Learning",
+        "Machine Learning",
+        "Topic Modeling",
+        "Privacy-preserving Computation",
+        "Large Language Models",
+        "Privacy"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 70、论文 155 篇、被引 76,316 次",
+        "AI 2000「Security and Privacy」榜单第 1 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 70, 155 publications, 76,316 citations",
+        "AI 2000 Security and Privacy ranking #1 (2023)"
+      ],
       "tags": [
         "LLM 安全",
         "对抗攻防",
@@ -2222,6 +2608,39 @@
       "section": "scholars",
       "desc": "AI 安全中心（Center for AI Safety）执行主任，研究 AI 安全、鲁棒性与风险评估，主导 MMLU 等评测基准。",
       "desc_en": "Executive Director of the Center for AI Safety, working on AI safety, robustness and risk evaluation, and leading benchmarks such as MMLU.",
+      "affiliation_en": "Center for AI Safety",
+      "role_en": "Executive Director",
+      "bio_en": "He has contributed the GELU activation function (the most-used activation in state-of-the-art models including BERT, GPT, Vision Transformers, etc.), benchmarks and methods in robustness, MMLU, and an Introduction to AI Safety, Ethics, and Society.",
+      "research": [
+        "异常值检测",
+        "异常检测",
+        "主题建模",
+        "鲁棒性",
+        "元学习",
+        "鲁棒学习",
+        "深度学习",
+        "对抗样本",
+        "AI 安全",
+        "机器学习安全"
+      ],
+      "research_en": [
+        "Outlier Detection",
+        "Anomaly Detection",
+        "Topic Modeling",
+        "Robustness",
+        "Meta Learning",
+        "Robust Learning",
+        "Deep Learning",
+        "Adversarial Examples",
+        "Ai Safety",
+        "Ml Safety"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 53、论文 109 篇、被引 79,486 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 53, 109 publications, 79,486 citations"
+      ],
       "tags": [
         "安全对齐",
         "评估",
@@ -2237,6 +2656,40 @@
       "section": "scholars",
       "desc": "加州大学伯克利分校统计与电气工程/计算机科学副教授，研究 AI 对齐、鲁棒性与前沿模型行为理解。",
       "desc_en": "Associate Professor of Statistics and EECS at UC Berkeley working on AI alignment, robustness and understanding the behavior of frontier models.",
+      "affiliation_en": "Department of Statistics, University of California, Berkeley;Transluce",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "bio_en": "My research focuses on ensuring machine learning systems are understood by and aligned with humans. The basic problem is that ML models are complex systems that often produce unintended consequences. For instance, ML systems tend to exploit errors in the reward function, leading to unintended behavior that often gets worse as models get bigger. The problem compounds once ML systems interact with each other or with humans, which can lead to strategic incentives and other intrasystem goals.",
+      "research": [
+        "主题建模",
+        "可解释性",
+        "鲁棒学习",
+        "大语言模型",
+        "元学习",
+        "安全性",
+        "语言建模",
+        "对抗样本",
+        "机制可解释性",
+        "鲁棒性"
+      ],
+      "research_en": [
+        "Topic Modeling",
+        "Interpretability",
+        "Robust Learning",
+        "Large Language Models",
+        "Meta Learning",
+        "Safety",
+        "Language Modeling",
+        "Adversarial Examples",
+        "Mechanistic Interpretability",
+        "Robustness"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 59、论文 147 篇、被引 54,319 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 59, 147 publications, 54,319 citations"
+      ],
       "tags": [
         "安全对齐",
         "评估",
@@ -2252,6 +2705,40 @@
       "section": "scholars",
       "desc": "斯坦福大学计算机科学教授，研究基础模型、机器学习鲁棒性与可信评测，主导 HELM 等评测工作。",
       "desc_en": "Professor of Computer Science at Stanford University working on foundation models, machine learning robustness and trustworthy evaluation, including the HELM benchmark.",
+      "affiliation_en": "Department of Computer Science, School of Engineering, Stanford University",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "I am drawn to simple things, want to understand things deeply, and like to build useful systems. I am interested in fundamental questions around learning and intelligence. How well can we learn in the data-limited, infinite compute regime? How do we model interestingness and curiosity? How can we push the frontier of human knowledge? I lead Marin to build models openly. Here is a talk I gave about it. We practice a radical form of openness called open development, which goes beyond open-weight and open-source: Marin experiments (both successful and failed) are preregistered and live for everyone to see and engage with. Along with teaching CS336 (Language Models from Scratch), my goal is to enable everyone to understand, shape, and contribute to foundation model development. In general, I am a strong proponent of efficient and reproducible research. I created CodaLab Worksheets, a platform that allows researchers to run and manage their experiments by maintaining the full provenance of an experiment from raw data to final results. Some of our papers are on CodaLab as executable papers.",
+      "research": [
+        "语言建模",
+        "主题建模",
+        "半监督学习",
+        "句法翻译模型",
+        "鲁棒学习",
+        "语言理解",
+        "迁移学习",
+        "元学习",
+        "词表示",
+        "表示学习"
+      ],
+      "research_en": [
+        "Language Modeling",
+        "Topic Modeling",
+        "Semi-supervised Learning",
+        "Syntax-based Translation Models",
+        "Robust Learning",
+        "Language Understanding",
+        "Transfer Learning",
+        "Meta Learning",
+        "Word Representation",
+        "Representation Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 134、论文 415 篇、被引 165,314 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 134, 415 publications, 165,314 citations"
+      ],
       "tags": [
         "LLM 安全",
         "评测集",
@@ -2267,6 +2754,40 @@
       "section": "scholars",
       "desc": "加州大学洛杉矶分校计算机科学教授，研究可信自然语言处理与大模型系统，关注鲁棒性、公平性和安全评测。",
       "desc_en": "Professor of Computer Science at UCLA working on trustworthy natural language processing and LLM systems, with a focus on robustness, fairness and safety evaluation.",
+      "affiliation_en": "Department of Computer Science, Samueli School of Engineering, University of California, Los Angeles",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "bio_en": "My research goal is to build intelligence systems that solve real-world problems by automatically acquiring knowledge. This challenging goal involves two fundamental components: A machine learning component that can efficiently make coherent decisions for problems with complex structures, and a natural language understanding component that enables the system to extract knowledge from unstructured text. I have been published broadly in machine learning, natural language processing, artificial intelligence, and data mining.",
+      "research": [
+        "主题建模",
+        "语言建模",
+        "自然语言处理",
+        "句法翻译模型",
+        "语言理解",
+        "词表示",
+        "视觉问答",
+        "命名实体识别",
+        "神经机器翻译",
+        "依存句法分析"
+      ],
+      "research_en": [
+        "Topic Modeling",
+        "Language Modeling",
+        "Natural Language Processing",
+        "Syntax-based Translation Models",
+        "Language Understanding",
+        "Word Representation",
+        "Visual Question Answering",
+        "Named Entity Recognition",
+        "Neural Machine Translation",
+        "Dependency Parsing"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 93、论文 496 篇、被引 70,436 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 93, 496 publications, 70,436 citations"
+      ],
       "tags": [
         "LLM 安全",
         "评估",
@@ -2282,6 +2803,40 @@
       "section": "scholars",
       "desc": "加州大学河滨分校计算机科学教授，研究安全与隐私技术，近年关注大模型隐私泄露与滥用测量。",
       "desc_en": "Professor of Computer Science at UC Riverside working on security and privacy technologies, with recent focus on LLM privacy leakage and abuse measurement.",
+      "affiliation_en": "Department of Computer Science and Engineering, University of California, Riverside",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "I do academic research in the broad information security area. Over the past few years, I have been working on trustworthy machine learning and on understanding and countering socio-technical issues on the Web. My research has been published at all four top-tier conferences in security (IEEE S&P, NDSS, ACM CCS, Usenix Security) as well top-tier conferences in other fields, such as ICML, WWW, ACM IMC, ACM SIGMETRICS, ICWSM, CSCW. My co-authors and I have received best/distinguished paper awards from NDSS, ACM CCS, CSCW, ICWSM, and ACM IMC, the Data Protection by Design Award from the Catalan Data Protection authority, and were runners-up for the CSAW Applied Research Competition and the INRIA-CNIL Privacy Protection Award. In 2022, I completed the “security grand slam,” i.e., I had at least one paper in all four top-tier security conferences in the same calendar year.",
+      "research": [
+        "差分隐私",
+        "隐私",
+        "网络骚扰",
+        "安全计算",
+        "隐私计算",
+        "安全多方计算",
+        "匿名性",
+        "随机预言机模型",
+        "隐私关切",
+        "社交媒体"
+      ],
+      "research_en": [
+        "Differential Privacy",
+        "Privacy",
+        "Online Harassment",
+        "Secure Computation",
+        "Privacy-preserving Computation",
+        "Secure Multi-party Computation",
+        "Anonymity",
+        "Random Oracle Model",
+        "Privacy Concerns",
+        "Social Media"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 57、论文 210 篇、被引 16,014 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 57, 210 publications, 16,014 citations"
+      ],
       "tags": [
         "隐私",
         "LLM 安全",
@@ -2297,6 +2852,40 @@
       "section": "scholars",
       "desc": "圣路易斯华盛顿大学计算机科学与工程教授，研究博弈论与对抗机器学习，构建可信 AI 系统。",
       "desc_en": "Professor of Computer Science and Engineering at Washington University in St. Louis, working on game theory and adversarial machine learning for trustworthy AI systems.",
+      "affiliation_en": "McKelvey School of Engineering, Washington University in St. Louis",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "Most of my research work crosses disciplinary boundaries. Much of my work is in Multiagent Systems, at the intersection of Computer Science and Economics (especially Game Theory). I particularly enjoy applied concepts from game theory to a broad array of problems, such as optimal security resource allocation, robust machine learning, risk analysis of health data de-identification strategies, and game theoretic design of broadly neutralizing antibodies.",
+      "research": [
+        "博弈论",
+        "对抗样本",
+        "鲁棒性",
+        "入侵检测",
+        "机器学习",
+        "纳什均衡",
+        "协调博弈",
+        "安全分析",
+        "攻击检测",
+        "安全"
+      ],
+      "research_en": [
+        "Game Theory",
+        "Adversarial Examples",
+        "Robustness",
+        "Intrusion Detection",
+        "Machine Learning",
+        "Nash Equilibrium",
+        "Coordination Games",
+        "Security Analysis",
+        "Attack Detection",
+        "Security"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 50、论文 392 篇、被引 8,701 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 50, 392 publications, 8,701 citations"
+      ],
       "tags": [
         "对抗攻防",
         "鲁棒性",
@@ -2312,6 +2901,39 @@
       "section": "scholars",
       "desc": "纽约州立大学布法罗分校杰出教授，研究媒体取证与深伪检测，关注生成式 AI 的安全和真实性验证。",
       "desc_en": "SUNY Distinguished Professor at the University at Buffalo working on media forensics and deepfake detection, with a focus on the security and authenticity of generative AI.",
+      "affiliation_en": "Department of Computer Science and Engineering, School of Engineering and Applied Sciences, University at Buffalo, State University of New York;Center for Information Integrity, University at Buffalo, State University of New York;Institute for Artificial Intelligence and Data Science, University at Buffalo, State University of New York",
+      "role_en": "Distinguished Professor",
+      "bio_en": "Dr. Lyu's research interests include media forensics, computer vision, and machine learning. He has published over 240 refereed journal and conference papers. His research has been funded by the U.S. National Science Foundation, DARPA, and the U.S. Department of Homeland Security. Dr. Lyu has received numerous awards, including the IEEE Signal Processing Society Best Paper Award (2011), the National Science Foundation CAREER Award (2010), the University at Albany Presidential Award for Excellence in Research and Creative Activities (2017), the SUNY Chancellor's Award for Excellence in Research and Creative Activities (2018), the Google Faculty Research Award (2019), and the IEEE Region 1 Technological Innovation (Academic) Award (2021). Dr. Lyu has served on the IEEE Signal Processing Society’s Information Forensics and Security Technical Committee and held editorial positions with several prestigious journals. He is a Fellow of the IEEE, the IAPR, and the AAIA. He is also a Distinguished Member of the ACM, a Senior Member of the Sigma Xi Society, and a Member of the Omicron Delta Kappa Society.",
+      "research": [
+        "深伪检测",
+        "深度学习",
+        "目标检测",
+        "图像伪造检测",
+        "生成对抗网络",
+        "特征学习",
+        "多媒体取证",
+        "媒体取证",
+        "目标跟踪",
+        "人脸关键点检测"
+      ],
+      "research_en": [
+        "Deepfake Detection",
+        "Deep Learning",
+        "Object Detection",
+        "Image Forgery Detection",
+        "Generative Adversarial Networks",
+        "Feature Learning",
+        "Multimedia Forensics",
+        "Media Forensics",
+        "Object Tracking",
+        "Facial Landmark Detection"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 68、论文 290 篇、被引 26,747 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 68, 290 publications, 26,747 citations"
+      ],
       "tags": [
         "深伪检测",
         "模型安全",
@@ -2327,6 +2949,40 @@
       "section": "scholars",
       "desc": "伊利诺伊大学厄巴纳-香槟分校电子与计算机工程助理教授，研究可信 AI、神经网络形式化验证与对抗鲁棒性。",
       "desc_en": "Assistant Professor of ECE at UIUC working on trustworthy AI, formal verification of neural networks and adversarial robustness.",
+      "affiliation_en": "Department of Electrical and Computer Engineering, The Grainger College of Engineering, University of Illinois Urbana-Champaign;Department of Computer Science, University of Illinois Urbana-Champaign",
+      "role": "助理教授",
+      "role_en": "Assistant Professor",
+      "bio_en": "My research aims to build trustworthy AI systems that can be safely and reliably used in mission-critical tasks, with a focus on using formal verification techniques to give provable worst-case performance guarantees. I proposed and advanced a novel linear bound propagation based verification framework for deep neural networks that enables formal verification for networks with millions of neurons. I am leading the development of the α,β-CROWN neural network verifier, which won VNN-COMP 2023, VNN-COMP 2022 and VNN-COMP 2021. In addition, I studied the security and safety of AI models, especially their adversarial robustness.",
+      "research": [
+        "鲁棒性",
+        "对抗样本",
+        "深度学习",
+        "对抗鲁棒性",
+        "形式化验证",
+        "对抗攻击",
+        "认证鲁棒性",
+        "验证",
+        "神经网络验证",
+        "强化学习"
+      ],
+      "research_en": [
+        "Robustness",
+        "Adversarial Examples",
+        "Deep Learning",
+        "Adversarial Robustness",
+        "Formal Verification",
+        "Adversarial Attacks",
+        "Certified Robustness",
+        "Verification",
+        "Neural Network Verification",
+        "Reinforcement Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 53、论文 177 篇、被引 23,276 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 53, 177 publications, 23,276 citations"
+      ],
       "tags": [
         "鲁棒性",
         "对抗攻防",
@@ -2342,6 +2998,39 @@
       "section": "scholars",
       "desc": "密歇根州立大学计算机科学与工程副教授，研究可信机器学习、对抗鲁棒性与大模型安全优化。",
       "desc_en": "Associate Professor of Computer Science and Engineering at Michigan State University working on trustworthy machine learning, adversarial robustness and LLM security optimization.",
+      "affiliation_en": "Department of Computer Science and Engineering, College of Engineering, Michigan State University;MIT-IBM Watson AI Lab, IBM Research",
+      "role_en": "Distinguished Professor",
+      "bio_en": "Dr. Liu's research spans the areas of machine learning, optimisation, computer vision, security, signal processing, and data science, with a focus on developing learning algorithms and theory for trustworthy artificial intelligence (AI). These research themes provide a solid foundation for reaching his long-term research objective: Making AI systems safe and scalable. He received the Best Student Paper Award at the 42nd IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP’16), and the Best Paper Runner-Up Award at the 38th Conference on Uncertainty in Artificial Intelligence (UAI’22). He has published over 70 papers at top-tier machine learning and computer vision conferences, such as NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, AISTATS, and AAAI. He has also organized a series of Trustworthy and Scalable Machine Learning workshops and tutorials in ICML, NeurIPS, KDD, CVPR, and ICASSP.",
+      "research": [
+        "鲁棒性",
+        "对抗样本",
+        "自然语言处理",
+        "深度学习",
+        "表示学习",
+        "机器遗忘",
+        "电子健康记录",
+        "迁移学习",
+        "元学习",
+        "机器学习"
+      ],
+      "research_en": [
+        "Robustness",
+        "Adversarial Examples",
+        "Natural Language Processing",
+        "Deep Learning",
+        "Representation Learning",
+        "Machine Unlearning",
+        "Electronic Health Records",
+        "Transfer Learning",
+        "Meta Learning",
+        "Machine Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 69、论文 365 篇、被引 18,312 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 69, 365 publications, 18,312 citations"
+      ],
       "tags": [
         "对抗攻防",
         "鲁棒性",
@@ -2357,6 +3046,40 @@
       "section": "scholars",
       "desc": "普渡大学计算机科学教授，研究 AI 安全、软件分析与网络取证，专注软件及 AI 系统中的漏洞检测和故障诊断。",
       "desc_en": "Professor of Computer Science at Purdue University working on AI security, software analysis and cyber forensics, with a focus on vulnerability detection and failure diagnosis in software and AI systems.",
+      "affiliation_en": "Department of Computer Science, College of Science, Purdue University",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "Professor Zhang's research is on automatic debugging, software reliability,computer security, and program profiling. In particular, he has designed efficient and effective dynamic slicing techniques which have a lot of applications in debugging runtime errors, intrusion detection, and preventing software piracy. He has designed architectural support for protecting sensitive data in symmetric shared memory processors. He has also conducted research on program tracing and profiling, which includes novel representations and creative compression techniques. Zhang is interested in program analysis, both dynamic and static, and their applications in software engineering and security related issues.",
+      "research": [
+        "软件缺陷预测",
+        "动态分析",
+        "静态分析",
+        "故障检测与纠正",
+        "调试",
+        "性能预测",
+        "深度学习",
+        "软件故障定位",
+        "程序修复",
+        "安全分析"
+      ],
+      "research_en": [
+        "Software Defect Prediction",
+        "Dynamic Analysis",
+        "Static Analysis",
+        "Fault Detection And Correction",
+        "Debugging",
+        "Performance Prediction",
+        "Deep Learning",
+        "Software Fault Localization",
+        "Program Repair",
+        "Security Analysis"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 75、论文 394 篇、被引 42,925 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 75, 394 publications, 42,925 citations"
+      ],
       "tags": [
         "模型安全",
         "漏洞",
@@ -2372,6 +3095,41 @@
       "section": "scholars",
       "desc": "清华大学计算机科学与技术系教授，研究概率机器学习、贝叶斯深度学习与对抗鲁棒性。",
       "desc_en": "Professor in the Department of Computer Science and Technology at Tsinghua University, working on probabilistic machine learning, Bayesian deep learning and adversarial robustness.",
+      "affiliation": "清华大学信息科学技术学院计算机科学与技术系智能技术与系统实验室",
+      "affiliation_en": "State Key Laboratory of Intelligent Technology and Systems, Department of Computer Science and Technology, School of Information Science and Technology, Tsinghua University",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio": "研究工作围绕机器学习基础理论、高效算法和应用展开，注重理论与实际问题结合。针对复杂数据隐含结构的学习与利用中的共性问题，研究了结构学习及基于结构的统计学习中若干关键问题，提出：（1）最大熵判别式学习的PAC-Bayes理论与方法；（2）正则化贝叶斯推理及正则化非参数贝叶斯推理理论；（3）贝叶斯模型的最大间隔学习理论与高效算法；（4）“珠算”概率编程库等。针对互联网数据挖掘、社交网络分析、多模态数据融合、网络推荐等多个典型应用场景，将基础理论与实际问题结合，提出有效的计算模型和算法，包括：（1）将正则化贝叶斯推理用于解决大规模文本分类、社交网络分析、矩阵低秩分解、多模态数据融合等问题，提出高效学习算法；（2）将结构化最大熵判别式学习用于解决网络环境下信息抽取、实体关系抽取、多模态数据融合与检索等问题，建立了基于结构的网络数据抽取框架及包括StatSnowball在内的若干统计模型，申请/授权发明专利17项，含3项美国专利，研究成果已应用到微软的多个搜索引擎，包括人立方关系搜索引擎和学术搜索引擎等。",
+      "research": [
+        "表示学习",
+        "深度学习",
+        "半监督学习",
+        "对抗样本",
+        "迁移学习",
+        "无监督学习",
+        "扩散模型",
+        "鲁棒性",
+        "主题建模",
+        "条件生成模型"
+      ],
+      "research_en": [
+        "Representation Learning",
+        "Deep Learning",
+        "Semi-supervised Learning",
+        "Adversarial Examples",
+        "Transfer Learning",
+        "Unsupervised Learning",
+        "Diffusion Models",
+        "Robustness",
+        "Topic Modeling",
+        "Conditional Generative Models"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 111、论文 700 篇、被引 75,409 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 111, 700 publications, 75,409 citations"
+      ],
       "tags": [
         "对抗攻防",
         "鲁棒性",
@@ -2387,6 +3145,41 @@
       "section": "scholars",
       "desc": "清华大学计算机科学与技术系教授，研究自然语言处理、对话系统与大模型，关注 AI 对齐、安全和伦理。",
       "desc_en": "Full Professor in the Department of Computer Science and Technology at Tsinghua University, working on NLP, dialogue systems and LLMs, with a focus on AI alignment, safety and ethics.",
+      "affiliation": "清华大学计算机科学与技术系智能技术与系统实验室",
+      "affiliation_en": "AI Lab, Department of Computer Science and Technology, Tsinghua University;Institute for Artificial Intelligence, Tsinghua University",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio": "研究兴趣主要集中在人工智能与机器学习方法包括深度学习、强化学习等，自然语言处理方法与应用，包括自动问答、阅读理解、对话系统、情感分析等。主要研究语言理解、语言生成、语言匹配与推理中的科学问题，致力于解决对话系统、自动问答、阅读理解中具有挑战性的人工智能问题。曾获得汉王青年创新奖、微软合作研究奖（Microsoft Collaborative Research Award）、IJCAI-ECAI 2018杰出论文奖、CCL 2018最佳系统展示奖、NLPCC 2015最佳论文奖，2016、2017年两次入选PaperWeekly评选的最值得读10/15篇NLP论文之一；其关于情绪化聊天机器人的工作被MIT Technology Review、NVIDIA、英国卫报(The Guardian)、参考消息、新华社等媒体广泛报道，故事生成的工作被TechXplore报道。已超过60篇CCF A/B类论文发表在ACL、IJCAI、AAAI、WWW、SIGIR、EMNLP、KDD、ACM TOIS等国际顶级或主流会议及期刊上。曾担任多个国际顶级会议的领域主席或高级程序委员，如AAAI 2019、IJCAI 2019、IJCAI 2018（杰出SPC）、IJCAI 2017、ACL 2016、EMNLP 2014/2011，IJCNLP 2017等，长期担任ACM TOIS、TKDE、TPAMI、CL等顶级期刊的审稿人。 与工业界建立了广泛合作，包括微软、三星、腾讯、阿里、美团、搜狗等，2019年获得微软合作研究奖。",
+      "research": [
+        "主题建模",
+        "语言建模",
+        "口语对话系统",
+        "对话管理",
+        "句法翻译模型",
+        "语言理解",
+        "词表示",
+        "机器翻译",
+        "强化学习",
+        "情感分析"
+      ],
+      "research_en": [
+        "Topic Modeling",
+        "Language Modeling",
+        "Spoken Dialogue Systems",
+        "Dialog Management",
+        "Syntax-based Translation Models",
+        "Language Understanding",
+        "Word Representation",
+        "Machine Translation",
+        "Reinforcement Learning",
+        "Sentiment Analysis"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 93、论文 459 篇、被引 40,507 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 93, 459 publications, 40,507 citations"
+      ],
       "tags": [
         "LLM 安全",
         "安全对齐",
@@ -2402,6 +3195,40 @@
       "section": "scholars",
       "desc": "香港科技大学计算机科学与工程荣休教授，研究迁移学习与联邦学习，关注分布式机器学习中的数据隐私。",
       "desc_en": "Professor Emeritus of Computer Science and Engineering at HKUST, working on transfer learning and federated learning, with a focus on data privacy in distributed machine learning.",
+      "affiliation": "香港理工大学計算機及數學科學學院數據科學及人工智能學系",
+      "affiliation_en": "Department of Data Science and Artificial Intelligence, Faculty of Computer and Mathematical Sciences, Hong Kong Polytechnic University",
+      "role_en": "Chair Professor",
+      "bio_en": "He is a fellow of Canadian Academy of Engineering (CAE) and Royal Society of Canada (RSC) and a fellow of IEEE, ACM, AAAI, AAAS, IAPR and CAAI. He was the President of IJCAI between 2019 and 2021 and the President of Hong Kong Society of Artificial Intelligence and Robotics(HKSAIR). He was the Founding Editor in Chief of the ACM Transactions on Intelligent Systems and Technology (ACM TIST) and the Founding Editor in Chief of IEEE Transactions on Big Data (IEEE TBD). He received the ACM SIGKDD Distinguished Service Award and the University of Maryland, Department of Computer Science Alumni Hall of Fame in 2017 and IJCAI Distinguished Service Award In 2023. His research interests are artificial intelligence, machine learning, federated learning, transfer learning, case-based reasoning and planning.",
+      "research": [
+        "联邦学习",
+        "迁移学习",
+        "表示学习",
+        "差分隐私",
+        "半监督学习",
+        "机器学习",
+        "上下文感知推荐系统",
+        "数据挖掘",
+        "隐私",
+        "深度学习"
+      ],
+      "research_en": [
+        "Federated Learning",
+        "Transfer Learning",
+        "Representation Learning",
+        "Differential Privacy",
+        "Semi-supervised Learning",
+        "Machine Learning",
+        "Context-aware Recommender Systems",
+        "Data Mining",
+        "Privacy",
+        "Deep Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 142、论文 937 篇、被引 163,266 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 142, 937 publications, 163,266 citations"
+      ],
       "tags": [
         "联邦学习",
         "隐私",
@@ -2417,6 +3244,41 @@
       "section": "scholars",
       "desc": "香港中文大学（深圳）人工智能学院副教授，研究人工智能安全与隐私、可信 AI 及计算机视觉，涵盖对抗攻击和后门。",
       "desc_en": "Associate Professor at the School of Artificial Intelligence, CUHK-Shenzhen, working on AI security and privacy, trustworthy AI and computer vision, including adversarial attacks and backdoors.",
+      "affiliation": "香港中文大学（深圳）数据科学学院",
+      "affiliation_en": "School of Data Science, The Chinese University of Hong Kong, Shenzhen",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "bio_en": "I am Senior Member of IEEE.",
+      "research": [
+        "后门攻击",
+        "深度学习",
+        "对抗样本",
+        "后门学习",
+        "后门防御",
+        "深伪检测",
+        "多标签学习",
+        "训练",
+        "AI 安全",
+        "特征学习"
+      ],
+      "research_en": [
+        "Backdoor Attack",
+        "Deep Learning",
+        "Adversarial Examples",
+        "Backdoor Learning",
+        "Backdoor Defense",
+        "Deepfake Detection",
+        "Multi-label Learning",
+        "Training",
+        "Ai Security",
+        "Feature Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 60、论文 201 篇、被引 13,766 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 60, 201 publications, 13,766 citations"
+      ],
       "tags": [
         "对抗攻防",
         "后门",
@@ -2432,6 +3294,41 @@
       "section": "scholars",
       "desc": "北京大学智能学院助理教授，研究学习理论、AI 安全与大模型推理，关注对抗鲁棒性和后门攻防。",
       "desc_en": "Tenure-track Assistant Professor at the School of Intelligence Science and Technology, Peking University, working on learning theory, AI safety and LLM reasoning, including adversarial robustness and backdoor attacks.",
+      "affiliation": "北京大学智能学院信息科学中心",
+      "affiliation_en": "School of Intelligence Science and Technology, Peking University",
+      "role": "研究员",
+      "role_en": "Research",
+      "bio_en": "My research centers on Representation Learning, with a focus on deriving meaningful and robust representations from diverse data types--including unlabeled, noisy, and adversarial data--grounded in principled and theoretically driven methodologies. Specifically, we recently focus on Theoretical and Algorithmic Foundations of LLMs (e.g., Self-Supervised/Weakly-Supervised Learning, In-context Learning, Reinforcement Learning, and Reasoning) and AI Safety (ensuring Trustworthy and Reliable AI Systems).",
+      "research": [
+        "表示学习",
+        "对抗样本",
+        "迁移学习",
+        "元学习",
+        "对比学习",
+        "自监督学习",
+        "鲁棒性",
+        "无监督学习",
+        "对抗训练",
+        "半监督学习"
+      ],
+      "research_en": [
+        "Representation Learning",
+        "Adversarial Examples",
+        "Transfer Learning",
+        "Meta Learning",
+        "Contrastive Learning",
+        "Self-supervised Learning",
+        "Robustness",
+        "Unsupervised Learning",
+        "Adversarial Training",
+        "Semi-supervised Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 53、论文 260 篇、被引 16,747 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 53, 260 publications, 16,747 citations"
+      ],
       "tags": [
         "对抗攻防",
         "后门",
@@ -2447,6 +3344,40 @@
       "section": "scholars",
       "desc": "CISPA 亥姆霍兹信息安全中心教授、萨尔大学教授，研究可信 AI，聚焦信息安全与机器学习的交叉。",
       "desc_en": "Professor at the CISPA Helmholtz Center for Information Security and Saarland University, working on trustworthy AI at the intersection of information security and machine learning.",
+      "affiliation_en": "Universität des Saarlandes;CISPA Helmholtz Center for Information Security",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "Skills Machine Learning Computer Vision 9 endorsements Algorithms Artificial Intelligence Computer Science Image Processing LaTeX Pattern Recognition C++",
+      "research": [
+        "表示学习",
+        "图像修复",
+        "特征匹配",
+        "图像伪造检测",
+        "目标检测",
+        "视觉问答",
+        "语义分割",
+        "迁移学习",
+        "无监督学习",
+        "深度学习"
+      ],
+      "research_en": [
+        "Representation Learning",
+        "Image Inpainting",
+        "Feature Matching",
+        "Image Forgery Detection",
+        "Object Detection",
+        "Visual Question Answering",
+        "Semantic Segmentation",
+        "Transfer Learning",
+        "Unsupervised Learning",
+        "Deep Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 77、论文 301 篇、被引 34,495 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 77, 301 publications, 34,495 citations"
+      ],
       "tags": [
         "模型安全",
         "隐私",
@@ -2462,6 +3393,40 @@
       "section": "scholars",
       "desc": "牛津大学机器学习教授，领导 OATML 团队，研究 AI 安全、不确定性量化与大模型风险评估。",
       "desc_en": "Professor of Machine Learning at the University of Oxford, leading the OATML group, working on AI safety, uncertainty quantification and LLM risk assessment.",
+      "affiliation_en": "Department of Computer Science, University of Oxford;Christ Church College, University of Oxford;Alan Turing Institute for Data Science",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "Yarin made substantial contributions to early work in modern Bayesian deep learning—quantifying uncertainty in deep learning—and developed ML/AI tools that can inform their users when the tools are “guessing at random”. These tools have been deployed widely in industry and academia, with the tools used in medical applications, robotics, computer vision, astronomy, in the sciences, and by NASA. Beyond his academic work, Yarin works with industry on deploying robust ML tools safely and responsibly. He co-chairs the NASA FDL AI committee, and is an advisor with Canadian medical imaging company Imagia, Japanese robotics company Preferred Networks, as well as numerous startups. The primary theme guiding his research is Pragmatic Approaches to Fundamental Research. This includes making use of principled approaches to develop new, practical, ML tools, and studying theoretical questions uncovered by real-world applications of ML.",
+      "research": [
+        "深度学习",
+        "半监督学习",
+        "不确定性估计",
+        "主动学习",
+        "鲁棒学习",
+        "表示学习",
+        "强化学习",
+        "元学习",
+        "变分推断",
+        "迁移学习"
+      ],
+      "research_en": [
+        "Deep Learning",
+        "Semi-supervised Learning",
+        "Uncertainty Estimation",
+        "Active Learning",
+        "Robust Learning",
+        "Representation Learning",
+        "Reinforcement Learning",
+        "Meta Learning",
+        "Variational Inference",
+        "Transfer Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 73、论文 293 篇、被引 71,458 次"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 73, 293 publications, 71,458 citations"
+      ],
       "tags": [
         "安全对齐",
         "LLM 安全",
@@ -2472,11 +3437,864 @@
       "added": "2026-12-11"
     },
     {
+      "name": "David A. Wagner",
+      "url": "https://people.eecs.berkeley.edu/~daw/",
+      "section": "scholars",
+      "desc": "加州大学伯克利分校计算机科学教授，研究应用密码学与系统安全，与 Nicholas Carlini 合作提出 Carlini-Wagner 对抗样本攻击，近年关注机器学习安全。",
+      "desc_en": "Professor of Computer Science at UC Berkeley working on applied cryptography and systems security; co-author of the Carlini-Wagner adversarial example attacks and recent work on machine learning security.",
+      "affiliation_en": "Computer Science Division, University of California, Berkeley;Department of Electrical Engineering and Computer Sciences, University of California, Berkeley",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "He has previously worked on security for wearable devices, smartphone security, software security, electronic voting, wireless security, sensor network security, and applied cryptography. He has published two books and over 90 peer-reviewed scientific papers. His software includes: OpenCount, a tool to help with auditing of elections conducted using optical-scan paper ballots; Joe-E, a Java-based programming language for secure programming; html-sanitizer-testbed, a suite of tests to probe the security of a HTML sanitizer; and CQual++, a tool for type inference analysis of C and C++ code. Wagner is a member of the U.S. Election Assistance Commission (EAC)'s Technical Guidelines Development Committee, tasked with assisting the EAC in drafting the Voluntary Voting System Guidelines. He was on the program committees of NDSS (2015, 2016), the WWW Security and Privacy track (2016), Usenix Security (2015), MObile Security Technologies (2015), and the Symposium On Usable Privacy and Security (2015). Wagner also served on the committee for the NSA Award for the Best Scientific Cybersecurity Paper, and on the editorial boards for CACM Research Highlights, and the Journal of Election Technology and Systems (JETS). He is a committed and active member of the open-access publication community.",
+      "research": [
+        "对抗样本",
+        "鲁棒性",
+        "隐私",
+        "安全分析",
+        "密码学"
+      ],
+      "research_en": [
+        "Adversarial Examples",
+        "Robustness",
+        "Privacy",
+        "Security Analysis",
+        "Cryptography"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 105、论文 384 篇、被引 87,937 次",
+        "AI 2000「Security and Privacy」榜单第 2 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 105, 384 publications, 87,937 citations",
+        "AI 2000 Security and Privacy ranking #2 (2023)"
+      ],
+      "tags": [
+        "对抗攻防",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "H. Brendan McMahan",
+      "url": "https://www.aminer.cn/profile/h-brendan-mcmahan/53f46afcdabfaedf43657e34",
+      "section": "scholars",
+      "desc": "Google Research 首席研究科学家，联邦学习奠基人之一，提出 FedAvg 与差分隐私联邦学习（DP-FedAvg），研究隐私计算与分布式机器学习。",
+      "desc_en": "Principal Research Scientist at Google Research, a foundational researcher in federated learning who proposed FedAvg and DP-FedAvg, working on privacy-preserving distributed machine learning.",
+      "affiliation_en": "Google Research",
+      "role_en": "Principal Research Scientist",
+      "bio_en": "Skills Machine Learning Data Privacy Deep Learning Research",
+      "research": [
+        "联邦学习",
+        "差分隐私",
+        "隐私计算",
+        "机器学习",
+        "深度学习",
+        "安全多方计算"
+      ],
+      "research_en": [
+        "Federated Learning",
+        "Differential Privacy",
+        "Privacy-preserving Computation",
+        "Machine Learning",
+        "Deep Learning",
+        "Secure Multi-party Computation"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 55、论文 106 篇、被引 109,792 次",
+        "AI 2000「Security and Privacy」榜单第 5 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 55, 106 publications, 109,792 citations",
+        "AI 2000 Security and Privacy ranking #5 (2023)"
+      ],
+      "tags": [
+        "联邦学习",
+        "隐私",
+        "差分隐私",
+        "隐私计算",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Ari Juels",
+      "url": "https://www.arijuels.com/",
+      "section": "scholars",
+      "desc": "康奈尔科技校区教授，区块链与密码学专家，研究兴趣包括机器学习安全、应用密码学与隐私保护。",
+      "desc_en": "Professor at Cornell Tech working on blockchain, applied cryptography and privacy, with machine-learning security listed among his research interests.",
+      "affiliation_en": "Jacobs Technion-Cornell Institute, Cornell Tech, Cornell University;Department of Computer Science, Cornell Ann S. Bowers College of Computing and Information Science, Cornell University;Chainlink Labs",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "His recent areas of interest include blockchains, cryptocurrency, and smart contracts, as well as machine-learning security, applied cryptography, and privacy.",
+      "research": [
+        "机器学习安全",
+        "隐私",
+        "应用密码学",
+        "区块链"
+      ],
+      "research_en": [
+        "Machine Learning Security",
+        "Privacy",
+        "Applied Cryptography",
+        "Blockchain"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 104、论文 288 篇、被引 53,451 次",
+        "AI 2000「Security and Privacy」榜单第 9 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 104, 288 publications, 53,451 citations",
+        "AI 2000 Security and Privacy ranking #9 (2023)"
+      ],
+      "tags": [
+        "隐私",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Prateek Saxena",
+      "url": "https://www.comp.nus.edu.sg/~prateeks/",
+      "section": "scholars",
+      "desc": "新加坡国立大学计算机科学副教授，研究机器学习安全、隐私与去中心化系统。",
+      "desc_en": "Associate Professor of Computer Science at the National University of Singapore working on machine learning security, privacy and decentralized systems.",
+      "affiliation_en": "Department of Computer Science, School of Computing, National University of Singapore",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "bio_en": "My present research projects are on machine learning security, decentralized systems, privacy and harware architectures for security.",
+      "research": [
+        "机器学习安全",
+        "隐私",
+        "去中心化系统",
+        "Web 安全"
+      ],
+      "research_en": [
+        "Machine Learning Security",
+        "Privacy",
+        "Decentralized Systems",
+        "Web Security"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 47、论文 146 篇、被引 18,689 次",
+        "AI 2000「Security and Privacy」榜单第 12 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 47, 146 publications, 18,689 citations",
+        "AI 2000 Security and Privacy ranking #12 (2023)"
+      ],
+      "tags": [
+        "模型安全",
+        "隐私",
+        "学者"
+      ],
+      "region": "SG",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Ilya Mironov",
+      "url": "https://www.aminer.cn/profile/ilya-mironov/53f476ecdabfaedf43687258",
+      "section": "scholars",
+      "desc": "Meta 高级研究科学家，差分隐私机器学习先驱，DP-SGD 差分隐私训练框架共同作者，研究隐私保护机器学习与密码学。",
+      "desc_en": "Senior Staff Research Scientist at Meta, a pioneer of differentially private machine learning and co-author of DP-SGD, working on privacy-preserving machine learning and cryptography.",
+      "affiliation_en": "Meta",
+      "role_en": "Senior Staff Research Scientist",
+      "bio_en": "currently working on privacy-preserving machine learning with a particular focus on differential privacy.",
+      "research": [
+        "差分隐私",
+        "隐私保护机器学习",
+        "深度学习",
+        "密码学"
+      ],
+      "research_en": [
+        "Differential Privacy",
+        "Privacy-preserving Machine Learning",
+        "Deep Learning",
+        "Cryptography"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 41、论文 86 篇、被引 28,742 次",
+        "AI 2000「Security and Privacy」榜单第 20 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 41, 86 publications, 28,742 citations",
+        "AI 2000 Security and Privacy ranking #20 (2023)"
+      ],
+      "tags": [
+        "隐私",
+        "差分隐私",
+        "隐私计算",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Xiaofeng Wang",
+      "url": "https://wangxiaofeng7.github.io/",
+      "section": "scholars",
+      "desc": "南洋理工大学教授，系统安全与隐私研究者，研究涉及对抗样本攻击、差分隐私与可信执行环境。",
+      "desc_en": "Professor at Nanyang Technological University working on systems security and privacy, including adversarial examples, differential privacy and trusted execution environments.",
+      "affiliation_en": "Division of Computing, College of Computing & Data Science, Nanyang Technological University",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "Nation-wide, Dr. Wang is the founder, and was the Director/Lead PI of Center for Distributed Confidential Computing (CDCC), a Frontiers Project in Secure and Trustworthy Computing funded by the National Science Foundation. The project is a multi-institution effort, involving faculty from IU (Lead), CMU, Duke, OSU, Penn State, Purdue, Spelman and Yale. The center aims at laying the technological foundations for practical data-in-use protection based on Trusted Execution Environments (TEE) over today and tomorrow’s cloud and edge platforms, which is critical to the advance of AI and data science. Dr. Wang served as the Chair of ACM Special Interest Group on Security, Audit and Control (SIGSAC), from 2021 to 2025. He was also TPC Co-Chair of the ACM Conference on Computer and Communications Security (CCS), the ACM’s flagship security and privacy conference, during 2018 and 2019. In the past 20 years, Dr. Wang has been working on a broad range of research topics in systems security and data privacy. He is considered to be one of the most prominent systems security and privacy researchers, a top author according to online statistics such as CSRankings, System Security Circus (Eurecom), and Top Authors, the Systems Cirus (EPFL). Dr. Wang is known for his high-impact research on security analysis of real-world systems and biomedical data privacy. Particularly, the projects he led on side-channel analysis and mitigation, payment and single-sign-on API integrations, Android and iOS security and IoT protection have changed the way the industry built computing systems. Also he is a pioneer researcher on human genome privacy and a co-founder of the iDASH Genome Privacy Competition that contributes to reducing the gap between security and cryptography research and real-world demands for biomedical data sharing and computing protection. More recently, he is actively working on TEE-based Data-in-Use protection for supporting AI, Trustworthy AI, and application of AI technologies (such as NLP and deep learning) to protect computing systems, LTE/5G networks in particular.",
+      "research": [
+        "对抗样本",
+        "差分隐私",
+        "隐私",
+        "系统安全",
+        "可信执行环境"
+      ],
+      "research_en": [
+        "Adversarial Examples",
+        "Differential Privacy",
+        "Privacy",
+        "Systems Security",
+        "Trusted Execution Environment"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 75、论文 283 篇、被引 20,245 次",
+        "AI 2000「Security and Privacy」榜单第 21 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 75, 283 publications, 20,245 citations",
+        "AI 2000 Security and Privacy ranking #21 (2023)"
+      ],
+      "tags": [
+        "对抗攻防",
+        "隐私",
+        "模型安全",
+        "学者"
+      ],
+      "region": "SG",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Michael Backes",
+      "url": "https://www.aminer.cn/profile/michael-backes/54337914dabfaeb4c6aba55b",
+      "section": "scholars",
+      "desc": "CISPA 亥姆霍兹信息安全中心教授，研究可信机器学习、隐私保护与系统安全，关注成员推断、对抗样本等方向。",
+      "desc_en": "Professor at CISPA Helmholtz Center for Information Security working on trustworthy machine learning, privacy protection and systems security, including membership inference and adversarial examples.",
+      "affiliation_en": "Helmholtz Center for Information Security, CISPA;Saarland University",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "His current research focuses on innovative methods for the protection of personal data, especially in medicine, as well as on trustworthy methods for machine learning and on universal solutions for software and system security. In recent years, he has had a significant international impact on the scientific field of cybersecurity. His research results are documented in more than 300 publications in the leading international journals and conference proceedings. His research has been awarded with scientifically renowned prizes, in particular with the ERC Synergy Grant as the highest endowed EU research prize. He was the first German researcher to receive the international MIT TR35 Award.",
+      "research": [
+        "可信机器学习",
+        "成员推断攻击",
+        "对抗样本",
+        "隐私计算",
+        "差分隐私"
+      ],
+      "research_en": [
+        "Trustworthy Machine Learning",
+        "Membership Inference Attacks",
+        "Adversarial Examples",
+        "Privacy-preserving Computation",
+        "Differential Privacy"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 87、论文 543 篇、被引 33,352 次",
+        "AI 2000「Security and Privacy」榜单第 22 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 87, 543 publications, 33,352 citations",
+        "AI 2000 Security and Privacy ranking #22 (2023)"
+      ],
+      "tags": [
+        "模型安全",
+        "隐私",
+        "学者"
+      ],
+      "region": "DE",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Arvind Narayanan",
+      "url": "https://www.cs.princeton.edu/~arvindn/",
+      "section": "scholars",
+      "desc": "普林斯顿大学计算机科学教授，研究数据隐私、机器学习公平性与可信 AI，著有《AI Snake Oil》，长期从事网络隐私测量。",
+      "desc_en": "Professor of Computer Science at Princeton University working on data privacy, machine learning fairness and trustworthy AI; co-author of AI Snake Oil and long-time web privacy researcher.",
+      "affiliation_en": "Center for Information Technology Policy, Princeton University;Department of Computer Science, School of Engineering and Applied Science, Princeton University",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "He is a co-author of the book AI Snake Oil, the essay AI as Normal Technology, and a newsletter of the same name which is read by over 75,000 researchers, policy makers, journalists, and AI enthusiasts. He previously co-authored two widely used computer science textbooks: Bitcoin and Cryptocurrency Technologies and Fairness in Machine Learning. Narayanan led the Princeton Web Transparency and Accountability Project to uncover how companies collect and use our personal information. His work was among the first to show how machine learning reflects cultural stereotypes. Narayanan was one of TIME's inaugural list of 100 most influential people in AI. He is a recipient of the Presidential Early Career Award for Scientists and Engineers (PECASE).",
+      "research": [
+        "数据隐私",
+        "可信 AI",
+        "差分隐私",
+        "机器学习",
+        "AI 政策"
+      ],
+      "research_en": [
+        "Data Privacy",
+        "Trustworthy AI",
+        "Differential Privacy",
+        "Machine Learning",
+        "AI Policy"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 65、论文 199 篇、被引 36,180 次",
+        "AI 2000「Security and Privacy」榜单第 25 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 65, 199 publications, 36,180 citations",
+        "AI 2000 Security and Privacy ranking #25 (2023)"
+      ],
+      "tags": [
+        "隐私",
+        "治理",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Martín Abadi",
+      "url": "https://www.aminer.cn/profile/martin-abadi/53f7cabfdabfae8faa4b526c",
+      "section": "scholars",
+      "desc": "加州大学圣克鲁兹分校荣休教授，差分隐私深度学习（DP-SGD）共同作者，研究机器学习隐私、安全与程序语言理论。",
+      "desc_en": "Professor Emeritus at UC Santa Cruz, co-author of DP-SGD, working on machine learning privacy, security and programming-language theory.",
+      "affiliation_en": "Department of Computer Science and Engineering, Baskin School of Engineering, University of California, Santa Cruz;Google",
+      "role_en": "Professor Emeritus",
+      "bio_en": "He is well known for his work on computer security, on programming languages, and machine learning. In security, Abadi developed (with Michael Burrows and Roger Needham) the Burrows–Abadi–Needham logic for analyzing authentication protocols, and with Needham received the IEEE S&P Test of Time award for his work Prudent engineering practice for cryptographic protocols. In programming language research, he published a book (with Luca Cardelli) A Theory of Objects, laying out formal calculi for the semantics of object-oriented programming languages. Additionally, In 1993, he published the programming language Baby Modula-3, a safe subset or sublanguage of Modula-3, based on functional programming and set theory ideals.",
+      "research": [
+        "差分隐私",
+        "隐私保护机器学习",
+        "安全",
+        "编程语言",
+        "机器学习"
+      ],
+      "research_en": [
+        "Differential Privacy",
+        "Privacy-preserving Machine Learning",
+        "Security",
+        "Programming Languages",
+        "Machine Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 78、论文 295 篇、被引 108,470 次",
+        "AI 2000「Security and Privacy」榜单第 27 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 78, 295 publications, 108,470 citations",
+        "AI 2000 Security and Privacy ranking #27 (2023)"
+      ],
+      "tags": [
+        "隐私",
+        "差分隐私",
+        "隐私计算",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Ian Goodfellow",
+      "url": "https://www.iangoodfellow.com/",
+      "section": "scholars",
+      "desc": "深度学习研究者，对抗样本与生成对抗网络（GAN）研究先驱，曾任职 Google、Apple、DeepMind，研究对抗机器学习与模型鲁棒性。",
+      "desc_en": "Deep learning researcher, pioneer of adversarial examples and generative adversarial networks (GANs), formerly at Google, Apple and DeepMind, working on adversarial machine learning and model robustness.",
+      "affiliation_en": "Stealth Startup",
+      "role_en": "Co-Founder",
+      "bio_en": "Ian J. Goodfellow (born 1987) is an American computer scientist, engineer, and executive, most noted for his work on artificial neural networks and deep learning. Goodfellow is best known for inventing generative adversarial networks (GANs), using deep learning to generate images. This approach uses two neural networks to competitively improve an image's quality. A “generator” network creates a synthetic image based on an initial set of images such as a collection of faces. A “discriminator” network tries to determine whether images are authentic or created by the generator. The generate-detect cycle is repeated. For each iteration, the generator and the discriminator use the other's feedback to improve or detect the generated images, until the discriminator can no longer distinguish between generated and authentic images. However, GANs have also been used to create deepfakes. At Google, Goodfellow developed a system enabling Google Maps to automatically transcribe addresses from photos taken by Street View cars and demonstrated security vulnerabilities of machine learning systems.",
+      "research": [
+        "对抗样本",
+        "对抗机器学习",
+        "鲁棒学习",
+        "深度学习",
+        "生成对抗网络"
+      ],
+      "research_en": [
+        "Adversarial Examples",
+        "Adversarial Machine Learning",
+        "Robust Learning",
+        "Deep Learning",
+        "Generative Adversarial Networks"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 79、论文 158 篇、被引 245,268 次",
+        "AI 2000「Security and Privacy」榜单第 27 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 79, 158 publications, 245,268 citations",
+        "AI 2000 Security and Privacy ranking #27 (2023)"
+      ],
+      "tags": [
+        "对抗攻防",
+        "模型安全",
+        "学者"
+      ],
+      "region": "UK",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Kunal Talwar",
+      "url": "http://kunaltalwar.org/",
+      "section": "scholars",
+      "desc": "Apple 研究科学家，差分隐私与机器学习隐私方向专家，DP-SGD 共同作者，研究差分隐私、机器学习与算法理论。",
+      "desc_en": "Research Scientist at Apple working on differential privacy, machine learning and algorithms; co-author of DP-SGD.",
+      "affiliation_en": "Apple",
+      "role_en": "Research Scientist",
+      "bio_en": "I am a Theoretical Computer Scientist, working in the areas of Differential Privacy, Machine Learning, Algorithms, and Data Structures.",
+      "research": [
+        "差分隐私",
+        "机器学习",
+        "隐私计算",
+        "算法"
+      ],
+      "research_en": [
+        "Differential Privacy",
+        "Machine Learning",
+        "Privacy-preserving Computation",
+        "Algorithms"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 66、论文 216 篇、被引 52,852 次",
+        "AI 2000「Security and Privacy」榜单第 27 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 66, 216 publications, 52,852 citations",
+        "AI 2000 Security and Privacy ranking #27 (2023)"
+      ],
+      "tags": [
+        "隐私",
+        "差分隐私",
+        "隐私计算",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Úlfar Erlingsson",
+      "url": "https://www.aminer.cn/profile/ulfar-erlingsson/53f44cc9dabfaeecd69c65b6",
+      "section": "scholars",
+      "desc": "Google 杰出工程师，研究差分隐私、联邦学习与机器学习隐私，参与 PATE 等隐私保护机器学习框架。",
+      "desc_en": "Distinguished Engineer at Google working on differential privacy, federated learning and machine learning privacy, including the PATE framework.",
+      "affiliation_en": "Google",
+      "role_en": "Distinguished Engineer",
+      "bio_en": "I work on securing the software running in the cloud. In the past, I've worked on many aspects of computer security and privacy, programming-language techniques, machine learning, and systems building.",
+      "research": [
+        "差分隐私",
+        "联邦学习",
+        "机器学习",
+        "隐私",
+        "安全"
+      ],
+      "research_en": [
+        "Differential Privacy",
+        "Federated Learning",
+        "Machine Learning",
+        "Privacy",
+        "Security"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 47、论文 110 篇、被引 26,009 次",
+        "AI 2000「Security and Privacy」榜单第 38 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 47, 110 publications, 26,009 citations",
+        "AI 2000 Security and Privacy ranking #38 (2023)"
+      ],
+      "tags": [
+        "隐私",
+        "联邦学习",
+        "差分隐私",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Matt Fredrikson",
+      "url": "https://www.mattfredrikson.com/",
+      "section": "scholars",
+      "desc": "卡内基梅隆大学计算机科学副教授，机器学习隐私与安全专家，率先提出模型反演攻击，研究对抗鲁棒性与隐私保护机器学习。",
+      "desc_en": "Associate Professor of Computer Science at Carnegie Mellon University working on machine learning privacy and security, known for model inversion attacks, adversarial robustness and privacy-preserving machine learning.",
+      "affiliation_en": "Computer Science Department, School of Computer Science, Carnegie Mellon University",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "bio_en": "My research is directed at understanding fundamental security and privacy issues that lead to failures in real systems. Some of the key outstanding challenges in this area lie in figuring out why promising theoretical approaches oftentimes do not translate into effective defenses. Much of my work is concerned with developing formal analysis techniques that provide insight into the problems that might exist in a system, building countermeasures that give provable guarantees, and measuring the effectiveness of these solutions in real settings. Most of my current research focuses on issues of privacy and data confidentiality. To an even greater extent than with other security issues, our scientific understanding of this area lags far behind the need for rigorous defensive strategies. I believe that in order to reason effectively about privacy in software systems, we need ways to characterize and limit adversarial uncertainty and inference. To address this, I am pursuing several threads related to this topic.",
+      "research": [
+        "对抗鲁棒性",
+        "模型隐私",
+        "对抗样本",
+        "模型可解释性",
+        "隐私"
+      ],
+      "research_en": [
+        "Adversarial Robustness",
+        "Model Privacy",
+        "Adversarial Examples",
+        "Model Interpretability",
+        "Privacy"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 41、论文 130 篇、被引 26,216 次",
+        "AI 2000「Security and Privacy」榜单第 43 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 41, 130 publications, 26,216 citations",
+        "AI 2000 Security and Privacy ranking #43 (2023)"
+      ],
+      "tags": [
+        "隐私",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Suman Jana",
+      "url": "https://www.cs.columbia.edu/~suman/",
+      "section": "scholars",
+      "desc": "哥伦比亚大学计算机科学副教授，研究机器学习安全与隐私、对抗样本与鲁棒性，以及面向软件系统的安全分析。",
+      "desc_en": "Associate Professor of Computer Science at Columbia University working on machine learning security and privacy, adversarial examples and robustness, and software security analysis.",
+      "affiliation_en": "Department of Computer Science, The Fu Foundation School of Engineering and Applied Science, Columbia University",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "bio_en": "Suman Jana works on building secure and privacy-preserving software. More specifically, he builds automated tools for finding and fixing security and privacy vulnerabilities in large real-world systems. Such tools often leverage techniques from diverse domains including machine learning, software engineering, and program analysis. His research has led to the reporting and fixing of around 250 high-impact security vulnerabilities across a wide range of popular software. His research software has been incorporated into several open-source software including Mozilla Firefox, Apache Cordova, and cURL.",
+      "research": [
+        "对抗样本",
+        "鲁棒性",
+        "深度学习",
+        "安全分析",
+        "大语言模型"
+      ],
+      "research_en": [
+        "Adversarial Examples",
+        "Robustness",
+        "Deep Learning",
+        "Security Analysis",
+        "Large Language Models"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 50、论文 129 篇、被引 18,332 次",
+        "AI 2000「Security and Privacy」榜单第 65 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 50, 129 publications, 18,332 citations",
+        "AI 2000 Security and Privacy ranking #65 (2023)"
+      ],
+      "tags": [
+        "对抗攻防",
+        "鲁棒性",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Payman Mohassel",
+      "url": "https://paymanmohassel.com/",
+      "section": "scholars",
+      "desc": "Meta 隐私技术团队负责人，安全多方计算与隐私计算专家，共同提出 SecureML 隐私保护机器学习训练协议，为 GenAI 构建隐私方案。",
+      "desc_en": "Privacy engineering leader at Meta, expert in secure multi-party computation and privacy-preserving computation, co-author of SecureML and builder of privacy solutions for GenAI.",
+      "affiliation_en": "Meta",
+      "role_en": "Engineering Leadership",
+      "bio_en": "I lead multiple teams of engineers and domain experts across North America and Europe who build privacy solutions that support GenAI, Monetization, Family of Apps and Reality lab products and use cases. We build and improve Meta's state-of-the-art anonymization technologies and standards for structured and unstructured data serving all its products. We also build a portfolio of privacy enhancing technology (PET) that provide strong and verifiable guarantees of privacy through advanced cryptographic solutions. We take these solutions from ideas all the way to scalable and reusable platforms and infrastructure that power data protection at scale. I have repeatedly bootstrapped multiple teams of engineers and research scientists to deliver high impact and push the industry forward, in a scalable and healthy fashion. I also have technical expertise in design, analysis and deployment of cryptographic protocols, blockchains, authentication mechanisms, and privacy enhancing technology.",
+      "research": [
+        "安全多方计算",
+        "隐私计算",
+        "隐私保护机器学习",
+        "差分隐私"
+      ],
+      "research_en": [
+        "Secure Multi-party Computation",
+        "Privacy-preserving Computation",
+        "Privacy-preserving Machine Learning",
+        "Differential Privacy"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 31、论文 69 篇、被引 8,680 次",
+        "AI 2000「Security and Privacy」榜单第 80 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 31, 69 publications, 8,680 citations",
+        "AI 2000 Security and Privacy ranking #80 (2023)"
+      ],
+      "tags": [
+        "隐私",
+        "隐私计算",
+        "数据安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Ben Y. Zhao",
+      "url": "http://people.cs.uchicago.edu/~ravenben/",
+      "section": "scholars",
+      "desc": "芝加哥大学计算机科学教授，领导 SAND Lab，2022 年起聚焦对抗机器学习与生成式 AI 危害防护（代表工作含 Fawkes、Nightshade）。",
+      "desc_en": "Professor of Computer Science at the University of Chicago leading the SAND Lab; since 2022 focused on adversarial machine learning and mitigating harms of generative AI (e.g. Fawkes, Nightshade).",
+      "affiliation_en": "SAND Lab, University of Chicago;Department of Computer Science, University of Chicago",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "Since 2022, I have focused on adversarial machine learning and tools to mitigate harms of generative AI models against human creatives. Today, I generally publish at CCS/Oakland/USENIX Security, with some NeurIPS, CVPR, IMC, CHI sprinkled in. Here's a wordle of paper abstracts around 2024-2026. Back when my kids were small and I had \"free time,\" I wrote about research and PhD life on Quora.",
+      "research": [
+        "对抗机器学习",
+        "生成式 AI 安全",
+        "隐私",
+        "深度学习"
+      ],
+      "research_en": [
+        "Adversarial Machine Learning",
+        "Generative AI Security",
+        "Privacy",
+        "Deep Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 80、论文 258 篇、被引 32,705 次",
+        "AI 2000「Security and Privacy」榜单第 85 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 80, 258 publications, 32,705 citations",
+        "AI 2000 Security and Privacy ranking #85 (2023)"
+      ],
+      "tags": [
+        "对抗攻防",
+        "隐私",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Xiao Wang",
+      "url": "https://wangxiao1254.github.io/",
+      "section": "scholars",
+      "desc": "西北大学计算机科学副教授，研究安全多方计算与隐私计算，并推动其在机器学习、数据库等场景的实用化。",
+      "desc_en": "Associate Professor of Computer Science at Northwestern University working on secure multi-party computation and privacy-preserving computation, with applications to machine learning and databases.",
+      "affiliation_en": "Department of Computer Science, McCormick School of Engineering, Northwestern University",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "bio_en": "My research interests broadly cover computer security, privacy, and cryptography. Recently, I’ve been working on practical multi-party computation, zero-knowledge proof, and lattice-based cryptography, as well as their applications in machine learning, databases, formal methods, health informatics, and the legal domain. I like building real systems based on advanced cryptographic techniques and pushing their limits of practicality.",
+      "research": [
+        "安全多方计算",
+        "隐私计算",
+        "隐私",
+        "零知识证明",
+        "联邦学习"
+      ],
+      "research_en": [
+        "Secure Multi-party Computation",
+        "Privacy-preserving Computation",
+        "Privacy",
+        "Zero-knowledge Proofs",
+        "Federated Learning"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 33、论文 95 篇、被引 5,350 次",
+        "AI 2000「Security and Privacy」榜单第 86 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 33, 95 publications, 5,350 citations",
+        "AI 2000 Security and Privacy ranking #86 (2023)"
+      ],
+      "tags": [
+        "隐私",
+        "隐私计算",
+        "数据安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Petar Tsankov",
+      "url": "https://www.aminer.cn/profile/petar-tsankov/53f46587dabfaeee22a50506",
+      "section": "scholars",
+      "desc": "LatticeFlow 联合创始人，研究深度学习系统的安全与隐私，结合编程语言与符号推理开展 AI 鲁棒性验证。",
+      "desc_en": "Co-founder of LatticeFlow working on security and privacy of deep learning systems, combining programming languages and symbolic reasoning for AI robustness verification.",
+      "affiliation_en": "LatticeFlow AI",
+      "role_en": "Co-Founder",
+      "bio_en": "My work centers around security and privacy of modern systems (deep learning, smart contracts, programmable networks) and combines techniques from the areas of programming languages, symbolic reasoning, and machine learning. As part of my research, I have co-developed several popular system, including AI2, VerX, Securify, ChainCode Scanner, DeGuard, DEBIN, SPIRE, SyNET, NetComplete, and others.",
+      "research": [
+        "鲁棒性",
+        "神经网络",
+        "神经网络验证",
+        "安全分析"
+      ],
+      "research_en": [
+        "Robustness",
+        "Neural Networks",
+        "Neural Network Verification",
+        "Security Analysis"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 22、论文 51 篇、被引 5,597 次",
+        "AI 2000「Security and Privacy」榜单第 88 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 22, 51 publications, 5,597 citations",
+        "AI 2000 Security and Privacy ranking #88 (2023)"
+      ],
+      "tags": [
+        "鲁棒性",
+        "模型安全",
+        "学者"
+      ],
+      "region": "CH",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Battista Biggio",
+      "url": "https://battistabiggio.github.io/",
+      "section": "scholars",
+      "desc": "卡利亚里大学教授，对抗机器学习先驱，系统研究逃逸攻击、投毒攻击、对抗样本与鲁棒学习。",
+      "desc_en": "Professor at the University of Cagliari and a pioneer of adversarial machine learning, studying evasion attacks, poisoning attacks, adversarial examples and robust learning.",
+      "affiliation_en": "Department of Electrical and Electronic Engineering, Faculty of Engineering and Architecture, University of Cagliari",
+      "role": "教授",
+      "role_en": "Professor",
+      "bio_en": "Battista Biggio’s research over the past 15 years has addressed theoretical and methodological issues in the area of machine learning and pattern recognition, in the context of real-world applications, including spam filtering, intrusion and malware detection, and biometric recognition. He has provided pioneering contributions in the area of adversarial machine learning, demonstrating gradient-based evasion and poisoning attacks on machine-learning algorithms, and how to mitigate them, playing a leading role in the establishment and advancement of this research field.",
+      "research": [
+        "对抗机器学习",
+        "对抗样本",
+        "投毒攻击",
+        "逃逸攻击",
+        "鲁棒性"
+      ],
+      "research_en": [
+        "Adversarial Machine Learning",
+        "Adversarial Examples",
+        "Poisoning Attacks",
+        "Evasion Attacks",
+        "Robustness"
+      ],
+      "highlights": [
+        "AMiner 学术指标：h-index 52、论文 187 篇、被引 21,658 次",
+        "AI 2000「Security and Privacy」榜单第 100 名（2023）"
+      ],
+      "highlights_en": [
+        "AMiner metrics: h-index 52, 187 publications, 21,658 citations",
+        "AI 2000 Security and Privacy ranking #100 (2023)"
+      ],
+      "tags": [
+        "对抗攻防",
+        "模型安全",
+        "鲁棒性",
+        "学者"
+      ],
+      "region": "IT",
+      "added": "2026-12-17"
+    },
+    {
       "name": "IEEE Transactions on Dependable and Secure Computing (TDSC)",
       "url": "https://www.computer.org/csdl/journal/tq",
       "section": "journals",
       "desc": "IEEE Computer Society 旗下的可靠与安全计算汇刊，覆盖系统可靠性、安全与隐私保护，是系统安全方向的重要期刊。",
       "desc_en": "IEEE Computer Society's transactions on dependable and secure computing, covering system dependability, security and privacy.",
+      "venue": {
+        "id": "5ea190eeedb6e7d53c00a2b4",
+        "name": "IEEE Transactions on Dependable and Secure Computing",
+        "name_en": "IEEE Transactions on Dependable and Secure Computing",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "1545-5971",
+        "eissn": "1941-0018",
+        "jif": 6.8,
+        "publisher": "IEEE COMPUTER SOC",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "A",
+            "year": 2022
+          }
+        ],
+        "cas": [
+          {
+            "category": "计算机科学",
+            "quartile": "2区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING 计算机：软件工程",
+            "quartile": "1区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS 计算机：信息系统",
+            "quartile": "2区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, HARDWARE & ARCHITECTURE 计算机：硬件",
+            "quartile": "1区",
+            "year": 2025
+          }
+        ],
+        "jcr": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS-SCIE",
+            "quartile": "Q1",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING-SCIE",
+            "quartile": "Q1",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, HARDWARE & ARCHITECTURE-SCIE",
+            "quartile": "Q1",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, HARDWARE & ARCHITECTURE",
+            "quartile": "Q1",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "quartile": "Q1",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING",
+            "quartile": "Q1",
+            "year": 2025
+          }
+        ],
+        "other_categories": [
+          {
+            "category": "Computer Science (miscellaneous)",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Electrical and Electronic Engineering",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Science, Hardware & Architecture",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Computer Science, Information Systems",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Computer Science, Software Engineering",
+            "year": 2023,
+            "source": 1
+          }
+        ]
+      },
       "tags": [
         "期刊",
         "系统安全"
@@ -2489,6 +4307,87 @@
       "section": "journals",
       "desc": "IEEE 的信息取证与安全汇刊，覆盖数字取证、隐私保护、生物识别与对抗攻击等方向。",
       "desc_en": "IEEE's transactions on information forensics and security, covering digital forensics, privacy, biometrics and adversarial attacks.",
+      "venue": {
+        "id": "5ea59ef7edb6e7d53c040a3e",
+        "name": "IEEE Transactions on Information Forensics and Security",
+        "name_en": "IEEE Transactions on Information Forensics and Security",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "1556-6013",
+        "eissn": "1556-6021",
+        "jif": 8.7,
+        "publisher": "IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "A",
+            "year": 2022
+          }
+        ],
+        "cas": [
+          {
+            "category": "ENGINEERING, ELECTRICAL & ELECTRONIC 工程：电子与电气",
+            "quartile": "1区",
+            "year": 2025
+          },
+          {
+            "category": "计算机科学",
+            "quartile": "1区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, THEORY & METHODS 计算机：理论方法",
+            "quartile": "1区",
+            "year": 2025
+          }
+        ],
+        "jcr": [
+          {
+            "category": "ENGINEERING, ELECTRICAL & ELECTRONIC-SCIE",
+            "quartile": "Q1",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, THEORY & METHODS-SCIE",
+            "quartile": "Q1",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, THEORY & METHODS",
+            "quartile": "Q1",
+            "year": 2025
+          },
+          {
+            "category": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+            "quartile": "Q1",
+            "year": 2025
+          }
+        ],
+        "other_categories": [
+          {
+            "category": "Safety, Risk, Reliability and Quality",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Networks and Communications",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Science, Theory & Methods",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Engineering, Electrical & Electronic",
+            "year": 2023,
+            "source": 1
+          }
+        ]
+      },
       "tags": [
         "期刊",
         "隐私",
@@ -2502,6 +4401,86 @@
       "section": "journals",
       "desc": "IEEE Computer Society 的安全与隐私杂志，兼顾研究前沿与工程实践，覆盖系统安全、隐私与应用安全。",
       "desc_en": "IEEE Computer Society's security and privacy magazine, bridging research and practice across systems security, privacy and applied security.",
+      "venue": {
+        "id": "5ea198d6edb6e7d53c00ab29",
+        "name": "IEEE Security & Privacy",
+        "name_en": "IEEE Security & Privacy",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "1540-7993",
+        "eissn": "1558-4046",
+        "jif": 2.9,
+        "publisher": "IEEE COMPUTER SOC",
+        "cas": [
+          {
+            "category": "计算机科学",
+            "quartile": "4区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS 计算机：信息系统",
+            "quartile": "4区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING 计算机：软件工程",
+            "quartile": "4区",
+            "year": 2025
+          }
+        ],
+        "jcr": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS-SCIE",
+            "quartile": "Q3",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING-SCIE",
+            "quartile": "Q3",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "quartile": "Q3",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING",
+            "quartile": "Q2",
+            "year": 2025
+          }
+        ],
+        "other_categories": [
+          {
+            "category": "Computer Science, Information Systems",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Computer Science, Software Engineering",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Law",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Networks and Communications",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Electrical and Electronic Engineering",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          }
+        ]
+      },
       "tags": [
         "期刊",
         "系统安全",
@@ -2515,6 +4494,67 @@
       "section": "journals",
       "desc": "ACM 的隐私与安全汇刊，覆盖隐私保护、系统安全、应用密码学与安全分析。",
       "desc_en": "ACM's transactions on privacy and security, covering privacy protection, systems security, applied cryptography and security analysis.",
+      "venue": {
+        "id": "5ea840e1edb6e7d53c05296a",
+        "name": "ACM Transactions on Privacy and Security",
+        "name_en": "ACM Transactions on Privacy and Security",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "2471-2566",
+        "eissn": "2471-2574",
+        "jif": 4,
+        "publisher": "ASSOC COMPUTING MACHINERY",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "B",
+            "year": 2019
+          }
+        ],
+        "cas": [
+          {
+            "category": "计算机科学",
+            "quartile": "3区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS 计算机：信息系统",
+            "quartile": "3区",
+            "year": 2025
+          }
+        ],
+        "jcr": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS-SCIE",
+            "quartile": "Q1",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "quartile": "Q2",
+            "year": 2025
+          }
+        ],
+        "other_categories": [
+          {
+            "category": "Safety, Risk, Reliability and Quality",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Science (miscellaneous)",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Science, Information Systems",
+            "year": 2023,
+            "source": 1
+          }
+        ]
+      },
       "tags": [
         "期刊",
         "隐私",
@@ -2528,6 +4568,67 @@
       "section": "journals",
       "desc": "ACM 的数字威胁研究与实践期刊，关注网络威胁、防御技术与真实安全实践。",
       "desc_en": "ACM's journal on digital threats, focusing on cyber threats, defenses and real-world security practice.",
+      "venue": {
+        "id": "6201219b01caee5aa0b1f8a1",
+        "name": "Digital Threats: Research and Practice",
+        "name_en": "Digital Threats: Research and Practice",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "2692-1626",
+        "eissn": "2576-5337",
+        "jif": 3.1,
+        "publisher": "ASSOC COMPUTING MACHINERY",
+        "jcr": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS-ESCI",
+            "quartile": "Q3",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "quartile": "Q3",
+            "year": 2025
+          }
+        ],
+        "other_categories": [
+          {
+            "category": "Computer Networks and Communications",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Safety Research",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Science Applications",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Software",
+            "quartile": "Q3",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Hardware and Architecture",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Information Systems",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          }
+        ]
+      },
       "tags": [
         "期刊",
         "系统安全"
@@ -2540,6 +4641,67 @@
       "section": "journals",
       "desc": "Elsevier 出版的网络安全期刊，覆盖系统安全、网络攻防、隐私与应用安全等方向。",
       "desc_en": "Elsevier's computers and security journal, covering systems security, network defense, privacy and applied security.",
+      "venue": {
+        "id": "5ea57106edb6e7d53c03f58d",
+        "name": "Computers and Security",
+        "name_en": "Computers & security",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "0167-4048",
+        "eissn": "1872-6208",
+        "jif": 6.8,
+        "publisher": "ELSEVIER ADVANCED TECHNOLOGY",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "B",
+            "year": 2019
+          }
+        ],
+        "cas": [
+          {
+            "category": "计算机科学",
+            "quartile": "2区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS 计算机：信息系统",
+            "quartile": "2区",
+            "year": 2025
+          }
+        ],
+        "jcr": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS-SCIE",
+            "quartile": "Q1",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "quartile": "Q1",
+            "year": 2025
+          }
+        ],
+        "other_categories": [
+          {
+            "category": "Computer Science, Information Systems",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Computer Science (miscellaneous)",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Law",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          }
+        ]
+      },
       "tags": [
         "期刊",
         "系统安全",
@@ -2553,6 +4715,114 @@
       "section": "journals",
       "desc": "牛津大学出版社的跨学科网络安全期刊，涵盖技术、社会、政策与治理层面的安全问题。",
       "desc_en": "Oxford University Press's interdisciplinary cybersecurity journal, spanning technical, social, policy and governance dimensions.",
+      "venue": {
+        "id": "5ea19042edb6e7d53c00a19e",
+        "name": "Journal of Cybersecurity",
+        "name_en": "Journal of Cybersecurity",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "2057-2085",
+        "eissn": "2057-2093",
+        "jif": 4.4,
+        "publisher": "OXFORD UNIV PRESS",
+        "cas": [
+          {
+            "category": "社会学",
+            "quartile": "3区",
+            "year": 2025
+          },
+          {
+            "category": "SOCIAL SCIENCES, INTERDISCIPLINARY 社会科学：跨领域",
+            "quartile": "3区",
+            "year": 2025
+          }
+        ],
+        "jcr": [
+          {
+            "category": "SOCIAL SCIENCES, INTERDISCIPLINARY-ESCI",
+            "quartile": "Q1",
+            "year": 2024
+          },
+          {
+            "category": "SOCIAL SCIENCES, INTERDISCIPLINARY",
+            "quartile": "Q1",
+            "year": 2025
+          }
+        ],
+        "other_categories": [
+          {
+            "category": "Hardware and Architecture",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Information Systems",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Networks and Communications",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Software",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Law",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Science Applications",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Social Sciences, Interdisciplinary",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Political Science and International Relations",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Science (miscellaneous)",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Social Psychology",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Safety, Risk, Reliability and Quality",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Safety Research",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          }
+        ]
+      },
       "tags": [
         "期刊",
         "系统安全",
@@ -2566,6 +4836,118 @@
       "section": "journals",
       "desc": "Springer 出版的网络安全期刊，覆盖网络、系统、数据与应用安全。",
       "desc_en": "Springer's cybersecurity journal, covering network, system, data and application security.",
+      "venue": {
+        "id": "5ea19041edb6e7d53c00a19a",
+        "name": "Cybersecurity",
+        "name_en": "Cybersecurity",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "2096-4862",
+        "eissn": "2523-3246",
+        "jif": 4.1,
+        "publisher": "SPRINGERNATURE",
+        "cas": [
+          {
+            "category": "COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS 计算机：跨学科应用",
+            "quartile": "4区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING 计算机：软件工程",
+            "quartile": "3区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS 计算机：信息系统",
+            "quartile": "3区",
+            "year": 2025
+          },
+          {
+            "category": "计算机科学",
+            "quartile": "3区",
+            "year": 2025
+          }
+        ],
+        "jcr": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS-ESCI",
+            "quartile": "Q2",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS-ESCI",
+            "quartile": "Q2",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING-ESCI",
+            "quartile": "Q2",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "quartile": "Q2",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS",
+            "quartile": "Q2",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING",
+            "quartile": "Q2",
+            "year": 2025
+          }
+        ],
+        "other_categories": [
+          {
+            "category": "Software",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Information Systems",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Artificial Intelligence",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Networks and Communications",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Science, Software Engineering",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Computer Science, Information Systems",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Computer Science, Interdisciplinary Applications",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "CSCD未指定学科的期刊",
+            "quartile": "C",
+            "year": 2021,
+            "source": 4
+          }
+        ]
+      },
       "tags": [
         "期刊",
         "系统安全"
@@ -2578,6 +4960,112 @@
       "section": "journals",
       "desc": "Springer 的信息安全国际期刊，覆盖密码学、系统安全、隐私与安全协议。",
       "desc_en": "Springer's International Journal of Information Security, covering cryptography, systems security, privacy and security protocols.",
+      "venue": {
+        "id": "5ea19de0edb6e7d53c00afcf",
+        "name": "International Journal of Information Security",
+        "name_en": "International Journal of Information Security",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "1615-5262",
+        "eissn": "1615-5270",
+        "jif": 5,
+        "publisher": "SPRINGER",
+        "cas": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS 计算机：信息系统",
+            "quartile": "4区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, THEORY & METHODS 计算机：理论方法",
+            "quartile": "4区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING 计算机：软件工程",
+            "quartile": "4区",
+            "year": 2025
+          },
+          {
+            "category": "计算机科学",
+            "quartile": "4区",
+            "year": 2025
+          }
+        ],
+        "jcr": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS-SCIE",
+            "quartile": "Q2",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, THEORY & METHODS-SCIE",
+            "quartile": "Q2",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING-SCIE",
+            "quartile": "Q2",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "quartile": "Q2",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING",
+            "quartile": "Q1",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, THEORY & METHODS",
+            "quartile": "Q1",
+            "year": 2025
+          }
+        ],
+        "other_categories": [
+          {
+            "category": "Safety, Risk, Reliability and Quality",
+            "quartile": "Q1",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Computer Science, Theory & Methods",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Computer Science, Software Engineering",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Computer Science, Information Systems",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Computer Networks and Communications",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Information Systems",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Software",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          }
+        ]
+      },
       "tags": [
         "期刊",
         "隐私",
@@ -2591,6 +5079,16 @@
       "section": "journals",
       "desc": "Springer 的 AI 伦理期刊，关注 AI 治理、安全、公平与责任等议题。",
       "desc_en": "Springer's AI and Ethics journal, addressing AI governance, safety, fairness and accountability.",
+      "venue": {
+        "id": "63c117cdf1a666664ab60062",
+        "name": "AI and Ethics",
+        "name_en": "AI and Ethics",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "2730-5953",
+        "eissn": "2730-5961",
+        "publisher": "Springer Nature"
+      },
       "tags": [
         "期刊",
         "AI 安全",
@@ -2604,6 +5102,67 @@
       "section": "journals",
       "desc": "EURASIP 与 Springer 合作的信息安全期刊，覆盖密码、网络安全与隐私保护。",
       "desc_en": "EURASIP's information security journal, published with Springer, covering cryptography, network security and privacy.",
+      "venue": {
+        "id": "5ea19439edb6e7d53c00a68f",
+        "name": "EURASIP Journal on Information Security",
+        "name_en": "EURASIP Journal on Information Security",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "2510-523X",
+        "eissn": "2510-523X",
+        "jif": 2.1,
+        "publisher": "SPRINGER INT PUBL AG",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "C",
+            "year": 2019
+          }
+        ],
+        "cas": [
+          {
+            "category": "计算机科学",
+            "quartile": "4区",
+            "year": 2025
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS 计算机：信息系统",
+            "quartile": "4区",
+            "year": 2025
+          }
+        ],
+        "jcr": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS-ESCI",
+            "quartile": "Q2",
+            "year": 2024
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "quartile": "Q3",
+            "year": 2025
+          }
+        ],
+        "other_categories": [
+          {
+            "category": "Computer Science, Information Systems",
+            "year": 2023,
+            "source": 1
+          },
+          {
+            "category": "Computer Science Applications",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          },
+          {
+            "category": "Signal Processing",
+            "quartile": "Q2",
+            "year": 2022,
+            "source": 0
+          }
+        ]
+      },
       "tags": [
         "期刊",
         "系统安全",
@@ -2617,6 +5176,15 @@
       "section": "journals",
       "desc": "OAE Publishing 的开放获取期刊，覆盖监控、网络安全、安全工程与机器学习应用。",
       "desc_en": "OAE Publishing's open-access journal covering surveillance, cybersecurity, security engineering and machine-learning applications.",
+      "venue": {
+        "id": "671865bc8148e56ae7c1ab55",
+        "name": "Journal of Surveillance, Security and Safety",
+        "type": 0,
+        "type_label": "journal",
+        "issn": "2694-1015",
+        "eissn": "2694-1015",
+        "publisher": "OAE Publishing Inc"
+      },
       "tags": [
         "期刊",
         "系统安全",
@@ -2630,6 +5198,20 @@
       "section": "conferences",
       "desc": "IEEE 计算机学会安全与隐私技术委员会主办的旗舰学术会议，覆盖系统安全、隐私、密码与 AI 安全，是安全领域四大顶会之一。",
       "desc_en": "IEEE Computer Society's flagship security and privacy symposium, covering systems security, privacy, cryptography and AI security; one of the four top security conferences.",
+      "venue": {
+        "id": "5ea1e63eedb6e7d53c0121b7",
+        "name": "IEEE Symposium on Security and Privacy",
+        "name_en": "IEEE Symposium on Security and Privacy",
+        "type": 1,
+        "type_label": "conference",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "A",
+            "year": 2022
+          }
+        ]
+      },
       "tags": [
         "会议",
         "顶会",
@@ -2644,6 +5226,20 @@
       "section": "conferences",
       "desc": "ACM SIGSAC 主办的旗舰安全会议，覆盖计算机与通信安全全领域，与 S&P、USENIX Security、NDSS 并称安全四大顶会。",
       "desc_en": "ACM SIGSAC's flagship security conference, covering all areas of computer and communications security; one of the four top security conferences.",
+      "venue": {
+        "id": "5ea1b424edb6e7d53c00c6c3",
+        "name": "Conference on Computer and Communications Security",
+        "name_en": "Conference on Computer and Communications Security",
+        "type": 1,
+        "type_label": "conference",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "A",
+            "year": 2022
+          }
+        ]
+      },
       "tags": [
         "会议",
         "顶会",
@@ -2658,6 +5254,20 @@
       "section": "conferences",
       "desc": "USENIX 主办的旗舰安全学术会议，侧重系统、网络与实用安全研究，是安全四大顶会之一。",
       "desc_en": "USENIX's flagship security symposium, emphasizing systems, network and practical security research; one of the four top security conferences.",
+      "venue": {
+        "id": "5eba82f1edb6e7d53c1011cc",
+        "name": "USENIX Security Symposium",
+        "name_en": "USENIX Security Symposium",
+        "type": 1,
+        "type_label": "conference",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "A",
+            "year": 2022
+          }
+        ]
+      },
       "tags": [
         "会议",
         "顶会",
@@ -2672,6 +5282,20 @@
       "section": "conferences",
       "desc": "Internet Society 主办的网络与分布式系统安全研讨会，聚焦网络、系统与新兴安全议题，是安全四大顶会之一。",
       "desc_en": "The Internet Society's symposium on network and distributed system security, covering networks, systems and emerging security topics; one of the four top security conferences.",
+      "venue": {
+        "id": "5ea1e2c0edb6e7d53c0119bb",
+        "name": "Network and Distributed System Security Symposium",
+        "name_en": "Network and Distributed System Security Symposium",
+        "type": 1,
+        "type_label": "conference",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "A",
+            "year": 2022
+          }
+        ]
+      },
       "tags": [
         "会议",
         "顶会",
@@ -2686,6 +5310,13 @@
       "section": "conferences",
       "desc": "IEEE 的欧洲安全与隐私学术会议，覆盖系统安全、隐私、密码与机器学习安全。",
       "desc_en": "IEEE's European symposium on security and privacy, covering systems security, privacy, cryptography and machine-learning security.",
+      "venue": {
+        "id": "5ea1c9ededb6e7d53c00f1f4",
+        "name": "European Symposium on Security and Privacy",
+        "name_en": "European Symposium on Security and Privacy",
+        "type": 1,
+        "type_label": "conference"
+      },
       "tags": [
         "会议",
         "学术",
@@ -2700,6 +5331,20 @@
       "section": "conferences",
       "desc": "聚焦入侵检测、攻击分析与恶意代码防御的国际学术会议，强调实战与系统安全。",
       "desc_en": "An international symposium on intrusion detection, attack analysis and malware defense, with an emphasis on practical systems security.",
+      "venue": {
+        "id": "5ea1e590edb6e7d53c011ff8",
+        "name": "International Symposium on Recent Advances in Intrusion Detection",
+        "name_en": "International Symposium on Recent Advances in Intrusion Detection",
+        "type": 1,
+        "type_label": "conference",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "B",
+            "year": 2019
+          }
+        ]
+      },
       "tags": [
         "会议",
         "学术",
@@ -2713,6 +5358,20 @@
       "section": "conferences",
       "desc": "IEEE 计算机学会的应用安全年度会议，关注可落地的安全技术、工程实践与案例。",
       "desc_en": "IEEE Computer Society's annual applied security conference, focused on deployable security technology and engineering practice.",
+      "venue": {
+        "id": "5ea1b0c7edb6e7d53c00c1fb",
+        "name": "Annual Computer Security Applications Conference",
+        "name_en": "Annual Computer Security Applications Conference",
+        "type": 1,
+        "type_label": "conference",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "B",
+            "year": 2019
+          }
+        ]
+      },
       "tags": [
         "会议",
         "学术",
@@ -2726,6 +5385,20 @@
       "section": "conferences",
       "desc": "欧洲历史最久的计算机安全学术会议之一，覆盖系统、网络、隐私与 AI 安全，2026 年在罗马举办。",
       "desc_en": "One of Europe's longest-running computer security symposia, covering systems, networks, privacy and AI security; held in Rome in 2026.",
+      "venue": {
+        "id": "5ea1c968edb6e7d53c00f0d4",
+        "name": "European Symposium on Research in Computer Security",
+        "name_en": "European Symposium on Research in Computer Security",
+        "type": 1,
+        "type_label": "conference",
+        "ccf": [
+          {
+            "category": "网络与信息安全",
+            "quartile": "B",
+            "year": 2019
+          }
+        ]
+      },
       "tags": [
         "会议",
         "学术",
@@ -2740,6 +5413,13 @@
       "section": "conferences",
       "desc": "ACM SIGSAC 的亚洲计算机与通信安全会议，覆盖系统、网络、隐私与机器学习安全。",
       "desc_en": "ACM SIGSAC's Asian conference on computer and communications security, covering systems, networks, privacy and machine-learning security.",
+      "venue": {
+        "id": "5ea1c32fedb6e7d53c00e383",
+        "name": "ACM Asia Conference on Computer and Communications Security",
+        "name_en": "ACM Asia Conference on Computer and Communications Security",
+        "type": 1,
+        "type_label": "conference"
+      },
       "tags": [
         "会议",
         "学术",
@@ -2793,6 +5473,13 @@
       "section": "conferences",
       "desc": "深度学习领域的国际学术会议，近年大量收录对抗鲁棒性、模型对齐与 AI 安全研究。",
       "desc_en": "An international conference on learning representations, with a growing body of work on adversarial robustness, alignment and AI security.",
+      "venue": {
+        "id": "5ea1d518edb6e7d53c0100cb",
+        "name": "International Conference on Learning Representations",
+        "name_en": "International Conference on Learning Representations",
+        "type": 1,
+        "type_label": "conference"
+      },
       "tags": [
         "会议",
         "学术",
@@ -2806,6 +5493,27 @@
       "section": "conferences",
       "desc": "机器学习领域顶级学术会议，覆盖对抗攻击、模型隐私、鲁棒性与安全对齐等方向。",
       "desc_en": "A leading machine-learning conference covering adversarial attacks, model privacy, robustness and safety alignment.",
+      "venue": {
+        "id": "5ea1d5ebedb6e7d53c0101f4",
+        "name": "International Conference on Machine Learning",
+        "name_en": "International Conference on Machine Learning",
+        "type": 1,
+        "type_label": "conference",
+        "ccf": [
+          {
+            "category": "人工智能",
+            "quartile": "A",
+            "year": 2022
+          }
+        ],
+        "other_categories": [
+          {
+            "category": "Computer Science, Artificial Intelligence",
+            "year": 2021,
+            "source": 1
+          }
+        ]
+      },
       "tags": [
         "会议",
         "学术",
@@ -2860,6 +5568,13 @@
       "section": "conferences",
       "desc": "USENIX Security 旗下的攻防安全研讨会，关注漏洞利用、攻防工具与实战安全研究。",
       "desc_en": "USENIX Security's workshop on offensive technologies, covering exploitation, offensive tooling and practical security research.",
+      "venue": {
+        "id": "5ea1bdceedb6e7d53c00d90b",
+        "name": "Workshop on Offensive Technologies",
+        "name_en": "Workshop on Offensive Technologies",
+        "type": 1,
+        "type_label": "conference"
+      },
       "tags": [
         "会议",
         "研讨会",
