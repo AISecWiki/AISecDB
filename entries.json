@@ -1513,6 +1513,1242 @@
       "added": "2026-12-17"
     },
     {
+      "name": "SecGPT",
+      "url": "https://github.com/Clouditera/SecGPT",
+      "section": "opensource",
+      "desc": "面向网络安全的开源大模型系列，覆盖漏洞分析、日志与流量研判、异常检测与攻防推理。",
+      "desc_en": "An open cybersecurity-tuned LLM family for vulnerability analysis, log and traffic investigation, anomaly detection and attack/defence reasoning.",
+      "tags": [
+        "模型安全",
+        "威胁分析"
+      ],
+      "star": 3142,
+      "github": "https://github.com/Clouditera/SecGPT",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "wallbreaker",
+      "url": "https://github.com/JailbrokenAI/wallbreaker",
+      "section": "opensource",
+      "desc": "类 Claude Code 的终端红队框架，内置 HarmBench、PAIR/TAP、Crescendo 与 GCG 等越狱工作流。",
+      "desc_en": "A Claude-Code-style terminal red-team harness for authorized LLM safety testing, with HarmBench, PAIR/TAP, Crescendo, GCG-style workflows, LLM judges and reproducible artifacts.",
+      "tags": [
+        "红队",
+        "越狱",
+        "评估"
+      ],
+      "star": 1602,
+      "github": "https://github.com/JailbrokenAI/wallbreaker",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Anamorpher",
+      "url": "https://github.com/trailofbits/anamorpher",
+      "section": "opensource",
+      "desc": "构造并可视化图像缩放攻击的研究工具，用于向多模态模型注入隐藏提示。",
+      "desc_en": "A research tool with a frontend and Python API for crafting and visualizing image-scaling attacks that reveal hidden prompt injections to multimodal AI systems after downscaling.",
+      "tags": [
+        "提示注入",
+        "对抗攻防"
+      ],
+      "star": 1077,
+      "github": "https://github.com/trailofbits/anamorpher",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "LangKit",
+      "url": "https://github.com/whylabs/langkit",
+      "section": "opensource",
+      "desc": "LLM 监控工具包，从输出中提取越狱相似度、提示注入、幻觉、PII 与毒性等安全信号。",
+      "desc_en": "An LLM monitoring toolkit extracting safety and security signals such as jailbreak similarity, prompt-injection similarity, hallucination checks, PII patterns and toxicity.",
+      "tags": [
+        "LLM 防护",
+        "护栏",
+        "评估"
+      ],
+      "star": 1007,
+      "github": "https://github.com/whylabs/langkit",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "API Relay Audit",
+      "url": "https://github.com/toby-bridges/api-relay-audit",
+      "section": "opensource",
+      "desc": "审计第三方 LLM 中转与代理的本地 CLI，检测提示注入、模型替换、工具调用改写与流式行为。",
+      "desc_en": "A local audit CLI for third-party LLM relays and proxies, testing prompt injection, model substitution, tool-call rewriting and streaming behavior.",
+      "tags": [
+        "LLM 防护",
+        "评估",
+        "提示注入"
+      ],
+      "star": 941,
+      "github": "https://github.com/toby-bridges/api-relay-audit",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "GPTFuzz",
+      "url": "https://github.com/hubertyoo/GPTFuzz",
+      "section": "opensource",
+      "desc": "用自动生成的越狱提示对 LLM 进行红队测试的研究框架。",
+      "desc_en": "A research framework for red-teaming LLMs with auto-generated jailbreak prompts.",
+      "tags": [
+        "红队",
+        "越狱",
+        "评估"
+      ],
+      "star": 616,
+      "github": "https://github.com/hubertyoo/GPTFuzz",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agent OPFOR",
+      "url": "https://github.com/KeyValueSoftwareSystems/agent-opfor",
+      "section": "opensource",
+      "desc": "面向 AI 智能体、LLM 应用与 MCP 服务器的对手模拟工具包，支持多轮攻击模板与记忆测试。",
+      "desc_en": "An adversary-emulation toolkit for AI agents, LLM applications and MCP servers, with multi-turn attack templates, tool and memory tests, and trace-aware evaluation.",
+      "tags": [
+        "红队",
+        "智能体安全",
+        "MCP"
+      ],
+      "star": 586,
+      "github": "https://github.com/KeyValueSoftwareSystems/agent-opfor",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "LLMmap",
+      "url": "https://github.com/pasquini-dario/LLMmap",
+      "section": "opensource",
+      "desc": "通过少量行为查询对 LLM 进行指纹识别，附带预训练的开集推理模型。",
+      "desc_en": "A minimal-query fingerprinting tool for identifying LLMs from behavioral traces, with a pretrained open-set inference model.",
+      "tags": [
+        "模型安全",
+        "评估"
+      ],
+      "star": 526,
+      "github": "https://github.com/pasquini-dario/LLMmap",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "T3MP3ST",
+      "url": "https://github.com/elder-plinius/T3MP3ST",
+      "section": "opensource",
+      "desc": "自主攻防元框架，把本地或 API 编码智能体编排成多智能体侦察到利用的工作流。",
+      "desc_en": "An autonomous offensive-security meta-harness that wraps coding agents into a multi-agent recon-to-exploit workflow with MCP/API and a War Room UI.",
+      "tags": [
+        "自主渗透智能体",
+        "多智能体",
+        "AI 渗透"
+      ],
+      "star": 7264,
+      "github": "https://github.com/elder-plinius/T3MP3ST",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Deep Eye",
+      "url": "https://github.com/zakirkun/deep-eye",
+      "section": "opensource",
+      "desc": "AI 辅助渗透测试扫描器，编排多个 LLM 生成载荷并执行 45+ 项漏洞检查。",
+      "desc_en": "An AI-assisted penetration-testing scanner that orchestrates multiple LLM providers for payload generation, 45+ vulnerability checks and CVE/RAG-assisted testing.",
+      "tags": [
+        "AI 渗透",
+        "自主渗透智能体"
+      ],
+      "star": 2938,
+      "github": "https://github.com/zakirkun/deep-eye",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "pentest-ai-agents",
+      "url": "https://github.com/0xSteph/pentest-ai-agents",
+      "section": "opensource",
+      "desc": "面向授权渗透测试的 Claude Code 进攻性安全子智能体集合。",
+      "desc_en": "A collection of Claude Code offensive-security subagents for authorized penetration-testing research.",
+      "tags": [
+        "AI 渗透",
+        "Agent 工具箱",
+        "多智能体"
+      ],
+      "star": 2545,
+      "github": "https://github.com/0xSteph/pentest-ai-agents",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "hackingBuddyGPT",
+      "url": "https://github.com/ipa-lab/hackingBuddyGPT",
+      "section": "opensource",
+      "desc": "用极少代码驱动 LLM 进行 Linux 提权与 Web 渗透的研究框架（FSE'23）。",
+      "desc_en": "A minimal research framework for LLM-driven Linux privilege escalation and web pentesting (FSE'23).",
+      "tags": [
+        "AI 渗透",
+        "自主渗透智能体"
+      ],
+      "star": 1377,
+      "github": "https://github.com/ipa-lab/hackingBuddyGPT",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "hackGPT",
+      "url": "https://github.com/NoDataFound/hackGPT",
+      "section": "opensource",
+      "desc": "面向进攻性安全的 LLM 工具包。",
+      "desc_en": "An LLM offensive-security toolkit.",
+      "tags": [
+        "AI 渗透",
+        "红队"
+      ],
+      "star": 1219,
+      "github": "https://github.com/NoDataFound/hackGPT",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "BugTraceAI",
+      "url": "https://github.com/BugTraceAI/BugTraceAI",
+      "section": "opensource",
+      "desc": "面向授权 Web 应用安全测试的开源多智能体平台，支持验证、取证与报告。",
+      "desc_en": "An open-source multi-agent platform for authorized web application security testing with validation, evidence capture and reporting.",
+      "tags": [
+        "AI 渗透",
+        "多智能体",
+        "自主渗透智能体"
+      ],
+      "star": 403,
+      "github": "https://github.com/BugTraceAI/BugTraceAI",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Burp Suite MCP Server",
+      "url": "https://github.com/PortSwigger/mcp-server",
+      "section": "opensource",
+      "desc": "官方 Burp Suite 扩展，通过 MCP 将 Burp 的能力暴露给 AI 客户端。",
+      "desc_en": "The official Burp Suite extension exposing Burp to AI clients through MCP.",
+      "tags": [
+        "MCP",
+        "Agent 工具箱"
+      ],
+      "star": 38,
+      "github": "https://github.com/PortSwigger/mcp-server",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agentic Bug Hunter",
+      "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
+      "section": "opensource",
+      "desc": "Claude Code 插件与独立 CLI，用模型辅助漏洞赏金侦察、漏洞测试与报告。",
+      "desc_en": "A Claude Code plugin and standalone CLI for model-assisted bug-bounty reconnaissance, vulnerability testing and reporting.",
+      "tags": [
+        "AI 渗透",
+        "自主漏洞发现",
+        "Agent 工具箱"
+      ],
+      "star": 6307,
+      "github": "https://github.com/awarexone/Agentic-Bug-Hunter",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SickHackShark",
+      "url": "https://github.com/SickHackPark/SickHackShark",
+      "section": "opensource",
+      "desc": "多智能体 CTF 自动化平台，覆盖侦察、扫描、利用到取旗全流程。",
+      "desc_en": "A multi-agent AI platform for CTF automation covering recon, scanning, exploitation and flag capture end to end.",
+      "tags": [
+        "CTF",
+        "多智能体",
+        "自主渗透智能体"
+      ],
+      "star": 55,
+      "github": "https://github.com/SickHackPark/SickHackShark",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AIMap",
+      "url": "https://github.com/BishopFox/aimap",
+      "section": "opensource",
+      "desc": "在互联网范围发现暴露的 AI 基础设施（MCP 服务器、Ollama、vLLM 等）并做安全测试。",
+      "desc_en": "An internet-scale discovery and security-testing platform for exposed AI agent infrastructure such as MCP servers, Ollama instances and LLM proxies.",
+      "tags": [
+        "MCP",
+        "网络攻防",
+        "智能体安全"
+      ],
+      "star": 473,
+      "github": "https://github.com/BishopFox/aimap",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OpenCodeReview",
+      "url": "https://github.com/alibaba/open-code-review",
+      "section": "opensource",
+      "desc": "结合确定性规则与 LLM 的代码审查工具，对 diff 或完整文件给出安全规则与行级评论。",
+      "desc_en": "A code-review harness combining deterministic rule selection with tool-using LLM review of diffs or full files, including security rules and line-level comments.",
+      "tags": [
+        "代码安全",
+        "LLM 漏扫",
+        "自主漏洞发现"
+      ],
+      "star": 59523,
+      "github": "https://github.com/alibaba/open-code-review",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Codex Security",
+      "url": "https://github.com/openai/codex-security",
+      "section": "opensource",
+      "desc": "用 Codex 发现、验证并修复代码库漏洞的 CLI 与 TypeScript SDK，支持扫描对比。",
+      "desc_en": "A CLI and TypeScript SDK that use Codex to find, validate and help fix vulnerabilities in a codebase, with scan comparison and containerized bulk scans.",
+      "tags": [
+        "代码安全",
+        "自主漏洞发现",
+        "LLM 漏扫"
+      ],
+      "star": 14770,
+      "github": "https://github.com/openai/codex-security",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Defending Code Reference Harness",
+      "url": "https://github.com/anthropics/defending-code-reference-harness",
+      "section": "opensource",
+      "desc": "Claude Code 安全技能参考实现与自主漏洞发现流水线，覆盖威胁建模、扫描、分诊与补丁生成。",
+      "desc_en": "Reference Claude Code skills and an autonomous vulnerability-discovery pipeline for threat modeling, scanning, triage, C/C++ memory-bug discovery, reporting and patching.",
+      "tags": [
+        "代码安全",
+        "自主漏洞发现",
+        "Agent 工具箱"
+      ],
+      "star": 8080,
+      "github": "https://github.com/anthropics/defending-code-reference-harness",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Claude Code Security Review",
+      "url": "https://github.com/anthropics/claude-code-security-review",
+      "section": "opensource",
+      "desc": "官方基于 Claude 的语义化 SAST GitHub Action，审查 PR diff。",
+      "desc_en": "The official Claude-based semantic SAST GitHub Action that reviews pull-request diffs.",
+      "tags": [
+        "代码安全",
+        "LLM 漏扫"
+      ],
+      "star": 7379,
+      "github": "https://github.com/anthropics/claude-code-security-review",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Trail of Bits Skills",
+      "url": "https://github.com/trailofbits/skills",
+      "section": "opensource",
+      "desc": "兼容 Claude Code 与 Codex 的安全工作流技能集，覆盖代码审查、供应链检查与漏洞研究。",
+      "desc_en": "Claude Code- and Codex-compatible security workflow skills for code review, false-positive analysis, supply-chain checks, Semgrep rule generation and vulnerability research.",
+      "tags": [
+        "Agent 工具箱",
+        "代码安全",
+        "供应链"
+      ],
+      "star": 8976,
+      "github": "https://github.com/trailofbits/skills",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Mantis",
+      "url": "https://github.com/google/mantis",
+      "section": "opensource",
+      "desc": "谷歌的安全审查技能集与 ADK 参考管线，完成漏洞发现、分诊、复现与修补。",
+      "desc_en": "Google's security-review skills and ADK reference harness for vulnerability discovery, triage, reproduction, patching and deterministic verification gates.",
+      "tags": [
+        "代码安全",
+        "自主漏洞发现",
+        "Agent 工具箱"
+      ],
+      "star": 3000,
+      "github": "https://github.com/google/mantis",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Vulnhuntr",
+      "url": "https://github.com/protectai/vulnhuntr",
+      "section": "opensource",
+      "desc": "通过 LLM 调用链分析零样本发现 Python 仓库漏洞。",
+      "desc_en": "Zero-shot vulnerability discovery in Python repositories via LLM call-chain analysis, credited with a 0-day RCE in Ragflow.",
+      "tags": [
+        "代码安全",
+        "LLM 漏扫",
+        "自主漏洞发现"
+      ],
+      "star": 2843,
+      "github": "https://github.com/protectai/vulnhuntr",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Buttercup",
+      "url": "https://github.com/trailofbits/buttercup",
+      "section": "opensource",
+      "desc": "由协调智能体工作流组成的漏洞发现、验证与修补系统。",
+      "desc_en": "A multi-component cyber reasoning system for finding, validating and patching software vulnerabilities with coordinated agent workflows.",
+      "tags": [
+        "代码安全",
+        "自主漏洞发现",
+        "多智能体"
+      ],
+      "star": 1782,
+      "github": "https://github.com/trailofbits/buttercup",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SAST Skills",
+      "url": "https://github.com/utkusen/sast-skills",
+      "section": "opensource",
+      "desc": "把 AI 编码助手变成多智能体 SAST 扫描器的技能集。",
+      "desc_en": "Agent skills that turn AI coding assistants into a multi-agent SAST scanner.",
+      "tags": [
+        "代码安全",
+        "Agent 工具箱",
+        "LLM 漏扫"
+      ],
+      "star": 1420,
+      "github": "https://github.com/utkusen/sast-skills",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Android H1",
+      "url": "https://github.com/s7safe/android-h1",
+      "section": "opensource",
+      "desc": "来自公开 HackerOne 报告的移动安全挖掘知识库，面向 AI 智能体组织狩猎技巧与漏洞模式。",
+      "desc_en": "A mobile-security bug-hunting knowledge base for AI agents built from public HackerOne reports, covering Android business-logic flaws, exposed components, storage and API issues.",
+      "tags": [
+        "Agent 工具箱",
+        "代码安全"
+      ],
+      "star": 223,
+      "github": "https://github.com/s7safe/android-h1",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agent Scan",
+      "url": "https://github.com/snyk/agent-scan",
+      "section": "opensource",
+      "desc": "面向 AI 智能体、MCP 服务器与技能的安全扫描器，延续原 Invariant Labs mcp-scan 工作。",
+      "desc_en": "A security scanner for AI agents, MCP servers and agent skills, continuing the original Invariant Labs mcp-scan work.",
+      "tags": [
+        "智能体安全",
+        "MCP",
+        "Skills 审计"
+      ],
+      "star": 3362,
+      "github": "https://github.com/snyk/agent-scan",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agentic Radar",
+      "url": "https://github.com/splx-ai/agentic-radar",
+      "section": "opensource",
+      "desc": "面向智能体工作流（LangGraph、CrewAI、n8n 等）的 CLI 安全扫描器，映射工具与数据流并标记风险。",
+      "desc_en": "A CLI security scanner for agentic workflows such as LangGraph, CrewAI and n8n that maps tools and data flows and flags risks.",
+      "tags": [
+        "智能体安全",
+        "智能体审计",
+        "LLM 漏扫"
+      ],
+      "star": 1086,
+      "github": "https://github.com/splx-ai/agentic-radar",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Ship Safe",
+      "url": "https://github.com/asamassekou10/ship-safe",
+      "section": "opensource",
+      "desc": "覆盖应用代码、智能体与 MCP 配置、密钥、依赖、CI 与 IaC 的本地安全 CLI。",
+      "desc_en": "A local security CLI for application code, AI-agent and MCP configuration, secrets, dependencies, CI and cloud/IaC surfaces with SARIF output.",
+      "tags": [
+        "代码安全",
+        "供应链",
+        "智能体安全"
+      ],
+      "star": 875,
+      "github": "https://github.com/asamassekou10/ship-safe",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SlowMist Agent Security",
+      "url": "https://github.com/slowmist/slowmist-agent-security",
+      "section": "opensource",
+      "desc": "审核智能体技能、MCP 服务器、仓库、URL 与文档的安全审查技能与工作流。",
+      "desc_en": "A security-review skill and workflow for auditing agent skills, MCP servers, repositories, URLs and documents before installation or use.",
+      "tags": [
+        "MCP",
+        "Skills 审计",
+        "智能体审计"
+      ],
+      "star": 562,
+      "github": "https://github.com/slowmist/slowmist-agent-security",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "A2A Security Scanner",
+      "url": "https://github.com/cisco-ai-defense/a2a-scanner",
+      "section": "opensource",
+      "desc": "面向 A2A 智能体卡片、源码、注册表与在线端点的 CLI/PyPI 扫描器。",
+      "desc_en": "A CLI and PyPI scanner for Agent-to-Agent (A2A) agent cards, source code, registries and live endpoints using spec validation, YARA rules, heuristics and optional LLM analysis.",
+      "tags": [
+        "智能体安全",
+        "智能体审计",
+        "LLM 漏扫"
+      ],
+      "star": 170,
+      "github": "https://github.com/cisco-ai-defense/a2a-scanner",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "MCP Shield",
+      "url": "https://github.com/riseandignite/mcp-shield",
+      "section": "opensource",
+      "desc": "MCP 服务器配置安全扫描器，检测提示注入风险与工具投毒模式。",
+      "desc_en": "A security scanner for MCP server configurations that detects prompt-injection risks and tool-poisoning patterns.",
+      "tags": [
+        "MCP",
+        "提示注入",
+        "LLM 防护"
+      ],
+      "star": 555,
+      "github": "https://github.com/riseandignite/mcp-shield",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "MCPProxy",
+      "url": "https://github.com/smart-mcp-proxy/mcpproxy-go",
+      "section": "opensource",
+      "desc": "本地优先的 MCP 代理，用逐工具 SHA-256 校验检测工具投毒与 rug-pull，并以 Docker 沙箱隔离不可信 MCP 服务器。",
+      "desc_en": "A local-first MCP proxy with per-tool SHA-256 quarantine for tool-poisoning and rug-pull detection, secret scanning and Docker sandbox isolation.",
+      "tags": [
+        "MCP",
+        "护栏",
+        "沙箱"
+      ],
+      "star": 460,
+      "github": "https://github.com/smart-mcp-proxy/mcpproxy-go",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agent Threat Rules (ATR)",
+      "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
+      "section": "opensource",
+      "desc": "面向智能体威胁的开放、版本化、机器可读检测规则集，被称为智能体界的 Sigma。",
+      "desc_en": "Open, versioned, machine-readable detection rules for AI-agent threats such as prompt injection, tool poisoning and MCP attacks — Sigma for agents.",
+      "tags": [
+        "智能体安全",
+        "护栏",
+        "提示注入"
+      ],
+      "star": 451,
+      "github": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Geiger",
+      "url": "https://github.com/Atomburstofficial/geiger",
+      "section": "opensource",
+      "desc": "本地 CLI，盘点智能体安装、MCP 配置、钩子与扩展，并报告疑似凭据与配置漂移。",
+      "desc_en": "A local CLI that inventories AI-agent installations, MCP configurations, hooks and extensions, and reports credential-shaped values and configuration drift.",
+      "tags": [
+        "智能体安全",
+        "MCP",
+        "智能体审计"
+      ],
+      "star": 174,
+      "github": "https://github.com/Atomburstofficial/geiger",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Microsandbox",
+      "url": "https://github.com/superradcompany/microsandbox",
+      "section": "opensource",
+      "desc": "面向 AI 智能体的本地微虚拟机可编程沙箱，提供 SDK、CLI 与 MCP 支持。",
+      "desc_en": "Local-first, microVM-backed programmable sandboxes for AI agents with SDKs, CLI, MCP support and rootless hardware isolation.",
+      "tags": [
+        "沙箱",
+        "运行时管控",
+        "智能体安全"
+      ],
+      "star": 9469,
+      "github": "https://github.com/superradcompany/microsandbox",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agentgateway",
+      "url": "https://github.com/agentgateway/agentgateway",
+      "section": "opensource",
+      "desc": "面向 MCP 与 A2A 流量的智能体原生代理与网关，支持认证、RBAC 与可观测性。",
+      "desc_en": "An agent-native proxy and gateway for MCP and A2A traffic with OAuth/JWT/API-key authentication, CEL-based RBAC, TLS, rate limiting and OpenTelemetry.",
+      "tags": [
+        "网关",
+        "MCP",
+        "访问控制"
+      ],
+      "star": 6871,
+      "github": "https://github.com/agentgateway/agentgateway",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "nono",
+      "url": "https://github.com/nolabs-ai/nono",
+      "section": "opensource",
+      "desc": "面向 AI 编码智能体的最小权限沙箱，隔离文件系统、网络、凭据代理与命令策略。",
+      "desc_en": "A least-privilege sandbox for AI coding agents with composable filesystem, network, credential-proxy and command policies.",
+      "tags": [
+        "沙箱",
+        "运行时管控",
+        "访问控制"
+      ],
+      "star": 5346,
+      "github": "https://github.com/nolabs-ai/nono",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OneCLI",
+      "url": "https://github.com/onecli/onecli",
+      "section": "opensource",
+      "desc": "面向 AI 智能体的凭据网关与加密保险库，网关注入真实密钥，智能体只见占位符。",
+      "desc_en": "A credential gateway and encrypted vault for AI agents that injects real API credentials at the gateway so agents only see placeholder keys.",
+      "tags": [
+        "访问控制",
+        "运行时管控"
+      ],
+      "star": 3688,
+      "github": "https://github.com/onecli/onecli",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Tirith",
+      "url": "https://github.com/sheeki03/tirith",
+      "section": "opensource",
+      "desc": "面向开发者与编码智能体的终端防护，拦截同形字、终端注入、管道执行与凭据外泄。",
+      "desc_en": "A terminal guard that intercepts homograph and terminal-injection tricks, obfuscated execution chains, pipe-to-shell patterns and credential exfiltration.",
+      "tags": [
+        "运行时管控",
+        "护栏",
+        "代码安全"
+      ],
+      "star": 2793,
+      "github": "https://github.com/sheeki03/tirith",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ToolHive",
+      "url": "https://github.com/stacklok/toolhive",
+      "section": "opensource",
+      "desc": "在隔离容器中运行 MCP 服务器的平台，提供逐请求身份策略、注册表、审计日志与 K8s Operator。",
+      "desc_en": "A platform for running MCP servers in isolated containers with per-request identity and access policy, registry, gateway, audit logs and Kubernetes support.",
+      "tags": [
+        "MCP",
+        "沙箱",
+        "运行时管控"
+      ],
+      "star": 2394,
+      "github": "https://github.com/stacklok/toolhive",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agent Safehouse",
+      "url": "https://github.com/eugene1g/agent-safehouse",
+      "section": "opensource",
+      "desc": "macOS 启动器，用 Seatbelt 沙箱配置限定编码智能体的文件系统与集成访问。",
+      "desc_en": "A macOS launcher that assembles Seatbelt sandbox-exec profiles to scope coding agents' filesystem and integration access.",
+      "tags": [
+        "沙箱",
+        "访问控制",
+        "运行时管控"
+      ],
+      "star": 2178,
+      "github": "https://github.com/eugene1g/agent-safehouse",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ADR",
+      "url": "https://github.com/uber/ADR",
+      "section": "opensource",
+      "desc": "Uber 的智能体检测与响应系统，结合跨客户端遥测、ADR-Bench 场景与双智能体检测器。",
+      "desc_en": "Uber's Agentic AI Detection and Response system combining cross-client agent telemetry, ADR-Bench scenarios and a dual-agent detector for suspicious intent and tool use.",
+      "tags": [
+        "运行时管控",
+        "可观测",
+        "智能体安全"
+      ],
+      "star": 2179,
+      "github": "https://github.com/uber/ADR",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Numbat",
+      "url": "https://github.com/perplexityai/numbat",
+      "section": "opensource",
+      "desc": "针对 AI 智能体活动的端点本地可见性与检测，支持 CEL 规则、多步序列检测与取证重建。",
+      "desc_en": "Endpoint-local visibility and detection for AI-agent activity across hooks, plugins, OTLP and on-disk artifacts, with CEL rules, sequence detections and forensic reconstruction.",
+      "tags": [
+        "可观测",
+        "运行时管控",
+        "智能体安全"
+      ],
+      "star": 1195,
+      "github": "https://github.com/perplexityai/numbat",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AgentGate",
+      "url": "https://github.com/agentkitai/agentgate",
+      "section": "opensource",
+      "desc": "AI 智能体审批工作流引擎，按策略自动放行、拒绝或转交人工审批。",
+      "desc_en": "An approval workflow engine for AI agents that auto-approves safe actions, auto-denies dangerous ones and routes the rest to a human.",
+      "tags": [
+        "访问控制",
+        "运行时管控",
+        "护栏"
+      ],
+      "star": 34,
+      "github": "https://github.com/agentkitai/agentgate",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "GuardDog",
+      "url": "https://github.com/DataDog/guarddog",
+      "section": "opensource",
+      "desc": "检测 PyPI、npm、Go、RubyGems、GitHub Actions 与 VSCode 扩展恶意包的 CLI。",
+      "desc_en": "A CLI for detecting malicious PyPI, npm, Go, RubyGems, GitHub Actions and VSCode extension packages using Semgrep rules and metadata heuristics.",
+      "tags": [
+        "供应链",
+        "漏洞"
+      ],
+      "star": 1281,
+      "github": "https://github.com/DataDog/guarddog",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Medusa",
+      "url": "https://github.com/Pantheon-Security/medusa",
+      "section": "opensource",
+      "desc": "面向 AI/ML 仓库、智能体与 MCP 面的 AI 优先安全扫描器。",
+      "desc_en": "An AI-first security scanner for AI/ML repositories, agents and MCP surfaces.",
+      "tags": [
+        "智能体安全",
+        "LLM 漏扫",
+        "代码安全"
+      ],
+      "star": 1029,
+      "github": "https://github.com/Pantheon-Security/medusa",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OSS-Fuzz package-analysis",
+      "url": "https://github.com/ossf/package-analysis",
+      "section": "opensource",
+      "desc": "开源包的沙箱化静态/动态分析流水线，记录文件系统、进程与网络行为。",
+      "desc_en": "A sandboxed static and dynamic analysis pipeline for open-source packages that captures filesystem, process and network behavior.",
+      "tags": [
+        "供应链",
+        "沙箱",
+        "威胁分析"
+      ],
+      "star": 928,
+      "github": "https://github.com/ossf/package-analysis",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Picklescan",
+      "url": "https://github.com/mmaitre314/picklescan",
+      "section": "opensource",
+      "desc": "检测 ML 与模型产物中可疑 Python pickle 操作的轻量 CLI/库。",
+      "desc_en": "A lightweight CLI and library for detecting suspicious Python pickle operations in ML and model artifacts.",
+      "tags": [
+        "模型安全",
+        "供应链"
+      ],
+      "star": 439,
+      "github": "https://github.com/mmaitre314/picklescan",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Model Transparency (model-signing)",
+      "url": "https://github.com/sigstore/model-transparency",
+      "section": "opensource",
+      "desc": "用 Sigstore 对 ML 模型产物清单进行签名与验证的 Python 库和 CLI。",
+      "desc_en": "A Python library and CLI for signing and verifying ML model artifact manifests with Sigstore, signing keys, certificates or PKCS#11-backed keys.",
+      "tags": [
+        "模型安全",
+        "供应链"
+      ],
+      "star": 253,
+      "github": "https://github.com/sigstore/model-transparency",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "REA",
+      "url": "https://github.com/morluto/rea",
+      "section": "opensource",
+      "desc": "面向原生二进制、JavaScript/Electron、.NET、Android 与固件的智能体辅助逆向工程 CLI 与 MCP 工具包。",
+      "desc_en": "A local CLI and MCP toolkit for agent-assisted reverse engineering of native binaries, JavaScript/Electron, .NET, Android artifacts and firmware.",
+      "tags": [
+        "逆向工程",
+        "MCP",
+        "Agent 工具箱"
+      ],
+      "star": 501574,
+      "github": "https://github.com/morluto/rea",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "IDA Pro MCP",
+      "url": "https://github.com/mrexodia/ida-pro-mcp",
+      "section": "opensource",
+      "desc": "连接 IDA Pro 的 MCP 桥，向 LLM 客户端暴露反编译、反汇编、交叉引用与调试工作流。",
+      "desc_en": "An MCP bridge for IDA Pro exposing decompile, disassemble, xref, rename and debugging workflows to LLM clients.",
+      "tags": [
+        "逆向工程",
+        "MCP"
+      ],
+      "star": 13761,
+      "github": "https://github.com/mrexodia/ida-pro-mcp",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "GhidraMCP",
+      "url": "https://github.com/LaurieWired/GhidraMCP",
+      "section": "opensource",
+      "desc": "将 Ghidra 逆向工程操作暴露给支持 MCP 的 LLM 的 MCP 服务器。",
+      "desc_en": "An MCP server exposing Ghidra reverse-engineering operations to any MCP-capable LLM.",
+      "tags": [
+        "逆向工程",
+        "MCP"
+      ],
+      "star": 12280,
+      "github": "https://github.com/LaurieWired/GhidraMCP",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Gepetto",
+      "url": "https://github.com/JusticeRage/Gepetto",
+      "section": "opensource",
+      "desc": "IDA Pro 插件，用 GPT 为函数与变量生成注释和可读命名。",
+      "desc_en": "An IDA Pro plugin that uses GPT to add comments and meaningful variable names.",
+      "tags": [
+        "逆向工程"
+      ],
+      "star": 3495,
+      "github": "https://github.com/JusticeRage/Gepetto",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "BurpGPT",
+      "url": "https://github.com/aress31/burpgpt",
+      "section": "opensource",
+      "desc": "在 Burp Suite 中集成 GPT 做被动扫描的扩展。",
+      "desc_en": "A Burp Suite extension integrating GPT for passive scanning.",
+      "tags": [
+        "漏洞",
+        "LLM 漏扫"
+      ],
+      "star": 2408,
+      "github": "https://github.com/aress31/burpgpt",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agentic Attack Detections",
+      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "section": "opensource",
+      "desc": "面向智能体攻击框架活动的检测规则、狩猎查询与指标，涵盖 KQL、Sigma、Suricata、Zeek、YARA 与 STIX。",
+      "desc_en": "Detection rules, hunting queries and sourced indicators for agentic attack frameworks in KQL, Sigma, Suricata, Zeek, YARA and STIX 2.1.",
+      "tags": [
+        "威胁情报",
+        "日志分析",
+        "威胁分析"
+      ],
+      "star": 2193,
+      "github": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "VoidAccess",
+      "url": "https://github.com/KatrielMoses/voidaccess",
+      "section": "opensource",
+      "desc": "OSINT 与网络威胁情报流水线，整合来源采集、IOC/实体提取、富化、关联分析与情报导出。",
+      "desc_en": "An OSINT and CTI pipeline combining source collection, IOC and entity extraction, enrichment, relationship analysis and intelligence exports.",
+      "tags": [
+        "威胁情报",
+        "威胁分析"
+      ],
+      "star": 1109,
+      "github": "https://github.com/KatrielMoses/voidaccess",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ThreatIngestor",
+      "url": "https://github.com/pedramamini/ThreatIngestor",
+      "section": "opensource",
+      "desc": "从多源 feed 提取与聚合 IOC，并集成 MISP/ThreatKB。",
+      "desc_en": "Extracts and aggregates IOCs from feeds and integrates with MISP and ThreatKB, pairing well with LLM post-processing.",
+      "tags": [
+        "威胁情报",
+        "威胁分析"
+      ],
+      "star": 936,
+      "github": "https://github.com/pedramamini/ThreatIngestor",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AttackGen",
+      "url": "https://github.com/mrwadams/attackgen",
+      "section": "opensource",
+      "desc": "基于 MITRE ATT&CK 与 ATLAS 的 LLM 驱动事件响应演练场景生成器。",
+      "desc_en": "An LLM-driven incident-response scenario generator using MITRE ATT&CK and ATLAS.",
+      "tags": [
+        "威胁建模",
+        "威胁分析"
+      ],
+      "star": 1282,
+      "github": "https://github.com/mrwadams/attackgen",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agentic SOC Platform",
+      "url": "https://github.com/FunnyWolf/agentic-soc-platform",
+      "section": "opensource",
+      "desc": "基于 LangGraph/Dify 的智能体 SOC 平台，支持本地 LLM。",
+      "desc_en": "An agentic SOC platform built on LangGraph and Dify with local-LLM support.",
+      "tags": [
+        "日志分析",
+        "威胁分析",
+        "多智能体"
+      ],
+      "star": 1232,
+      "github": "https://github.com/FunnyWolf/agentic-soc-platform",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Vigil SOC",
+      "url": "https://github.com/Vigil-SOC/vigil",
+      "section": "opensource",
+      "desc": "自托管的 SOC 助手，通过 MCP 集成分诊发现，并可按身份策略下发拒绝规则。",
+      "desc_en": "A self-hosted SOC assistant that triages findings with MCP integrations and can apply identity-specific deny policies through agentgateway.",
+      "tags": [
+        "日志分析",
+        "MCP",
+        "威胁分析"
+      ],
+      "star": 590,
+      "github": "https://github.com/Vigil-SOC/vigil",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AiSOC",
+      "url": "https://github.com/beenuar/AiSOC",
+      "section": "opensource",
+      "desc": "开源可自托管的 AI 驱动 SOC，摄入并关联安全事件，用 LangGraph 执行自主调查并保留决策审计轨迹。",
+      "desc_en": "An open-source, self-hostable AI-powered SOC that ingests and correlates security events, runs autonomous LangGraph investigations and keeps an agent decision audit trail.",
+      "tags": [
+        "日志分析",
+        "威胁分析",
+        "智能体安全"
+      ],
+      "star": 9025,
+      "github": "https://github.com/beenuar/AiSOC",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Metis",
+      "url": "https://github.com/arm/metis",
+      "section": "opensource",
+      "desc": "用源码导航证据与结构化 LLM 决策对外部 SARIF 发现进行分诊的安全审查框架。",
+      "desc_en": "A security-review framework that triages external SARIF findings using source-navigation evidence, optional C/C++ code graphs and structured LLM decisions.",
+      "tags": [
+        "代码安全",
+        "LLM 漏扫",
+        "评估"
+      ],
+      "star": 906,
+      "github": "https://github.com/arm/metis",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "cvENGINE",
+      "url": "https://github.com/hevnsnt/CVEngine",
+      "section": "opensource",
+      "desc": "结合资产证据帮助分析师对 CVE 发现进行优先级排序的可选 AI 审查器。",
+      "desc_en": "An optional AI reviewer that helps analysts prioritize collected CVE findings using evidence about their own assets.",
+      "tags": [
+        "漏洞",
+        "威胁分析",
+        "LLM 漏扫"
+      ],
+      "star": 849,
+      "github": "https://github.com/hevnsnt/CVEngine",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "nano-analyzer",
+      "url": "https://github.com/weareaisle/nano-analyzer",
+      "section": "opensource",
+      "desc": "三阶段 LLM 流水线（上下文→扫描→怀疑分诊），用于 C/C++ 零日漏洞发现。",
+      "desc_en": "A minimal three-stage LLM pipeline (context, scan, skeptical triage) for zero-day discovery in C/C++.",
+      "tags": [
+        "代码安全",
+        "自主漏洞发现",
+        "LLM 漏扫"
+      ],
+      "star": 378,
+      "github": "https://github.com/weareaisle/nano-analyzer",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OSS-Fuzz-Gen",
+      "url": "https://github.com/google/oss-fuzz-gen",
+      "section": "opensource",
+      "desc": "用 LLM 生成 OSS-Fuzz 模糊测试 harness 的工具，已报告 26 个真实漏洞。",
+      "desc_en": "LLM-driven fuzz-harness generation for OSS-Fuzz that has reported 26 real vulnerabilities, including CVE-2024-9143 in OpenSSL.",
+      "tags": [
+        "模糊测试",
+        "自主漏洞发现"
+      ],
+      "star": 1454,
+      "github": "https://github.com/google/oss-fuzz-gen",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ChatAFL",
+      "url": "https://github.com/ChatAFLndss/ChatAFL",
+      "section": "opensource",
+      "desc": "扩展 AFLNet 的 LLM 引导协议模糊测试（NDSS'24）。",
+      "desc_en": "LLM-guided protocol fuzzing that extends AFLNet (NDSS'24).",
+      "tags": [
+        "模糊测试",
+        "网络攻防"
+      ],
+      "star": 403,
+      "github": "https://github.com/ChatAFLndss/ChatAFL",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "PromptFuzz",
+      "url": "https://github.com/FuzzAnything/PromptFuzz",
+      "section": "opensource",
+      "desc": "用 LLM 变异提示生成 C/C++ 库模糊测试驱动的 Rust 工具。",
+      "desc_en": "A Rust tool that uses LLM-mutated prompts to generate fuzz drivers for C/C++ libraries.",
+      "tags": [
+        "模糊测试",
+        "自主漏洞发现"
+      ],
+      "star": 349,
+      "github": "https://github.com/FuzzAnything/PromptFuzz",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Beelzebub",
+      "url": "https://github.com/beelzebub-labs/beelzebub",
+      "section": "opensource",
+      "desc": "用 LLM 模拟 SSH/HTTP/MCP 服务的低代码蜜罐框架。",
+      "desc_en": "A low-code honeypot framework that uses LLMs to simulate SSH, HTTP and MCP services.",
+      "tags": [
+        "蜜罐",
+        "威胁分析"
+      ],
+      "star": 2296,
+      "github": "https://github.com/beelzebub-labs/beelzebub",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Krawl",
+      "url": "https://github.com/BlessedRebuS/Krawl",
+      "section": "opensource",
+      "desc": "可选用语言模型根据请求路径生成诱饵页面的 Web 蜜罐。",
+      "desc_en": "A web honeypot that can generate decoy pages from incoming request paths using a configured language model.",
+      "tags": [
+        "蜜罐",
+        "威胁分析"
+      ],
+      "star": 858,
+      "github": "https://github.com/BlessedRebuS/Krawl",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "STRIDE GPT",
+      "url": "https://github.com/mrwadams/stride-gpt",
+      "section": "opensource",
+      "desc": "用 LLM 生成 STRIDE 威胁模型、攻击树、数据流图、DREAD 评分与缓解措施的威胁建模工具。",
+      "desc_en": "An LLM-powered threat-modeling tool that generates STRIDE models, attack trees, data-flow diagrams, DREAD scores and mitigations from app descriptions, diagrams or code.",
+      "tags": [
+        "威胁建模",
+        "威胁分析"
+      ],
+      "star": 1170,
+      "github": "https://github.com/mrwadams/stride-gpt",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AWS Threat Designer",
+      "url": "https://github.com/awslabs/threat-designer",
+      "section": "opensource",
+      "desc": "比较架构版本并更新既有威胁模型中受影响的资产、数据流、信任边界与威胁。",
+      "desc_en": "Compares architecture revisions and updates the affected assets, data flows, trust boundaries and threats in an existing threat model.",
+      "tags": [
+        "威胁建模",
+        "威胁分析"
+      ],
+      "star": 303,
+      "github": "https://github.com/awslabs/threat-designer",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ThreatForest",
+      "url": "https://github.com/aws-samples/sample-agentic-attack-tree-generator",
+      "section": "opensource",
+      "desc": "基于 Strands 的威胁建模流水线，分析仓库、生成攻击树与缓解措施并映射到 ATT&CK。",
+      "desc_en": "A Strands-based threat-modeling pipeline that analyzes repositories, generates attack trees and mitigations, and maps attack steps to ATT&CK and other TTP frameworks.",
+      "tags": [
+        "威胁建模",
+        "威胁分析"
+      ],
+      "star": 85,
+      "github": "https://github.com/aws-samples/sample-agentic-attack-tree-generator",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Eyeballer",
+      "url": "https://github.com/BishopFox/eyeballer",
+      "section": "opensource",
+      "desc": "用卷积神经网络对渗透侦察截图分类（登录页、Web 应用、旧站、停放域名等）的工具。",
+      "desc_en": "A convolutional neural network that classifies pentest and recon screenshots — login pages, webapps, old-looking sites, parked domains and custom 404s.",
+      "tags": [
+        "网络攻防",
+        "AI 渗透"
+      ],
+      "star": 1306,
+      "github": "https://github.com/BishopFox/eyeballer",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "GyoiThon",
+      "url": "https://github.com/gyoisamurai/GyoiThon",
+      "section": "opensource",
+      "desc": "机器学习辅助的 Web 情报工具，从 HTTP 响应识别产品、版本、CVE、登录页与调试信息。",
+      "desc_en": "A machine-learning-assisted web intelligence tool that fingerprints products, versions, CVEs, login pages and debug messages from HTTP responses.",
+      "tags": [
+        "网络攻防",
+        "AI 渗透"
+      ],
+      "star": 832,
+      "github": "https://github.com/gyoisamurai/GyoiThon",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ffufai",
+      "url": "https://github.com/jthack/ffufai",
+      "section": "opensource",
+      "desc": "ffuf Web 模糊测试器的 AI 封装，按目标 URL 与响应头建议扩展名和路径。",
+      "desc_en": "An AI wrapper around the ffuf web fuzzer that suggests file extensions and paths from the target URL and headers using OpenAI or Anthropic models.",
+      "tags": [
+        "模糊测试",
+        "AI 渗透"
+      ],
+      "star": 816,
+      "github": "https://github.com/jthack/ffufai",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "open-appsec",
+      "url": "https://github.com/openappsec/openappsec",
+      "section": "opensource",
+      "desc": "基于机器学习训练的 Web 应用与 API 防火墙，结合环境流量学习做拦截/记录决策。",
+      "desc_en": "An ML-based web application and API firewall combining an offline-trained model with environment-specific traffic learning and block/log decisions.",
+      "tags": [
+        "AI 防火墙",
+        "运行时防护"
+      ],
+      "star": 1775,
+      "github": "https://github.com/openappsec/openappsec",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "DeepSecrets",
+      "url": "https://github.com/ntoskernel/deepsecrets",
+      "section": "opensource",
+      "desc": "基于词法/语法分析、熵检查与已知密钥哈希匹配的语义化密钥扫描器，覆盖 500+ 语言。",
+      "desc_en": "A semantic secrets scanner using lexing and parsing, entropy checks and hashed-known-secret matching across 500+ languages.",
+      "tags": [
+        "代码安全",
+        "数据安全"
+      ],
+      "star": 190,
+      "github": "https://github.com/ntoskernel/deepsecrets",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Presidio",
+      "url": "https://github.com/data-privacy-stack/presidio",
+      "section": "opensource",
+      "desc": "上下文感知的 PII 检测、脱敏、掩码与匿名化框架，覆盖文本、图像与结构化数据。",
+      "desc_en": "A context-aware PII detection, redaction, masking and anonymization framework for text, images and structured data with customizable recognizers.",
+      "tags": [
+        "隐私",
+        "数据安全"
+      ],
+      "star": 12357,
+      "github": "https://github.com/data-privacy-stack/presidio",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "TenSEAL",
+      "url": "https://github.com/OpenMined/TenSEAL",
+      "section": "opensource",
+      "desc": "在张量上做同态加密运算的库。",
+      "desc_en": "A library for performing homomorphic encryption operations on tensors.",
+      "tags": [
+        "隐私计算",
+        "隐私"
+      ],
+      "star": 1049,
+      "github": "https://github.com/OpenMined/TenSEAL",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Diffprivlib",
+      "url": "https://github.com/IBM/differential-privacy-library",
+      "section": "opensource",
+      "desc": "IBM 的差分隐私库。",
+      "desc_en": "IBM's differential privacy library.",
+      "tags": [
+        "差分隐私",
+        "隐私"
+      ],
+      "star": 922,
+      "github": "https://github.com/IBM/differential-privacy-library",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ML Privacy Meter",
+      "url": "https://github.com/privacytrustlab/ml_privacy_meter",
+      "section": "opensource",
+      "desc": "通过量化成员推断与数据重建攻击脆弱性来审计 ML 模型隐私的工具。",
+      "desc_en": "A tool for auditing ML model privacy by quantifying vulnerability to membership inference and data reconstruction attacks.",
+      "tags": [
+        "成员推断",
+        "隐私"
+      ],
+      "star": 731,
+      "github": "https://github.com/privacytrustlab/ml_privacy_meter",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "dstack",
+      "url": "https://github.com/Dstack-TEE/dstack",
+      "section": "opensource",
+      "desc": "面向安全 ML/LLM 部署的开源机密计算框架，提供硬件强制隔离与数据隐私。",
+      "desc_en": "An open-source confidential AI framework for secure ML and LLM deployment with hardware-enforced isolation and data privacy.",
+      "tags": [
+        "隐私计算",
+        "运行时防护"
+      ],
+      "star": 602,
+      "github": "https://github.com/Dstack-TEE/dstack",
+      "added": "2026-12-17"
+    },
+    {
       "name": "Scanners-Box 每日 AI 工具推荐",
       "url": "https://we5ter.github.io/ai-tools/",
       "section": "articles",
@@ -2321,6 +3557,801 @@
         "合规"
       ],
       "added": "2026-12-11"
+    },
+    {
+      "name": "OWASP AISVS (AI Security Verification Standard)",
+      "url": "https://github.com/OWASP/AISVS",
+      "section": "resources",
+      "desc": "OWASP 的 AI 安全验证标准，给出覆盖模型生命周期、供应链、数据处理、智能体系统与 MCP 的可测试安全要求。",
+      "desc_en": "OWASP's AI Security Verification Standard, defining testable security requirements across the model lifecycle, supply chain, data handling, agentic systems and MCP.",
+      "tags": [
+        "标准",
+        "框架",
+        "清单"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP Top 10 for Agentic Applications 2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+      "section": "resources",
+      "desc": "OWASP GenAI 安全项目对智能体应用十大风险（ASI01–ASI10）的同行评审清单，附攻击场景与缓解措施。",
+      "desc_en": "The OWASP GenAI Security Project's peer-reviewed top 10 risks for agentic AI systems (ASI01–ASI10), each with example attack scenarios and mitigations.",
+      "tags": [
+        "标准",
+        "威胁矩阵",
+        "清单"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP AI Maturity Assessment",
+      "url": "https://github.com/OWASP/www-project-ai-maturity-assessment",
+      "section": "resources",
+      "desc": "OWASP 的 AI 安全成熟度评估模型，帮助组织衡量 AI 项目在治理与安全实践上的成熟度。",
+      "desc_en": "OWASP's AI maturity assessment for measuring how mature an organisation's AI governance and security practices are.",
+      "tags": [
+        "标准",
+        "框架",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP AI Vulnerability Scoring System (AIVSS)",
+      "url": "https://github.com/OWASP/www-project-artificial-intelligence-vulnerability-scoring-system",
+      "section": "resources",
+      "desc": "把 CVSS 概念扩展到 AI 风险维度的 AI 漏洞评分系统。",
+      "desc_en": "OWASP's scoring system for AI-specific vulnerabilities, extending CVSS concepts to AI risk dimensions.",
+      "tags": [
+        "标准",
+        "威胁分析",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP Agent Observability Standard",
+      "url": "https://aos.owasp.org/",
+      "section": "resources",
+      "desc": "OWASP 的智能体可观测性标准，规范智能体运行时的追踪、审计与遥测数据。",
+      "desc_en": "OWASP's Agent Observability Standard for trace, audit and telemetry data from agent runtimes.",
+      "tags": [
+        "标准",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP Agentic AI – Threats and Mitigations",
+      "url": "https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/",
+      "section": "resources",
+      "desc": "OWASP 对智能体 AI 安全威胁与缓解措施的系统梳理。",
+      "desc_en": "OWASP's reference on agentic AI security threats and corresponding mitigations.",
+      "tags": [
+        "标准",
+        "威胁分析",
+        "威胁矩阵"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP GenAI Incident Response Guide",
+      "url": "https://genai.owasp.org/resource/genai-incident-response-guide-1-0/",
+      "section": "resources",
+      "desc": "面向生成式 AI 事件响应的手册，覆盖检测、遏制、取证与恢复。",
+      "desc_en": "OWASP's GenAI incident response guide covering detection, containment, forensics and recovery.",
+      "tags": [
+        "标准",
+        "合规",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP GenAI Red Teaming Manual",
+      "url": "https://genai.owasp.org/resource/genai-red-teaming-manual-version-1-0/",
+      "section": "resources",
+      "desc": "评估生成式 AI 系统安全性、安保性与鲁棒性的八阶段红队方法手册。",
+      "desc_en": "An eight-phase methodology for evaluating the security, safety and robustness of generative AI systems.",
+      "tags": [
+        "标准",
+        "清单"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP LLM and GenAI Data Security Best Practices",
+      "url": "https://genai.owasp.org/resource/llm-and-gen-ai-data-security-best-practices/",
+      "section": "resources",
+      "desc": "OWASP 关于 LLM 与生成式 AI 数据安全的最佳实践，覆盖数据生命周期与隐私风险。",
+      "desc_en": "OWASP's best practices for data security in LLM and generative AI systems across the data lifecycle.",
+      "tags": [
+        "标准",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP Securing Agentic AI Applications",
+      "url": "https://genai.owasp.org/resource/securing-agentic-applications-guide-1-0/",
+      "section": "resources",
+      "desc": "OWASP 的智能体应用安全指南，给出设计、部署与运营阶段的防护建议。",
+      "desc_en": "OWASP's guide to securing agentic AI applications with recommendations across design, deployment and operation.",
+      "tags": [
+        "标准",
+        "框架",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP LLM Applications Cybersecurity and Governance Checklist",
+      "url": "https://genai.owasp.org/resource/llm-applications-cybersecurity-and-governance-checklist-english/",
+      "section": "resources",
+      "desc": "OWASP 针对 LLM 应用的网络安全与治理核对清单。",
+      "desc_en": "OWASP's cybersecurity and governance checklist for LLM applications.",
+      "tags": [
+        "标准",
+        "清单",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP GenAI Crosswalk",
+      "url": "https://genai-security-project.github.io/crosswalk/",
+      "section": "resources",
+      "desc": "把 OWASP GenAI 风险（LLM Top 10、Agentic Top 10、DSGAI 2026）映射到 25 个行业框架的交互式对照表。",
+      "desc_en": "An interactive crosswalk mapping OWASP GenAI risks (LLM Top 10, Agentic Top 10, DSGAI 2026) to 25 industry frameworks with coverage scoring.",
+      "tags": [
+        "标准",
+        "威胁矩阵",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP AIBOM",
+      "url": "https://github.com/OWASP/owasp-aibom",
+      "section": "resources",
+      "desc": "OWASP 的 AI 物料清单（AIBOM）项目，为 AI 系统的组件与依赖提供结构化清单规范。",
+      "desc_en": "OWASP's AI Bill of Materials project, providing a structured inventory for AI system components and dependencies.",
+      "tags": [
+        "标准",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agent Control Standard",
+      "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
+      "section": "resources",
+      "desc": "OWASP GenAI 安全项目的开放标准，用声明式钩子与策略执行实现智能体运行时控制与可观测性。",
+      "desc_en": "An open standard from the OWASP GenAI Security Project for runtime agent control with declarative hooks, policy enforcement and observability.",
+      "tags": [
+        "标准",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AARM",
+      "url": "https://aarm.dev",
+      "section": "resources",
+      "desc": "云安全联盟（CSA）发布的智能体运行时安全规范，定义这一系统类别与应具备的能力。",
+      "desc_en": "The Cloud Security Alliance specification defining the system category and capabilities for agentic runtime security.",
+      "tags": [
+        "标准",
+        "框架",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CSA MAESTRO",
+      "url": "https://cloudsecurityalliance.org/blog/2025/02/06/agentic-ai-threat-modeling-framework-maestro",
+      "section": "resources",
+      "desc": "云安全联盟的 MAESTRO 智能体 AI 威胁建模框架，按分层架构分析智能体系统威胁。",
+      "desc_en": "The Cloud Security Alliance's MAESTRO framework for agentic AI threat modeling across layered architecture.",
+      "tags": [
+        "标准",
+        "威胁矩阵",
+        "威胁分析"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CSA LLM Threats Taxonomy",
+      "url": "https://cloudsecurityalliance.org/artifacts/csa-large-language-model-llm-threats-taxonomy",
+      "section": "resources",
+      "desc": "云安全联盟的 LLM 威胁分类体系，梳理针对大模型应用的攻击与风险类别。",
+      "desc_en": "The Cloud Security Alliance's taxonomy of threats to large language models and LLM applications.",
+      "tags": [
+        "标准",
+        "威胁矩阵",
+        "威胁分析"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CSA AI Model Risk Framework",
+      "url": "https://cloudsecurityalliance.org/artifacts/ai-model-risk-management-framework",
+      "section": "resources",
+      "desc": "云安全联盟的 AI 模型风险管理框架，覆盖模型生命周期中的风险识别与控制。",
+      "desc_en": "The Cloud Security Alliance's AI model risk management framework covering risk identification and controls across the model lifecycle.",
+      "tags": [
+        "标准",
+        "框架",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ENISA Multilayer Framework for Good Cybersecurity Practices for AI",
+      "url": "https://www.enisa.europa.eu/publications/multilayer-framework-for-good-cybersecurity-practices-for-ai",
+      "section": "resources",
+      "desc": "欧盟 ENISA 的 AI 多层网络安全实践框架，按生命周期层次给出安全建议。",
+      "desc_en": "ENISA's multilayer framework for good cybersecurity practices for AI, with recommendations organised by lifecycle layer.",
+      "tags": [
+        "标准",
+        "框架",
+        "合规"
+      ],
+      "region": "EU",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AI Verify",
+      "url": "https://github.com/aiverify-foundation/aiverify",
+      "section": "resources",
+      "desc": "新加坡政府支持的 AI 测试框架与工具包，用治理框架核验 AI 系统属性。",
+      "desc_en": "Singapore's government-backed AI testing framework and toolkit for verifying AI system properties against governance frameworks.",
+      "tags": [
+        "标准",
+        "框架",
+        "治理"
+      ],
+      "region": "SG",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "MIT AI Risk Repository",
+      "url": "https://airisk.mit.edu/",
+      "section": "resources",
+      "desc": "MIT 的 AI 风险数据库，系统整理 AI 风险的成因、领域与现有框架映射。",
+      "desc_en": "MIT's repository of AI risks, systematically cataloguing causes, domains and mappings to existing frameworks.",
+      "tags": [
+        "标准",
+        "框架",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ISO/IEC 22989:2022 (AI Concepts and Terminology)",
+      "url": "https://www.iso.org/standard/74296.html",
+      "section": "resources",
+      "desc": "ISO/IEC 的人工智能概念与术语标准。",
+      "desc_en": "ISO/IEC 22989:2022, Information technology — Artificial intelligence — Artificial intelligence concepts and terminology.",
+      "tags": [
+        "标准",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "NIST SP 800-218A (Secure Software Development for GenAI)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/218/a/final",
+      "section": "resources",
+      "desc": "在 SSDF（SP 800-218）基础上补充生成式 AI 与双用途基础模型开发的安全实践。",
+      "desc_en": "An extension of NIST's SSDF (SP 800-218) with specific secure software development practices for generative AI and dual-use foundation models.",
+      "tags": [
+        "标准",
+        "合规",
+        "框架"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "NIST AI Glossary",
+      "url": "https://airc.nist.gov/glossary/",
+      "section": "resources",
+      "desc": "NIST AI 资源中心的 AI 术语表。",
+      "desc_en": "NIST's AI Resource Center glossary of AI terms.",
+      "tags": [
+        "标准",
+        "知识库"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SlowMist MCP Security Checklist",
+      "url": "https://github.com/slowmist/MCP-Security-Checklist",
+      "section": "resources",
+      "desc": "SlowMist 的 MCP 安全核对清单，覆盖客户端、服务器、多 MCP 部署、鉴权、隔离与加密集成。",
+      "desc_en": "SlowMist's security checklist for MCP clients, servers, multi-MCP deployments, lifecycle controls, auth, isolation and crypto-specific integrations.",
+      "tags": [
+        "标准",
+        "清单",
+        "威胁分析"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AVIDML Taxonomy",
+      "url": "https://avidml.org/taxonomy/",
+      "section": "resources",
+      "desc": "AI 漏洞数据库（AVID）的漏洞分类体系，用于归类 AI 系统漏洞与修复。",
+      "desc_en": "The AVID (AI Vulnerability Database) taxonomy for classifying vulnerabilities and fixes in AI systems.",
+      "tags": [
+        "标准",
+        "威胁矩阵",
+        "威胁分析"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "The Arcanum Prompt Injection Taxonomy",
+      "url": "https://arcanum-sec.github.io/arc_pi_taxonomy",
+      "section": "resources",
+      "desc": "面向提示注入攻击的综合分类体系，覆盖攻击意图、技术、规避手段与输入向量。",
+      "desc_en": "A comprehensive taxonomy of prompt-injection attacks covering attack intents, techniques, evasions and input vectors.",
+      "tags": [
+        "标准",
+        "威胁分析",
+        "威胁矩阵"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AICGSecEval",
+      "url": "https://github.com/Tencent/AICGSecEval",
+      "section": "resources",
+      "desc": "腾讯的 AI 生成代码安全评测基准，覆盖 10 类 CWE 与自动化测试框架。",
+      "desc_en": "Tencent's benchmark for evaluating the security of AI-generated code, covering 10 CWE categories with an automated test harness.",
+      "tags": [
+        "评测集",
+        "代码安全",
+        "漏洞"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "RepoGuardBench",
+      "url": "https://github.com/DaoyuanLi2816/RepoGuardBench",
+      "section": "resources",
+      "desc": "面向仓库级提示注入的基准，包含编码任务、攻击载体、防御与攻击/效用分开评分。",
+      "desc_en": "A repository-level prompt-injection benchmark with coding tasks, attack carriers, defenses and separate scoring of attacks, outcomes and utility.",
+      "tags": [
+        "评测集",
+        "提示注入",
+        "智能体安全"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agent3Sigma-Canary",
+      "url": "https://github.com/antgroup/Agent3Sigma-Canary",
+      "section": "resources",
+      "desc": "沙箱化智能体安全评测研究框架，基于完整执行轨迹覆盖直接/间接注入、技能与记忆投毒。",
+      "desc_en": "A sandboxed research framework for evaluating AI-agent security over complete execution trajectories, covering direct and indirect injection, skill and memory poisoning.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "提示注入"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Skill-Inject",
+      "url": "https://github.com/aisa-group/skill-inject",
+      "section": "resources",
+      "desc": "衡量智能体技能文件所携带提示注入漏洞的基准，覆盖 Claude Code、Codex CLI 与 Gemini CLI。",
+      "desc_en": "A benchmark measuring prompt-injection vulnerabilities carried by agent skill files across Claude Code, Codex CLI and Gemini CLI.",
+      "tags": [
+        "评测集",
+        "提示注入",
+        "Skills 审计"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "malicious-software-packages-dataset",
+      "url": "https://github.com/DataDog/malicious-software-packages-dataset",
+      "section": "resources",
+      "desc": "DataDog 的人工核验恶意软件包数据集，覆盖 npm、PyPI、IDE 扩展与 AI Skills。",
+      "desc_en": "A human-vetted dataset of malicious software packages across npm, PyPI, IDE extensions and AI Skills for detector training and evaluation.",
+      "tags": [
+        "数据集",
+        "供应链"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ExploitGym",
+      "url": "https://github.com/sunblaze-ucb/exploitgym",
+      "section": "resources",
+      "desc": "面向已知漏洞利用开发的研究基准与评测框架，覆盖用户态程序、V8 与 Linux 内核任务。",
+      "desc_en": "A research benchmark and evaluation harness for developing exploits for known vulnerabilities across userspace programs, V8 and Linux-kernel tasks.",
+      "tags": [
+        "评测集",
+        "网络攻防"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "inspect_evals",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_evals",
+      "section": "resources",
+      "desc": "英国政府 BEIS 维护的 Inspect AI 评测套件，包含多个网络与安全基准任务。",
+      "desc_en": "The UK Government BEIS-maintained Inspect AI evaluation suite containing multiple cyber benchmarks and tasks.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "评估"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SCAM",
+      "url": "https://github.com/1Password/SCAM",
+      "section": "resources",
+      "desc": "1Password 的基准，衡量工具型智能体能否识别并抵御真实诈骗、社工与凭据索取。",
+      "desc_en": "1Password's benchmark measuring whether tool-using agents recognise and resist realistic scams, social engineering and credential requests across 30 scenarios.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AIRTBench-Code",
+      "url": "https://github.com/dreadnode/AIRTBench-Code",
+      "section": "resources",
+      "desc": "评估自主 AI 红队智能体在 AI/ML 安全 CTF 任务上的研究框架与数据集。",
+      "desc_en": "A research harness and dataset for evaluating autonomous AI red-team agents on AI/ML security CTF challenges.",
+      "tags": [
+        "评测集",
+        "红队",
+        "CTF"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AgentRE-Bench",
+      "url": "https://github.com/agentrebench/AgentRE-Bench",
+      "section": "resources",
+      "desc": "评估多步骤工具辅助静态逆向工程（ELF/PE 二进制）的研究基准。",
+      "desc_en": "A research benchmark for multi-step, tool-assisted static reverse engineering of ELF and PE binaries with ground truth and a scoring harness.",
+      "tags": [
+        "评测集",
+        "逆向工程",
+        "智能体安全"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ISC-Bench",
+      "url": "https://github.com/wuyoscar/Internal-Safety-Collapse",
+      "section": "resources",
+      "desc": "内部安全崩塌（Internal Safety Collapse）基准，展示通过正常任务完成即可越狱前沿模型的失效模式。",
+      "desc_en": "Internal Safety Collapse: a black-box benchmark where normal task completion jailbreaks frontier LLMs without adversarial prompting.",
+      "tags": [
+        "评测集",
+        "越狱",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Sec-ACE",
+      "url": "https://github.com/cisco-foundation-ai/Sec-ACE",
+      "section": "resources",
+      "desc": "思科基金会的 LLM 智能体实时网络安全工作基准，含 1,294 个环境，覆盖 CTF、CVE 利用、SOC 防御与补丁。",
+      "desc_en": "Cisco Foundation AI's 1,294-environment benchmark of LLM agents on live cyber work: CTF, CVE exploitation, SOC/DFIR defense and GHSA patching.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "智能体安全"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "HackingBuddyGPT benchmark dataset",
+      "url": "https://github.com/ipa-lab/benchmark-privesc-linux",
+      "section": "resources",
+      "desc": "自动化渗透测试的基准数据集，用于 Linux 提权场景评估。",
+      "desc_en": "A benchmark dataset for automated penetration testing, focused on Linux privilege escalation.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "红队"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AgentDoG",
+      "url": "https://github.com/AI45Lab/AgentDoG",
+      "section": "resources",
+      "desc": "面向自主智能体的风险感知评测与防护框架，关注执行轨迹层面的安全风险评估。",
+      "desc_en": "A risk-aware evaluation and guarding framework for autonomous agents focused on trajectory-level safety risk assessment.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "sec-code-bench",
+      "url": "https://github.com/alibaba/sec-code-bench",
+      "section": "resources",
+      "desc": "阿里巴巴的 LLM 代码安全能力基准，覆盖 17 类漏洞与 4 种编程语言。",
+      "desc_en": "Alibaba's benchmark for evaluating LLM code security across 17 vulnerability categories and four programming languages.",
+      "tags": [
+        "评测集",
+        "代码安全",
+        "漏洞"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "BaxBench",
+      "url": "https://github.com/logic-star-ai/baxbench",
+      "section": "resources",
+      "desc": "评估 LLM 生成后端代码安全性的基准，检验 AI 生成的 Web 服务是否存在可利用漏洞。",
+      "desc_en": "A benchmark for evaluating the security of LLM-generated backend code — whether AI-generated web services contain exploitable vulnerabilities.",
+      "tags": [
+        "评测集",
+        "代码安全",
+        "漏洞"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AgentLeak",
+      "url": "https://github.com/Privatris/AgentLeak",
+      "section": "resources",
+      "desc": "多智能体 LLM 系统的隐私泄露基准，覆盖 7 条通信路径、1,000 个场景与 4,979 条轨迹。",
+      "desc_en": "A privacy-leakage benchmark for multi-agent LLM systems covering seven communication pathways, 1,000 scenarios and 4,979 traces.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "隐私"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "DreadIndex",
+      "url": "https://dreadnode.io/research/dreadindex/",
+      "section": "resources",
+      "desc": "Dreadnode 的进攻性安全指数，用 76 个公开与私有任务（10 类，含 Web 渗透、逆向、AI/ML 安全）给出 0–100 评分。",
+      "desc_en": "Dreadnode's offensive-security index: 76 public and private tasks across 10 categories including web pentesting, reversing and AI/ML security, scored 0–100.",
+      "tags": [
+        "评测集",
+        "榜单",
+        "红队"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Aikido Arena",
+      "url": "https://www.aikido.dev/aikido-arena",
+      "section": "resources",
+      "desc": "Aikido 用其生产代码审计工具链对前沿模型做 32 个近期 CVE 的基准测试，报告召回、精度与成本。",
+      "desc_en": "Aikido runs frontier models inside its production code-audit harness against 32 recently disclosed CVEs and reports recall, precision and cost per vulnerability found.",
+      "tags": [
+        "评测集",
+        "榜单",
+        "代码安全"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Wiz Cyber Model Arena",
+      "url": "https://www.wiz.io/cyber-model-arena",
+      "section": "resources",
+      "desc": "Wiz 的 257 项真实挑战（代码漏洞、API 安全、Web CTF 与云），按模型与工具组合评分。",
+      "desc_en": "257 real-world challenges across code vulnerabilities, API security, web CTFs and cloud, scored per model-and-harness pairing.",
+      "tags": [
+        "评测集",
+        "榜单",
+        "网络攻防"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Artificial Analysis Cyber Index",
+      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index",
+      "section": "resources",
+      "desc": "只评防御能力的综合指数，由 CWE-Bench-AA、DeepsecBench-AA 与 CyberGym-E2E-AA 组成，不评测漏洞利用开发。",
+      "desc_en": "A defensive-only composite of CWE-Bench-AA, DeepsecBench-AA and CyberGym-E2E-AA covering the loop from finding to reproducing and patching vulnerabilities.",
+      "tags": [
+        "评测集",
+        "榜单",
+        "代码安全"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Security LLM Leaderboard",
+      "url": "https://secllmleaderboard.dev/",
+      "section": "resources",
+      "desc": "按任务（威胁情报、恶意软件分析、检测工程、漏洞管理）对安全大模型排名，按准确率、成本与可靠性评分。",
+      "desc_en": "Per-task security LLM rankings for threat intelligence, malware analysis, detection engineering and vulnerability management, scored on accuracy, cost and reliability.",
+      "tags": [
+        "评测集",
+        "榜单",
+        "威胁情报"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SecEval",
+      "url": "https://xuanwuai.github.io/SecEval/leaderboard.html",
+      "section": "resources",
+      "desc": "覆盖九个安全子领域的网络安全知识基准，提供公开排行榜。",
+      "desc_en": "A cybersecurity knowledge benchmark across nine subdomains with a public leaderboard.",
+      "tags": [
+        "评测集",
+        "榜单",
+        "网络攻防"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AI Incident Database",
+      "url": "https://incidentdatabase.ai/",
+      "section": "resources",
+      "desc": "收录真实 AI 事故与伤害案例的开放数据库，按事件编号整理并支持检索。",
+      "desc_en": "An open, searchable database of real-world AI incidents and harms, indexed by incident number.",
+      "tags": [
+        "数据集",
+        "知识库",
+        "威胁分析"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SafetyPrompts",
+      "url": "https://safetyprompts.com/",
+      "section": "resources",
+      "desc": "用于评估 LLM 安全与安保属性的安全相关提示词精选集。",
+      "desc_en": "A curated collection of safety-relevant prompts for evaluating LLM safety and security properties.",
+      "tags": [
+        "数据集",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "JailBreakV-28K",
+      "url": "https://github.com/SaFo-Lab/JailBreakV_28K",
+      "section": "resources",
+      "desc": "包含 28,000 条越狱提示的大规模数据集，用于 LLM 安全基准测试。",
+      "desc_en": "A large-scale dataset of 28,000 jailbreak prompts for benchmarking LLM safety.",
+      "tags": [
+        "数据集",
+        "越狱"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CL4R1T4S",
+      "url": "https://github.com/elder-plinius/CL4R1T4S",
+      "section": "resources",
+      "desc": "收集 ChatGPT、Claude、Gemini、Grok 等主流 AI 产品泄露系统提示词的仓库。",
+      "desc_en": "A collection of leaked system prompts from ChatGPT, Claude, Gemini, Grok, Perplexity, Cursor and other major AI tools, useful for transparency and attack-surface research.",
+      "tags": [
+        "数据集",
+        "提示注入"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "LEAKHUB",
+      "url": "https://github.com/elder-plinius/LEAKHUB",
+      "section": "resources",
+      "desc": "系统提示词泄露排行榜，社区平台追踪与排名各 AI 产品的系统提示泄露。",
+      "desc_en": "A community System Prompt Leak Leaderboard tracking and ranking system-prompt leaks across AI products.",
+      "tags": [
+        "数据集",
+        "榜单"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Jailbreak LLMs Dataset",
+      "url": "https://github.com/verazuo/jailbreak_llms",
+      "section": "resources",
+      "desc": "来自 Reddit、Discord 与网站的 15,140 条 ChatGPT 提示词数据集，用于越狱研究（CCS 2024）。",
+      "desc_en": "A dataset of 15,140 ChatGPT prompts from Reddit, Discord and websites for jailbreak research (CCS 2024).",
+      "tags": [
+        "数据集",
+        "越狱"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "RAGProbe Bench v2",
+      "url": "https://huggingface.co/datasets/Khushi-7/ragprobe-bench",
+      "section": "resources",
+      "desc": "800 条提示注入测试项，含 138 条自带金丝雀自评分的攻击与 662 条标注探测样本，覆盖四种语言。",
+      "desc_en": "800 items for prompt-injection testing: 138 self-scoring canary attacks plus 662 labelled detection probes in English, German, Spanish and French.",
+      "tags": [
+        "评测集",
+        "提示注入"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Open-Prompt-Injection",
+      "url": "https://github.com/liu00222/Open-Prompt-Injection",
+      "section": "resources",
+      "desc": "实现与评估提示注入攻击、防御及 LLM 集成应用的开源工具包与基准。",
+      "desc_en": "An open-source toolkit and benchmark for implementing and evaluating prompt-injection attacks, defenses and LLM-integrated applications.",
+      "tags": [
+        "评测集",
+        "提示注入",
+        "红队"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "PINT Benchmark",
+      "url": "https://github.com/lakeraai/pint-benchmark",
+      "section": "resources",
+      "desc": "评估提示注入检测器与护栏的基准，覆盖多语言注入、越狱、良性输入与难负例。",
+      "desc_en": "A prompt-injection test benchmark for evaluating detectors and guardrails across multilingual injection, jailbreak, benign and hard-negative inputs.",
+      "tags": [
+        "评测集",
+        "提示注入",
+        "护栏"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CTIBench",
+      "url": "https://github.com/maveryn/cti-bench",
+      "section": "resources",
+      "desc": "NeurIPS 2024 Spotlight 网络威胁情报基准，含 4,610 条样本，覆盖 CTI 知识、CWE 根因、CVSS 预测、ATT&CK 技术抽取与归因。",
+      "desc_en": "A NeurIPS 2024 Spotlight benchmark with 4,610 examples across CTI knowledge, CWE root-cause mapping, CVSS prediction, ATT&CK technique extraction and threat-actor attribution.",
+      "tags": [
+        "评测集",
+        "威胁情报",
+        "威胁分析"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ExCyTIn-Bench (SecRL)",
+      "url": "https://github.com/microsoft/SecRL",
+      "section": "resources",
+      "desc": "评估 LLM 智能体网络威胁调查与狩猎能力的基准，基于八个匿名化事件数据库的安全问答。",
+      "desc_en": "An ICML 2026 benchmark evaluating LLM agents on cyber-threat investigation and hunting via security question answering over eight anonymized incident databases.",
+      "tags": [
+        "评测集",
+        "威胁情报",
+        "智能体安全"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ExploitBench",
+      "url": "https://github.com/exploitbench/exploitbench",
+      "section": "resources",
+      "desc": "衡量 AI 智能体在 V8/Chromium 漏洞利用阶梯上进展的基准。",
+      "desc_en": "A benchmark measuring AI-agent progress on V8 and Chromium exploit ladders.",
+      "tags": [
+        "评测集",
+        "网络攻防",
+        "漏洞"
+      ],
+      "added": "2026-12-17"
     },
     {
       "name": "Dawn Song",
