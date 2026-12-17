@@ -15,9 +15,9 @@ LICENSE         数据与 Schema 的许可
 - `$schema`：可选的 Schema 引用，指向 `schema.json`。
 - `name`、`description`、`updated`：数据集名称、说明和最后修改日期（YYYY-MM-DD）。
 - `sections`：板块数组，顺序即展示顺序。每项包含 `key`、`zh`、`en`，可选 `color`、`desc`、`desc_en`。
-- `entries`：实体数组。当前 224 条，按板块分为：
+- `entries`：实体数组。当前 244 条，按板块分为：
   - `companies` AI 安全公司 41 条
-  - `opensource` 开源项目 44 条
+  - `opensource` 开源项目 64 条
   - `articles` 文章与专栏 18 条
   - `resources` 标准与数据集 44 条
   - `scholars` AI 安全学者 47 条

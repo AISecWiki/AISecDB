@@ -8,7 +8,7 @@
       "key": "companies",
       "zh": "AI 安全公司",
       "en": "Companies",
-      "color": "#F72585",
+      "color": "#8a4a63",
       "desc": "做 AI 安全产品的商业公司。按防护面看：模型层、推理层、Agent 层，三层各有玩家。",
       "desc_en": "Commercial vendors, grouped by where they sit: the model layer, the inference layer, or the agent layer."
     },
@@ -16,7 +16,7 @@
       "key": "opensource",
       "zh": "开源项目",
       "en": "Open Source",
-      "color": "#8338EC",
+      "color": "#3f7256",
       "desc": "能自己跑起来的工具。数据与 Scanners-Box 每日推荐同源，star 数取自 GitHub。",
       "desc_en": "Tools you can run yourself. Same source as the Scanners-Box daily column; star counts come from GitHub."
     },
@@ -24,7 +24,7 @@
       "key": "articles",
       "zh": "文章与专栏",
       "en": "Articles",
-      "color": "#06D6A0",
+      "color": "#2c5f8a",
       "desc": "值得读的深度内容：技术拆解、威胁分析、行业报告。不收新闻稿。",
       "desc_en": "Long-form worth reading: technical teardowns, threat analysis, industry reports. No press releases."
     },
@@ -32,7 +32,7 @@
       "key": "resources",
       "zh": "标准与数据集",
       "en": "Standards & Datasets",
-      "color": "#FB5607",
+      "color": "#8c6520",
       "desc": "框架、威胁矩阵、评测集 —— 写方案和做检测时绕不开的那几份。",
       "desc_en": "Frameworks, threat matrices and eval sets — the handful you cannot avoid when writing a plan or building detections."
     },
@@ -40,7 +40,7 @@
       "key": "scholars",
       "zh": "AI 安全学者",
       "en": "Scholars",
-      "color": "#3A86FF",
+      "color": "#5154a0",
       "desc": "把研究方向和代表工作对上号的人。按方向索引，顺着论文和项目找到源头。",
       "desc_en": "The people behind the work, indexed by research direction, so a paper or project leads back to its source."
     },
@@ -48,7 +48,7 @@
       "key": "journals",
       "zh": "期刊",
       "en": "Journals",
-      "color": "#FFBE0B",
+      "color": "#1f6b7d",
       "desc": "发 AI 安全论文的期刊。投稿、审稿和追进展之前，先认准这几本。",
       "desc_en": "Journals that publish AI security work — know the venues before you submit, review or follow the field."
     },
@@ -56,7 +56,7 @@
       "key": "conferences",
       "zh": "会议",
       "en": "Conferences",
-      "color": "#2A9D8F",
+      "color": "#8a3f70",
       "desc": "论文首发和同行见面的地方：顶会、专业会议与研讨会。",
       "desc_en": "Where papers debut and the community meets: top conferences, specialized venues and workshops."
     }
@@ -1238,6 +1238,279 @@
       "star": 139,
       "github": "https://github.com/promptfoo/modelaudit",
       "added": "2026-12-11"
+    },
+    {
+      "name": "PromptMap",
+      "url": "https://github.com/utkusen/promptmap",
+      "section": "opensource",
+      "desc": "针对自定义 LLM 应用的自动化提示注入扫描器，批量测试越狱与系统提示泄露。",
+      "desc_en": "An automated prompt-injection scanner for custom LLM applications, testing jailbreaks and system-prompt leakage in batches.",
+      "tags": [
+        "LLM 漏扫",
+        "提示注入"
+      ],
+      "star": 1307,
+      "github": "https://github.com/utkusen/promptmap",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Augustus",
+      "url": "https://github.com/praetorian-inc/augustus",
+      "section": "opensource",
+      "desc": "Praetorian 开源的 LLM 安全测试框架，内置 190+ 探针与 28 家模型提供商适配，单个 Go 二进制即可运行。",
+      "desc_en": "Praetorian's open-source LLM security testing framework with 190+ probes and adapters for 28 model providers, shipped as a single Go binary.",
+      "tags": [
+        "红队",
+        "LLM 漏扫"
+      ],
+      "star": 334,
+      "github": "https://github.com/praetorian-inc/augustus",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "FuzzyAI",
+      "url": "https://github.com/cyberark/FuzzyAI",
+      "section": "opensource",
+      "desc": "CyberArk 开源的自动化 LLM 模糊测试工具，系统化寻找越狱与防护绕过。",
+      "desc_en": "CyberArk's open-source automated LLM fuzzing tool that systematically hunts for jailbreaks and guardrail bypasses.",
+      "tags": [
+        "红队",
+        "越狱"
+      ],
+      "star": 1647,
+      "github": "https://github.com/cyberark/FuzzyAI",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Spikee",
+      "url": "https://github.com/ReversecLabs/spikee",
+      "section": "opensource",
+      "desc": "Reversec Labs 的提示注入评估与利用工具包，内置数据集与自动判定。",
+      "desc_en": "Reversec Labs' prompt-injection evaluation and exploitation kit with bundled datasets and automated judgement.",
+      "tags": [
+        "红队",
+        "提示注入"
+      ],
+      "star": 302,
+      "github": "https://github.com/ReversecLabs/spikee",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Prompt Fuzzer",
+      "url": "https://github.com/prompt-security/ps-fuzz",
+      "section": "opensource",
+      "desc": "Prompt Security 开源的生成式 AI 应用加固工具，通过自动模糊测试发现系统提示弱点并给出加固建议。",
+      "desc_en": "Prompt Security's open-source hardening tool for generative AI apps that finds system-prompt weaknesses through automated fuzzing and suggests fixes.",
+      "tags": [
+        "红队",
+        "提示注入"
+      ],
+      "star": 723,
+      "github": "https://github.com/prompt-security/ps-fuzz",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "HackAgent",
+      "url": "https://github.com/AISecurityLab/hackagent",
+      "section": "opensource",
+      "desc": "开源的 AI 模型与智能体红队工具包，用越狱、提示注入与工具滥用攻击并给每次回复打分。",
+      "desc_en": "An open-source red-team toolkit for AI models and agents that attacks with jailbreaks, prompt injection and tool misuse, scoring every reply.",
+      "tags": [
+        "红队",
+        "提示注入",
+        "越狱"
+      ],
+      "star": 555,
+      "github": "https://github.com/AISecurityLab/hackagent",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "RAMPART",
+      "url": "https://github.com/microsoft/RAMPART",
+      "section": "opensource",
+      "desc": "微软开源的智能体应用安全测试框架，把红队提示与安全断言写成 pytest 原生用例。",
+      "desc_en": "Microsoft's open-source safety and security testing framework for agentic AI apps, writing red-team prompts and safety assertions as native pytest cases.",
+      "tags": [
+        "智能体审计",
+        "评估"
+      ],
+      "star": 430,
+      "github": "https://github.com/microsoft/RAMPART",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Argus",
+      "url": "https://github.com/gy15901580825/Argus",
+      "section": "opensource",
+      "desc": "面向 AI 智能体的本地红队探针，通过工具、内容与请求三个入口投递 346 种攻击。",
+      "desc_en": "A local red-team probe for AI agents that delivers 346 attacks through tools, content and requests.",
+      "tags": [
+        "红队",
+        "智能体审计"
+      ],
+      "star": 227,
+      "github": "https://github.com/gy15901580825/Argus",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Cryptex OSS",
+      "url": "https://github.com/m4xx101/cryptex-oss",
+      "section": "opensource",
+      "desc": "开源 LLM 红队实验室，内置 159 种变换与 26 个工具面，在浏览器中运行。",
+      "desc_en": "An open-source LLM red-team lab with 159 transforms and 26 tool surfaces that runs in the browser.",
+      "tags": [
+        "红队",
+        "越狱"
+      ],
+      "star": 339,
+      "github": "https://github.com/m4xx101/cryptex-oss",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "0DIN Scanner",
+      "url": "https://github.com/0din-ai/ai-scanner",
+      "section": "opensource",
+      "desc": "基于 NVIDIA garak 的开源 Web 应用，用于部署前的 AI 模型安全评估与越狱探测。",
+      "desc_en": "An open-source web application built on NVIDIA garak for pre-deployment AI model security assessments and jailbreak probes.",
+      "tags": [
+        "LLM 漏扫",
+        "模型安全"
+      ],
+      "star": 690,
+      "github": "https://github.com/0din-ai/ai-scanner",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Humanbound",
+      "url": "https://github.com/humanbound/humanbound",
+      "section": "opensource",
+      "desc": "开源的 AI 智能体对抗测试引擎、SDK 与 CLI，可在本地或对接托管平台运行。",
+      "desc_en": "An open-source adversarial testing engine, SDK and CLI for AI agents, runnable locally or against a hosted platform.",
+      "tags": [
+        "红队",
+        "智能体审计"
+      ],
+      "star": 310,
+      "github": "https://github.com/humanbound/humanbound",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Strix",
+      "url": "https://github.com/usestrix/strix",
+      "section": "opensource",
+      "desc": "开源的 AI 渗透测试工具，用自主智能体发现并修复应用漏洞。",
+      "desc_en": "An open-source AI pentesting tool where autonomous agents find and fix application vulnerabilities.",
+      "tags": [
+        "自主渗透智能体"
+      ],
+      "star": 80702,
+      "github": "https://github.com/usestrix/strix",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "PentestGPT",
+      "url": "https://github.com/GreyDGL/PentestGPT",
+      "section": "opensource",
+      "desc": "基于大模型的自动化渗透测试智能体框架，按阶段引导测试流程。",
+      "desc_en": "An LLM-powered automated penetration-testing agent framework that guides testing through stages.",
+      "tags": [
+        "自主渗透智能体"
+      ],
+      "star": 16935,
+      "github": "https://github.com/GreyDGL/PentestGPT",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "HexStrike AI",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "section": "opensource",
+      "desc": "把 150 多种安全工具接入 AI 智能体的 MCP 服务器，用于自动化渗透与漏洞发现。",
+      "desc_en": "An MCP server that connects 150+ security tools to AI agents for automated pentesting and vulnerability discovery.",
+      "tags": [
+        "Agent 工具箱",
+        "自主渗透智能体"
+      ],
+      "star": 14531,
+      "github": "https://github.com/0x4m4/hexstrike-ai",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "RedAmon",
+      "url": "https://github.com/samugit83/redamon",
+      "section": "opensource",
+      "desc": "自托管的开源 AI 渗透框架，把攻击面画成图谱并在人工审批下利用，双向支持 MCP。",
+      "desc_en": "A self-hosted open-source AI pentesting framework that maps the attack surface into a graph and exploits it under human approval, with two-way MCP support.",
+      "tags": [
+        "自主渗透智能体"
+      ],
+      "star": 3815,
+      "github": "https://github.com/samugit83/redamon",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Xalgorix",
+      "url": "https://github.com/xalgorix/xalgorix",
+      "section": "opensource",
+      "desc": "开源 AI 渗透测试智能体，对每个发现做利用验证并输出 CVSS 评分报告。",
+      "desc_en": "An open-source AI penetration-testing agent that exploit-verifies every finding and outputs CVSS-scored reports.",
+      "tags": [
+        "自主渗透智能体"
+      ],
+      "star": 1615,
+      "github": "https://github.com/xalgorix/xalgorix",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "PentestAgent",
+      "url": "https://github.com/GH05TCREW/pentestagent",
+      "section": "opensource",
+      "desc": "面向黑盒安全测试的 AI 智能体框架，覆盖漏洞赏金、红队与渗透测试流程。",
+      "desc_en": "An AI agent framework for black-box security testing across bug bounty, red-team and penetration-testing workflows.",
+      "tags": [
+        "自主渗透智能体"
+      ],
+      "star": 3387,
+      "github": "https://github.com/GH05TCREW/pentestagent",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AIDA",
+      "url": "https://github.com/Vasco0x4/AIDA",
+      "section": "opensource",
+      "desc": "端到端自主渗透测试智能体，按用户定义的范围执行完整安全评估并交付发现。",
+      "desc_en": "An end-to-end autonomous pentesting agent that runs full security assessments within a user-defined scope.",
+      "tags": [
+        "自主渗透智能体"
+      ],
+      "star": 526,
+      "github": "https://github.com/Vasco0x4/AIDA",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "section": "opensource",
+      "desc": "由侦察、利用与报告智能体组成的自主渗透集群，面向 Web 与 API 测试并验证每个发现。",
+      "desc_en": "An autonomous pentest swarm of recon, exploit and report agents for testing web apps and APIs, verifying every finding.",
+      "tags": [
+        "自主渗透智能体"
+      ],
+      "star": 3566,
+      "github": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Nebula",
+      "url": "https://github.com/berylliumsec/nebula",
+      "section": "opensource",
+      "desc": "可监督自身智能体的安全研究框架，让智能体用真实工具在审批约束下完成测试并给出证据。",
+      "desc_en": "A security research harness that supervises its own agents, which use real tools under set approvals until findings are backed by evidence.",
+      "tags": [
+        "自主渗透智能体"
+      ],
+      "star": 1191,
+      "github": "https://github.com/berylliumsec/nebula",
+      "added": "2026-12-17"
     },
     {
       "name": "Scanners-Box 每日 AI 工具推荐",
