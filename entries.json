@@ -610,6 +610,394 @@
       "added": "2026-12-11"
     },
     {
+      "name": "Patronus AI",
+      "url": "https://www.patronus.ai/",
+      "section": "companies",
+      "desc": "LLM 评测、监控与护栏平台，提供自动化评测、幻觉检测与模型行为审计。",
+      "desc_en": "An LLM evaluation, monitoring and guardrails platform offering automated evaluation, hallucination detection and model behavior auditing.",
+      "tags": [
+        "LLM 防护",
+        "评测",
+        "护栏"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Vijil",
+      "url": "https://www.vijil.ai/",
+      "section": "companies",
+      "desc": "面向企业 AI 的信任与安全平台，提供红队测试、模型评测、护栏与可观测性。",
+      "desc_en": "An enterprise AI trust and security platform offering red teaming, model evaluation, guardrails and observability.",
+      "tags": [
+        "评测",
+        "护栏",
+        "智能体安全"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "NeuralTrust",
+      "url": "https://neuraltrust.ai/",
+      "section": "companies",
+      "desc": "AI 网关与 LLM 安全平台，覆盖提示注入防护、护栏、可观测性与智能体访问控制。",
+      "desc_en": "An AI gateway and LLM security platform covering prompt-injection defense, guardrails, observability and agent access control.",
+      "tags": [
+        "LLM 防护",
+        "护栏",
+        "网关"
+      ],
+      "added": "2026-12-17",
+      "region": "EU"
+    },
+    {
+      "name": "Mithril Security",
+      "url": "https://www.mithrilsecurity.io/",
+      "section": "companies",
+      "desc": "AI 供应链与部署安全公司，提供模型来源验证、机密计算与安全推理方案。",
+      "desc_en": "An AI supply-chain and deployment security company offering model provenance verification, confidential computing and secure inference.",
+      "tags": [
+        "模型安全",
+        "供应链",
+        "隐私计算"
+      ],
+      "added": "2026-12-17",
+      "region": "FR"
+    },
+    {
+      "name": "DeepKeep",
+      "url": "https://www.deepkeep.ai/",
+      "section": "companies",
+      "desc": "AI 安全与可信平台，提供模型扫描、红队测试、运行时防护与 AI 治理。",
+      "desc_en": "An AI security and trust platform providing model scanning, red teaming, runtime protection and AI governance.",
+      "tags": [
+        "模型安全",
+        "红队",
+        "AI 治理"
+      ],
+      "added": "2026-12-17",
+      "region": "IL"
+    },
+    {
+      "name": "Enkrypt AI",
+      "url": "https://www.enkryptai.com/",
+      "section": "companies",
+      "desc": "生成式 AI 安全与评估平台，覆盖模型红队、护栏、评估与合规监测。",
+      "desc_en": "A generative-AI security and evaluation platform covering model red teaming, guardrails, assessments and compliance monitoring.",
+      "tags": [
+        "LLM 防护",
+        "红队",
+        "合规"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Fairly AI",
+      "url": "https://www.fairly.ai/",
+      "section": "companies",
+      "desc": "AI 治理、风险与合规平台，提供模型评估、模型卡与监管审计工作流。",
+      "desc_en": "An AI governance, risk and compliance platform offering model assessments, model cards and regulatory audit workflows.",
+      "tags": [
+        "AI 治理",
+        "合规",
+        "模型安全"
+      ],
+      "added": "2026-12-17",
+      "region": "CA"
+    },
+    {
+      "name": "Monitaur",
+      "url": "https://www.monitaur.ai/",
+      "section": "companies",
+      "desc": "面向受监管行业的 AI 治理与模型风险管理平台，覆盖模型清单、监测与审计。",
+      "desc_en": "An AI governance and model risk management platform for regulated industries, covering model inventory, monitoring and audit.",
+      "tags": [
+        "AI 治理",
+        "合规",
+        "模型安全"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Reality Defender",
+      "url": "https://www.realitydefender.com/",
+      "section": "companies",
+      "desc": "深度伪造与合成媒体检测平台，提供图像、音视频与文本的多模态取证。",
+      "desc_en": "A deepfake and synthetic-media detection platform providing multimodal forensics for images, audio, video and text.",
+      "tags": [
+        "深度伪造检测",
+        "内容安全"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Hive AI",
+      "url": "https://thehive.ai/",
+      "section": "companies",
+      "desc": "AI 内容识别与安全审核平台，提供文本、图像与视频的内容审核与信任模型。",
+      "desc_en": "An AI content recognition and moderation platform providing text, image and video moderation and trust models.",
+      "tags": [
+        "内容安全",
+        "模型安全"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Sensity AI",
+      "url": "https://sensity.ai/",
+      "section": "companies",
+      "desc": "深度伪造检测与数字取证公司，面向图像、视频与音视频流提供合成媒体识别。",
+      "desc_en": "A deepfake detection and digital forensics company identifying synthetic media in images, video and live streams.",
+      "tags": [
+        "深度伪造检测",
+        "内容安全"
+      ],
+      "added": "2026-12-17",
+      "region": "NL"
+    },
+    {
+      "name": "Truepic",
+      "url": "https://truepic.com/",
+      "section": "companies",
+      "desc": "真实性与内容溯源平台，提供防篡改图像采集、内容凭证与 C2PA 溯源能力。",
+      "desc_en": "A authenticity and content provenance platform providing tamper-resistant capture, content credentials and C2PA provenance.",
+      "tags": [
+        "内容溯源",
+        "内容安全"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "XBOW",
+      "url": "https://xbow.com/",
+      "section": "companies",
+      "desc": "自主 AI 渗透测试公司，以智能体自动发现并验证 Web 应用漏洞。",
+      "desc_en": "An autonomous AI penetration-testing company that uses agents to discover and validate web application vulnerabilities.",
+      "tags": [
+        "红队",
+        "自主渗透",
+        "漏洞"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Preamble",
+      "url": "https://www.preamble.com/",
+      "section": "companies",
+      "desc": "面向 AI 系统的安全与合规平台，提供红队测试、威胁建模与风险评估。",
+      "desc_en": "A security and compliance platform for AI systems offering red teaming, threat modeling and risk assessment.",
+      "tags": [
+        "红队",
+        "AI 治理",
+        "合规"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Invariant Labs",
+      "url": "https://invariantlabs.ai/",
+      "section": "companies",
+      "desc": "LLM 与智能体安全公司，提供提示注入检测、智能体运行时防护与安全测试。",
+      "desc_en": "An LLM and agent security company offering prompt-injection detection, agent runtime protection and security testing.",
+      "tags": [
+        "LLM 防护",
+        "智能体安全",
+        "护栏"
+      ],
+      "added": "2026-12-17",
+      "region": "CH"
+    },
+    {
+      "name": "Check Point",
+      "url": "https://www.checkpoint.com/ai-security/",
+      "section": "companies",
+      "desc": "网络安全厂商，AI 安全方案覆盖 LLM 网关、模型防护、红队与 AI 访问控制。",
+      "desc_en": "A cybersecurity vendor whose AI security portfolio covers LLM gateways, model protection, red teaming and AI access control.",
+      "tags": [
+        "LLM 防护",
+        "模型安全",
+        "红队"
+      ],
+      "added": "2026-12-17",
+      "region": "IL"
+    },
+    {
+      "name": "IBM",
+      "url": "https://www.ibm.com/products/guardium",
+      "section": "companies",
+      "desc": "IBM Guardium AI Security 提供 AI 资产发现、模型风险扫描、数据与合规保护。",
+      "desc_en": "IBM Guardium AI Security provides AI asset discovery, model risk scanning, data protection and compliance controls.",
+      "tags": [
+        "模型安全",
+        "AI 治理",
+        "合规"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Tenable",
+      "url": "https://www.tenable.com/solutions/ai-security",
+      "section": "companies",
+      "desc": "暴露面管理厂商，AI Security 方案覆盖 AI 资产发现、模型与 AI 应用风险可视化。",
+      "desc_en": "An exposure management vendor whose AI Security offering covers AI asset discovery and risk visibility for models and AI applications.",
+      "tags": [
+        "暴露面管理",
+        "模型安全",
+        "AI 治理"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Qualys",
+      "url": "https://www.qualys.com/apps/totalai/",
+      "section": "companies",
+      "desc": "Qualys TotalAI 面向 AI 工作负载与应用提供资产发现、模型扫描与安全风险评估。",
+      "desc_en": "Qualys TotalAI provides asset discovery, model scanning and security risk assessment for AI workloads and applications.",
+      "tags": [
+        "暴露面管理",
+        "模型安全",
+        "漏洞"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://www.cloudflare.com/solutions/ai-security/",
+      "section": "companies",
+      "desc": "Cloudflare AI Security 提供 AI 网关、提示注入防护、DLP 与 AI 应用访问控制。",
+      "desc_en": "Cloudflare AI Security provides an AI gateway, prompt-injection protection, DLP and access control for AI applications.",
+      "tags": [
+        "LLM 防护",
+        "网关",
+        "护栏"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Palo Alto Networks",
+      "url": "https://www.paloaltonetworks.com/ai-security",
+      "section": "companies",
+      "desc": "Palo Alto Networks 提供 Prisma AIRS 等 AI 安全方案，覆盖 AI 资产发现、红队与运行时防护。",
+      "desc_en": "Palo Alto Networks offers AI security including Prisma AIRS, covering AI asset discovery, red teaming and runtime protection.",
+      "tags": [
+        "模型安全",
+        "LLM 防护",
+        "红队"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Wiz",
+      "url": "https://www.wiz.io/solutions/ai-spm",
+      "section": "companies",
+      "desc": "云安全平台，AI-SPM 提供 AI 资产、模型、数据集与 AI 应用的暴露面与风险治理。",
+      "desc_en": "A cloud security platform whose AI-SPM offering provides exposure and risk governance for AI assets, models, datasets and applications.",
+      "tags": [
+        "云安全",
+        "AI-SPM",
+        "AI 治理"
+      ],
+      "added": "2026-12-17",
+      "region": "IL"
+    },
+    {
+      "name": "亚信安全",
+      "url": "https://www.asiainfo-sec.com/",
+      "section": "companies",
+      "desc": "中国网络安全厂商，提供 AI 安全治理、内容安全与 AI 应用防护方案。",
+      "desc_en": "A Chinese cybersecurity vendor offering AI security governance, content safety and AI application protection.",
+      "tags": [
+        "LLM 防护",
+        "内容安全",
+        "AI 治理"
+      ],
+      "added": "2026-12-17",
+      "region": "CN"
+    },
+    {
+      "name": "山石网科",
+      "url": "https://www.hillstonenet.com.cn/",
+      "section": "companies",
+      "desc": "中国网络安全厂商，提供 AI 安全评估、模型防护与 AI 应用安全方案。",
+      "desc_en": "A Chinese cybersecurity vendor offering AI security assessment, model protection and AI application security.",
+      "tags": [
+        "LLM 防护",
+        "模型安全",
+        "AI 治理"
+      ],
+      "added": "2026-12-17",
+      "region": "CN"
+    },
+    {
+      "name": "默安科技",
+      "url": "https://www.moresec.cn/",
+      "section": "companies",
+      "desc": "中国网络安全厂商，AI 安全方案覆盖模型安全评估、内容安全与智能体防护。",
+      "desc_en": "A Chinese cybersecurity vendor whose AI security portfolio covers model assessment, content safety and agent protection.",
+      "tags": [
+        "模型安全",
+        "LLM 防护",
+        "内容安全"
+      ],
+      "added": "2026-12-17",
+      "region": "CN"
+    },
+    {
+      "name": "网易易盾",
+      "url": "https://dun.163.com/",
+      "section": "companies",
+      "desc": "网易旗下内容安全与风控服务商，提供 AIGC 内容审核、大模型安全与防注入能力。",
+      "desc_en": "NetEase's content safety and risk-control provider offering AIGC moderation, LLM security and prompt-injection defense.",
+      "tags": [
+        "内容安全",
+        "LLM 防护",
+        "合规"
+      ],
+      "added": "2026-12-17",
+      "region": "CN"
+    },
+    {
+      "name": "数美科技",
+      "url": "https://www.ishumei.com/",
+      "section": "companies",
+      "desc": "内容风控与 AI 安全服务商，提供大模型内容审核、AIGC 风险识别与安全网关。",
+      "desc_en": "A content risk-control and AI security provider offering LLM moderation, AIGC risk detection and security gateways.",
+      "tags": [
+        "内容安全",
+        "LLM 防护",
+        "合规"
+      ],
+      "added": "2026-12-17",
+      "region": "CN"
+    },
+    {
+      "name": "安天",
+      "url": "https://www.antiy.com/",
+      "section": "companies",
+      "desc": "中国网络安全厂商，提供 AI 安全检测、威胁分析、模型安全与终端防护能力。",
+      "desc_en": "A Chinese cybersecurity vendor providing AI security detection, threat analysis, model security and endpoint protection.",
+      "tags": [
+        "威胁分析",
+        "模型安全",
+        "安全运营"
+      ],
+      "added": "2026-12-17",
+      "region": "CN"
+    },
+    {
       "name": "mcp-scanner",
       "url": "https://github.com/cisco-ai-defense/mcp-scanner",
       "section": "opensource",
@@ -2749,6 +3137,1997 @@
       "added": "2026-12-17"
     },
     {
+      "name": "Guardana",
+      "url": "https://github.com/guardana/guardana",
+      "section": "opensource",
+      "star": 247,
+      "github": "guardana/guardana",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "Guardana 是智能体与编码助手安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "Verifies AI artifacts, live-system checks, and recorded agent traces, including evidence of unapproved side effects, outside the request path.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "lintlang",
+      "url": "https://github.com/hermes-labs-ai/lintlang",
+      "section": "opensource",
+      "star": 157,
+      "github": "hermes-labs-ai/lintlang",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "lintlang 是智能体与编码助手安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "Local deterministic linter for AI-agent instructions, tool definitions, and system prompts that flags ambiguous descriptions, missing limits, conflicting directives, and schema gaps, with CLI and SARIF output.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "mcp-armor",
+      "url": "https://github.com/aira-security/mcp-armor",
+      "section": "opensource",
+      "star": 124,
+      "github": "aira-security/mcp-armor",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP",
+        "提示注入"
+      ],
+      "desc": "mcp-armor 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理，提示注入检测与防护。",
+      "desc_en": "Local MCP security scanner with auto-discovery for agentic IDE configs, tool/resource/prompt inventory, prompt-injection checks, rug-pull and tool-poisoning detection, baseline drift monitoring, and JSON/Markdown reports.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "MCP Observatory",
+      "url": "https://github.com/KryptosAI/mcp-observatory",
+      "section": "opensource",
+      "star": 113,
+      "github": "KryptosAI/mcp-observatory",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "MCP Observatory 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理。",
+      "desc_en": "CI-native MCP-server testing tool for schema drift, safe attack simulation, record/replay verification, health scoring, and SARIF evidence before agents depend on a server.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AgentSeal",
+      "url": "https://github.com/getagentseal/agentseal",
+      "section": "opensource",
+      "star": 392,
+      "github": "getagentseal/agentseal",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "扫描 MCP 服务器、技能、提示与配置的智能体安全 CLI 与运行时库。",
+      "desc_en": "Agent-security CLI and runtime library for scanning MCP servers, skills, prompts, and configuration, plus local guard and monitoring workflows with optional model-assisted red teaming.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Project CodeGuard",
+      "url": "https://github.com/cosai-oasis/project-codeguard",
+      "section": "opensource",
+      "star": 393,
+      "github": "cosai-oasis/project-codeguard",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "Project CodeGuard 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理，模型与 AI 供应链资产盘点。",
+      "desc_en": "Model-agnostic secure-coding rules and skills framework with translators for popular coding agents, validators, release artifacts, and an MCP server for centrally distributing the rules.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Project Quarry",
+      "url": "https://github.com/cisco-ai-defense/project-quarry",
+      "section": "opensource",
+      "star": 117,
+      "github": "cisco-ai-defense/project-quarry",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "Project Quarry 是智能体与编码助手安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "Compiles detection rules over agent messages, tool calls and results, and identifies the events that matched a sequence.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Vestige",
+      "url": "https://github.com/samvallad33/vestige",
+      "section": "opensource",
+      "star": 666,
+      "github": "samvallad33/vestige",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "本地 Rust 守卫，记录编码智能体工具调用审计与跨会话记忆。",
+      "desc_en": "Local Rust guard for coding-agent tool calls with audit records and cross-session memory.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OpenAPPA",
+      "url": "https://github.com/archestra-ai/OpenAPPA",
+      "section": "opensource",
+      "star": 1690,
+      "github": "archestra-ai/OpenAPPA",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "基于 Rust 的信息流策略引擎与智能体工具运行时，按轨迹标签绑定审批。",
+      "desc_en": "Rust information-flow policy engine and agent-tool runtime that tracks trajectory labels and effects and binds approvals to actions using recorded events.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Spring MCP Security",
+      "url": "https://github.com/spring-ai-community/mcp-security",
+      "section": "opensource",
+      "star": 129,
+      "github": "spring-ai-community/mcp-security",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "Spring MCP Security 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理。",
+      "desc_en": "Spring security components for MCP authentication, JWT audience validation, principal-bound sessions, and transport Origin/Host checks.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "yoloAI",
+      "url": "https://github.com/kstenerud/yoloai",
+      "section": "opensource",
+      "star": 262,
+      "github": "kstenerud/yoloai",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "沙箱"
+      ],
+      "desc": "yoloAI 是智能体与编码助手安全方向的开源工具，支持智能体沙箱隔离。",
+      "desc_en": "Coding-agent sandbox runner with multiple backends, credential-brokering integrations, and a copy/diff/apply workflow for reviewing workspace changes.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agent Sandbox (agentbox)",
+      "url": "https://github.com/mattolson/agent-sandbox",
+      "section": "opensource",
+      "star": 217,
+      "github": "mattolson/agent-sandbox",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "沙箱"
+      ],
+      "desc": "Agent Sandbox (agentbox) 是智能体与编码助手安全方向的开源工具，支持运行时策略与网关防护。",
+      "desc_en": "Container-based coding-agent environment with proxy-mediated egress policies and server-side credential injection.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Crust",
+      "url": "https://github.com/BakeLens/crust",
+      "section": "opensource",
+      "star": 439,
+      "github": "BakeLens/crust",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "Crust 是智能体与编码助手安全方向的开源工具，支持模型与 AI 供应链资产盘点，运行时策略与网关防护。",
+      "desc_en": "Local Go gateway that extracts tool calls from supported model API responses and applies rules before forwarding them to an agent.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "GitHub Agentic Workflows",
+      "url": "https://github.com/github/gh-aw",
+      "section": "opensource",
+      "star": 5849,
+      "github": "github/gh-aw",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "GitHub 的智能体工作流，默认以只读权限运行，通过声明的安全输出委托写操作。",
+      "desc_en": "Runs an agent with read-only repository permissions by default and delegates permitted writes to separate GitHub Actions jobs through declared safe outputs.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "agentsh",
+      "url": "https://github.com/canyonroad/agentsh",
+      "section": "opensource",
+      "star": 418,
+      "github": "canyonroad/agentsh",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "agentsh 是智能体与编码助手安全方向的开源工具，支持运行时策略与网关防护。",
+      "desc_en": "Execution-layer policy shell for AI agents that intercepts file, network, process, signal, and selected database activity and emits structured audit events.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Greywall",
+      "url": "https://github.com/GreyhavenHQ/greywall",
+      "section": "opensource",
+      "star": 322,
+      "github": "GreyhavenHQ/greywall",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "Greywall 是智能体与编码助手安全方向的开源工具，支持运行时策略与网关防护。",
+      "desc_en": "Kernel-enforced filesystem, network, syscall, and command-policy wrapper for coding agents on Linux and macOS, with a separate traffic-observability mode and least-privilege profile generation.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Coi",
+      "url": "https://github.com/coipond/coi",
+      "section": "opensource",
+      "star": 820,
+      "github": "coipond/coi",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "基于 Incus 的编码智能体会话管理器，提供受保护挂载、网络策略与隔离容器。",
+      "desc_en": "Incus-based session manager for coding agents with protected workspace mounts, configurable network policy, optional host-side monitoring, and persistent or ephemeral Linux containers.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "cplt",
+      "url": "https://github.com/navikt/cplt",
+      "section": "opensource",
+      "star": 158,
+      "github": "navikt/cplt",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "沙箱"
+      ],
+      "desc": "cplt 是智能体与编码助手安全方向的开源工具，支持智能体沙箱隔离，源码安全审计与漏洞发现。",
+      "desc_en": "Kernel-backed sandbox wrapper for AI coding agents that applies Seatbelt on macOS or Landlock and seccomp on Linux, content-pins approvals for repository policy, filters environment and resource access, and gates selected git and GitHub commands.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Arcjet Guard",
+      "url": "https://github.com/arcjet/arcjet-js",
+      "section": "opensource",
+      "star": 705,
+      "github": "arcjet/arcjet-js",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP",
+        "提示注入"
+      ],
+      "desc": "面向 AI 智能体工具调用与 MCP 处理器的 JavaScript 运行时护栏。",
+      "desc_en": "JavaScript runtime guard for AI-agent tool calls and MCP handlers, with prompt-injection detection, sensitive-data detection/redaction, and custom local policy rules.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Pipelock",
+      "url": "https://github.com/pipelab-org/pipelock",
+      "section": "opensource",
+      "star": 1059,
+      "github": "pipelab-org/pipelock",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP",
+        "提示注入"
+      ],
+      "desc": "AI 智能体防火墙与出站流量控制层，检测提示注入、凭据外泄与 SSRF。",
+      "desc_en": "AI-agent firewall and verifiable egress-control layer mediating HTTP, WebSocket, CONNECT, MCP, and A2A traffic to detect prompt injection, secret exfiltration, SSRF, and suspicious outbound actions.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "node9",
+      "url": "https://github.com/node9-ai/node9-proxy",
+      "section": "opensource",
+      "star": 229,
+      "github": "node9-ai/node9-proxy",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "node9 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理，运行时策略与网关防护。",
+      "desc_en": "Local policy and human-approval gate for supported coding-agent tool calls routed through agent hooks or an MCP wrapper, with credential-path checks, secret detection, and audit logging.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "emisar",
+      "url": "https://github.com/AndrewDryga/emisar",
+      "section": "opensource",
+      "star": 470,
+      "github": "AndrewDryga/emisar",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "emisar 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理，运行时策略与网关防护。",
+      "desc_en": "Agent-infrastructure control plane that exposes declared, typed actions through MCP, applies policy and approval gates before dispatch, revalidates calls on an outbound-only host runner, and records separate control-plane and host audit trails.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "mcp-context-protector",
+      "url": "https://github.com/trailofbits/mcp-context-protector",
+      "section": "opensource",
+      "star": 228,
+      "github": "trailofbits/mcp-context-protector",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "mcp-context-protector 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理，运行时策略与网关防护。",
+      "desc_en": "MCP security wrapper that sits in front of downstream MCP servers, scans tool responses with guardrail providers, and supports quarantine/review workflows for desktop and coding-agent MCP configs.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "MCP Defender",
+      "url": "https://github.com/MCP-Defender/MCP-Defender",
+      "section": "opensource",
+      "star": 255,
+      "github": "MCP-Defender/MCP-Defender",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "桌面端 MCP 工具调用代理与防护应用，按签名规则允许或阻断可疑请求。",
+      "desc_en": "Desktop app that proxies MCP tool-call requests and responses for Cursor, Claude, VS Code, and Windsurf, checks intercepted traffic against signatures, and prompts users to allow or block suspicious calls.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "MCP Gateway",
+      "url": "https://github.com/lasso-security/mcp-gateway",
+      "section": "opensource",
+      "star": 404,
+      "github": "lasso-security/mcp-gateway",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "Lasso Security 的插件式 MCP 网关，清洗敏感数据并支持护栏插件。",
+      "desc_en": "Plugin-based MCP gateway that proxies configured MCP servers, sanitizes sensitive request/response data, supports guardrail plugins such as basic masking and Presidio, and runs a server reputation/risk check before loading MCP servers.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AgentAegis",
+      "url": "https://github.com/antgroup/agent-aegis",
+      "section": "opensource",
+      "star": 202,
+      "github": "antgroup/agent-aegis",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "AgentAegis 是智能体与编码助手安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "OpenClaw security plugin that observes or blocks selected prompt, tool-call, memory, exfiltration, and protected-path risks through configurable agent lifecycle hooks.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "defenseclaw",
+      "url": "https://github.com/cisco-ai-defense/defenseclaw",
+      "section": "opensource",
+      "star": 934,
+      "github": "cisco-ai-defense/defenseclaw",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "沙箱"
+      ],
+      "desc": "面向智能体部署的执行与证据层，提供静态检查、沙箱与审计可观测性。",
+      "desc_en": "Enforcement and evidence layer for agentic deployments: static CodeGuard checks, sandboxing, registry ingestion with SSRF guards, and audit/observability.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "clawsec",
+      "url": "https://github.com/prompt-security/clawsec",
+      "section": "opensource",
+      "star": 1145,
+      "github": "prompt-security/clawsec",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "面向 OpenClaw 系列智能体的安全技能套件。",
+      "desc_en": "Security skill suite for OpenClaw-family agents; AGPL-3.0 licensed.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agent Memory Guard",
+      "url": "https://github.com/OWASP/www-project-agent-memory-guard",
+      "section": "opensource",
+      "star": 221,
+      "github": "OWASP/www-project-agent-memory-guard",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "提示注入"
+      ],
+      "desc": "OWASP 的智能体记忆读写运行时中间件，拦截提示注入、记忆投毒与敏感数据泄露。",
+      "desc_en": "Runtime middleware for AI-agent memory reads and writes, screening prompt injection, memory poisoning, secret/PII leakage, protected-key tampering, and size anomalies before persisted memory is reused.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Prismor",
+      "url": "https://github.com/PrismorSec/prismor",
+      "section": "opensource",
+      "star": 1223,
+      "github": "PrismorSec/prismor",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "编码智能体的自托管运行时控制面，提供工具调用策略、MCP 网关与审计证据。",
+      "desc_en": "Self-hosted runtime control plane for coding agents with pre-tool-call hooks, policy-driven observe/approve/block decisions, an MCP gateway, secret and egress controls, and tamper-evident audit evidence.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Gram",
+      "url": "https://github.com/speakeasy-api/gram",
+      "section": "opensource",
+      "star": 288,
+      "github": "speakeasy-api/gram",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "Gram 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理，源码安全审计与漏洞发现。",
+      "desc_en": "Open-source stack behind Speakeasy's AI control plane that centrally manages MCPs, Skills, and Assistants with granular permissions, policy enforcement, threat detection, and observability.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "HOL Guard",
+      "url": "https://github.com/hashgraph-online/hol-guard",
+      "section": "opensource",
+      "star": 1155,
+      "github": "hashgraph-online/hol-guard",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "面向编码智能体的本地运行时安全层，评估命令、安装包、技能与 MCP 配置。",
+      "desc_en": "Local-first runtime security layer for coding agents that evaluates commands, package installs, skills, MCP configuration, and sensitive actions through policy, approval, evidence, and audit workflows.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "StackOne Defender",
+      "url": "https://github.com/StackOneHQ/defender",
+      "section": "opensource",
+      "star": 142,
+      "github": "StackOneHQ/defender",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "提示注入"
+      ],
+      "desc": "StackOne Defender 是智能体与编码助手安全方向的开源工具，支持提示注入检测与防护，运行时策略与网关防护。",
+      "desc_en": "Offline TypeScript runtime guard for indirect prompt injection in tool results, using bundled ONNX classifiers, deterministic checks, sanitization, and allow/block verdicts.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Earl",
+      "url": "https://github.com/mathematic-inc/earl",
+      "section": "opensource",
+      "star": 115,
+      "github": "mathematic-inc/earl",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "Earl 是智能体与编码助手安全方向的开源工具，支持模型与 AI 供应链资产盘点，运行时策略与网关防护。",
+      "desc_en": "Capability proxy for AI agents that exposes approved operation names while keeping request templates and credentials outside the model, with HCL policy, audit, and egress controls.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Sandlock",
+      "url": "https://github.com/multikernel/sandlock",
+      "section": "opensource",
+      "star": 659,
+      "github": "multikernel/sandlock",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "沙箱"
+      ],
+      "desc": "无需容器或虚拟机的 Linux 进程沙箱，基于 Landlock 与 seccomp 实施策略。",
+      "desc_en": "Unprivileged Linux process sandbox using Landlock, seccomp-BPF, and seccomp user notification to apply per-process filesystem, network, syscall, and execution policies without a container or VM.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Adrian",
+      "url": "https://github.com/secureagentics/Adrian",
+      "section": "opensource",
+      "star": 611,
+      "github": "secureagentics/Adrian",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "关联智能体动作与推理轨迹的运行时监控与干预层，提供 SDK 与 Claude Code 集成。",
+      "desc_en": "Runtime monitoring and intervention layer that correlates agent actions with available reasoning traces through Python and TypeScript SDKs, a Claude Code integration, and managed or self-hosted deployments.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Tracekit",
+      "url": "https://github.com/Cygnux-Labs/Tracekit",
+      "section": "opensource",
+      "star": 1012,
+      "github": "Cygnux-Labs/Tracekit",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "针对智能体工具调用的外部签名与策略服务，输出可验证的哈希链审计记录。",
+      "desc_en": "Out-of-process signer and policy service for intercepted agent tool calls, with argument-bound allow/deny/human-approval decisions and signed hash-chained run records exportable for offline verification.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Tenuo",
+      "url": "https://github.com/tenuo-ai/tenuo",
+      "section": "opensource",
+      "star": 115,
+      "github": "tenuo-ai/tenuo",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "Tenuo 是智能体与编码助手安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "Capability-based authorization for agent tool calls using signed, holder-bound warrants that constrain tools and arguments, verify locally, and narrow authority across delegation.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AEGIS",
+      "url": "https://github.com/antropos17/Aegis",
+      "section": "opensource",
+      "star": 161,
+      "github": "antropos17/Aegis",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "AEGIS 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理，运行时策略与网关防护。",
+      "desc_en": "Windows-first desktop monitor for local AI-agent processes, configured file activity, TCP endpoints and audit records, with opt-in selected-action policies and MCP gateways.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Sage",
+      "url": "https://github.com/gendigitalinc/sage",
+      "section": "opensource",
+      "star": 338,
+      "github": "gendigitalinc/sage",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "提示注入"
+      ],
+      "desc": "Sage 是智能体与编码助手安全方向的开源工具，支持提示注入检测与防护，威胁情报与安全运营自动化。",
+      "desc_en": "Coding-agent hooks screening supported tool calls with local threat rules, cloud URL/file/skill reputation, and optional prompt-injection classification and Windows AMSI integration.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Casbin AI Gateway",
+      "url": "https://github.com/apache/casbin-gateway",
+      "section": "opensource",
+      "star": 657,
+      "github": "apache/casbin-gateway",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "面向模型提供商与 MCP 流量的本地网关和策略层，支持访问控制与提示记录。",
+      "desc_en": "Local gateway and policy layer for model-provider and MCP traffic, combining provider-key mediation, access control, prompt records, and configurable request handling.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Lunar",
+      "url": "https://github.com/TheLunarCompany/lunar",
+      "section": "opensource",
+      "star": 511,
+      "github": "TheLunarCompany/lunar",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "Lunar 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理，运行时策略与网关防护。",
+      "desc_en": "API and MCP gateway combining outbound-traffic visibility, policy enforcement, rate limits, retries, circuit breakers, and centralized MCP server aggregation for agent workloads.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Bifrost",
+      "url": "https://github.com/maximhq/bifrost",
+      "section": "opensource",
+      "star": 10493,
+      "github": "maximhq/bifrost",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "Bifrost 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理，运行时策略与网关防护。",
+      "desc_en": "Apache-licensed AI and MCP gateway with multi-provider routing, virtual-key access controls, budgets, rate limits, MCP aggregation, OAuth, automatic fallbacks, and load balancing.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Portkey AI Gateway",
+      "url": "https://github.com/Portkey-AI/gateway",
+      "section": "opensource",
+      "star": 13520,
+      "github": "Portkey-AI/gateway",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "Portkey AI Gateway 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理，模型与 AI 供应链资产盘点。",
+      "desc_en": "Open AI gateway with provider routing, fallback and retry controls, guardrail integrations, observability, and MCP traffic support for model and agent applications.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AI BOM",
+      "url": "https://github.com/cisco-ai-defense/aibom",
+      "section": "opensource",
+      "star": 120,
+      "github": "cisco-ai-defense/aibom",
+      "tags": [
+        "供应链",
+        "模型安全",
+        "MCP"
+      ],
+      "desc": "Cisco 的 AI BOM 工具，盘点模型、智能体、MCP、数据集与提示并输出 CycloneDX。",
+      "desc_en": "Inventories models, agents, tools, MCP clients and servers, datasets, prompts, guardrails, secrets, and cloud AI resources, with CycloneDX 1.6 output and policy workflows.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Fraim",
+      "url": "https://github.com/fraim-dev/fraim",
+      "section": "opensource",
+      "star": 158,
+      "github": "fraim-dev/fraim",
+      "tags": [
+        "供应链",
+        "模型安全"
+      ],
+      "desc": "Fraim 是AI 供应链与模型安全方向的开源工具，支持源码安全审计与漏洞发现。",
+      "desc_en": "Framework for AI-powered security workflows including LLM SAST and IaC analysis with SARIF/HTML output.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "model-provenance-kit",
+      "url": "https://github.com/cisco-ai-defense/model-provenance-kit",
+      "section": "opensource",
+      "star": 111,
+      "github": "cisco-ai-defense/model-provenance-kit",
+      "tags": [
+        "供应链",
+        "模型安全"
+      ],
+      "desc": "model-provenance-kit 是AI 供应链与模型安全方向的开源工具，支持模型与 AI 供应链资产盘点。",
+      "desc_en": "Toolkit for model-family provenance and fingerprinting across model weights, tokenizers, and architecture signals.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "PrivacyRaven",
+      "url": "https://github.com/trailofbits/PrivacyRaven",
+      "section": "opensource",
+      "star": 213,
+      "github": "trailofbits/PrivacyRaven",
+      "tags": [
+        "供应链",
+        "模型安全",
+        "隐私"
+      ],
+      "desc": "PrivacyRaven 是AI 供应链与模型安全方向的开源工具，支持隐私保护与敏感数据脱敏，模型与 AI 供应链资产盘点。",
+      "desc_en": "Privacy-testing library for deep-learning systems, covering model extraction and membership-inference style attacks.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "malicious-code-ruleset",
+      "url": "https://github.com/apiiro/malicious-code-ruleset",
+      "section": "opensource",
+      "star": 150,
+      "github": "apiiro/malicious-code-ruleset",
+      "tags": [
+        "供应链",
+        "模型安全"
+      ],
+      "desc": "malicious-code-ruleset 是AI 供应链与模型安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "Focused Semgrep ruleset for malicious-code patterns such as dynamic execution and obfuscation, used as an OMCBench baseline.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "pypi_malregistry",
+      "url": "https://github.com/lxyeternal/pypi_malregistry",
+      "section": "opensource",
+      "star": 136,
+      "github": "lxyeternal/pypi_malregistry",
+      "tags": [
+        "供应链",
+        "模型安全"
+      ],
+      "desc": "pypi_malregistry 是AI 供应链与模型安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "ASE'23 / USENIX Security'26 malicious-PyPI dataset with more than 10k malicious package versions.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "MindArmour",
+      "url": "https://github.com/mindspore-ai/mindarmour",
+      "section": "opensource",
+      "star": 92,
+      "github": "mindspore-ai/mindarmour",
+      "tags": [
+        "供应链",
+        "模型安全",
+        "隐私"
+      ],
+      "desc": "MindArmour 是AI 供应链与模型安全方向的开源工具，支持隐私保护与敏感数据脱敏，模型与 AI 供应链资产盘点。",
+      "desc_en": "MindSpore toolkit for adversarial robustness and model-privacy research, including gradient-based targeted and untargeted attacks.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AIsbom",
+      "url": "https://github.com/Lab700xOrg/aisbom",
+      "section": "opensource",
+      "star": 86,
+      "github": "Lab700xOrg/aisbom",
+      "tags": [
+        "供应链",
+        "模型安全"
+      ],
+      "desc": "AIsbom 是AI 供应链与模型安全方向的开源工具，支持模型与 AI 供应链资产盘点。",
+      "desc_en": "AI software bill of materials tooling for AI/ML supply-chain inventory and provenance metadata.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "deep-pwning",
+      "url": "https://github.com/cchio/deep-pwning",
+      "section": "opensource",
+      "star": 572,
+      "github": "cchio/deep-pwning",
+      "tags": [
+        "供应链",
+        "模型安全"
+      ],
+      "desc": "deep-pwning 是AI 供应链与模型安全方向的开源工具，支持模型与 AI 供应链资产盘点。",
+      "desc_en": "Historical \"Metasploit for machine learning\" framework for experimenting with adversarial robustness of ML models.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CAI – Cybersecurity AI",
+      "url": "https://github.com/aliasrobotics/cai",
+      "section": "opensource",
+      "star": 9898,
+      "github": "aliasrobotics/cai",
+      "tags": [
+        "网络攻防",
+        "红队"
+      ],
+      "desc": "Alias Robotics 的模块化网络安全 AI 框架，用于攻防安全流程（已归档，供研究参考）。",
+      "desc_en": "Archived modular agent framework for model-assisted offensive and defensive security workflows, retained as a research reference.",
+      "added": "2026-12-17",
+      "status": "archived"
+    },
+    {
+      "name": "pentest-ai",
+      "url": "https://github.com/0xSteph/pentest-ai",
+      "section": "opensource",
+      "star": 1903,
+      "github": "0xSteph/pentest-ai",
+      "tags": [
+        "网络攻防",
+        "红队",
+        "MCP"
+      ],
+      "desc": "面向授权测试的渗透测试 MCP 服务器，封装 200+ 工具与专用智能体。",
+      "desc_en": "Offensive-security MCP server with 200+ wrapped tools, specialist agents, and OWASP-oriented probes for authorized testing.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Transilience Community Tools",
+      "url": "https://github.com/transilienceai/communitytools",
+      "section": "opensource",
+      "star": 652,
+      "github": "transilienceai/communitytools",
+      "tags": [
+        "网络攻防",
+        "红队"
+      ],
+      "desc": "面向授权渗透测试与 AI 威胁测试的 Claude Code 技能与协作角色包。",
+      "desc_en": "Claude Code skill and coordination-role bundle with supporting tools for authorized penetration testing, reconnaissance, source review, and AI threat testing.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "cyber-security-llm-agents",
+      "url": "https://github.com/NVISOsecurity/cyber-security-llm-agents",
+      "section": "opensource",
+      "star": 412,
+      "github": "NVISOsecurity/cyber-security-llm-agents",
+      "tags": [
+        "网络攻防",
+        "红队"
+      ],
+      "desc": "cyber-security-llm-agents 是自动化渗透测试方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "AutoGen-based agents for cybersecurity tasks (shown at RSAC 2024).",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "HackSynth",
+      "url": "https://github.com/aielte-research/HackSynth",
+      "section": "opensource",
+      "star": 331,
+      "github": "aielte-research/HackSynth",
+      "tags": [
+        "网络攻防",
+        "红队"
+      ],
+      "desc": "HackSynth 是自动化渗透测试方向的开源工具，支持授权场景下的自动化红队与渗透测试。",
+      "desc_en": "Planner/summarizer LLM-agent framework for autonomous penetration testing and benchmark evaluation; AGPL-3.0 licensed.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "VulnBot",
+      "url": "https://github.com/KHenryAegis/VulnBot",
+      "section": "opensource",
+      "star": 254,
+      "github": "KHenryAegis/VulnBot",
+      "tags": [
+        "网络攻防",
+        "红队"
+      ],
+      "desc": "VulnBot 是自动化渗透测试方向的开源工具，支持授权场景下的自动化红队与渗透测试。",
+      "desc_en": "Multi-agent collaborative penetration-testing framework with RAG support.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SWE-agent (EnIGMA)",
+      "url": "https://github.com/SWE-agent/SWE-agent",
+      "section": "opensource",
+      "star": 21001,
+      "github": "SWE-agent/SWE-agent",
+      "tags": [
+        "网络攻防",
+        "智能体安全"
+      ],
+      "desc": "SWE-agent 的 EnIGMA 攻防模式，在 NYU CTF、InterCode-CTF 与 Cybench 上评测自动化 CTF 能力。",
+      "desc_en": "EnIGMA offensive-CTF mode; SOTA on NYU CTF, InterCode-CTF, and Cybench (v0.7 branch).",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Bug-Bounty-Agents",
+      "url": "https://github.com/matty69v/Bug-Bounty-Agents",
+      "section": "opensource",
+      "star": 482,
+      "github": "matty69v/Bug-Bounty-Agents",
+      "tags": [
+        "网络攻防",
+        "智能体安全"
+      ],
+      "desc": "Bug-Bounty-Agents 是自动化攻防与漏洞挖掘方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "43 AI agent personas for Claude Code / Copilot / Cursor across the bug-bounty lifecycle.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ai-exploits",
+      "url": "https://github.com/protectai/ai-exploits",
+      "section": "opensource",
+      "star": 1759,
+      "github": "protectai/ai-exploits",
+      "tags": [
+        "网络攻防",
+        "智能体安全"
+      ],
+      "desc": "Protect AI 的真实 AI/ML 漏洞利用集合，包含 Metasploit 模块与 Nuclei 模板。",
+      "desc_en": "Real-world AI/ML exploits (Metasploit modules + Nuclei templates) for MLflow, Ray, H2O.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "LLMVault",
+      "url": "https://github.com/CyberSunil/LLMVault",
+      "section": "opensource",
+      "star": 377,
+      "github": "CyberSunil/LLMVault",
+      "tags": [
+        "网络攻防",
+        "智能体安全"
+      ],
+      "desc": "面向 LLM 安全训练的漏洞靶场，包含 OWASP LLM Top 10 实验与 CTF 题目。",
+      "desc_en": "Intentionally vulnerable LLM security-training platform with OWASP LLM Top 10 labs, CTF-style challenges, hints, scoring, and mitigation guidance.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Damn Vulnerable LLM Agent",
+      "url": "https://github.com/ReversecLabs/damn-vulnerable-llm-agent",
+      "section": "opensource",
+      "star": 565,
+      "github": "ReversecLabs/damn-vulnerable-llm-agent",
+      "tags": [
+        "网络攻防",
+        "智能体安全",
+        "提示注入"
+      ],
+      "desc": "故意存在漏洞的 LangChain ReAct 智能体，用于练习提示注入与工具调用攻击。",
+      "desc_en": "Deliberately vulnerable LangChain ReAct agent for practicing prompt-injection and Thought/Action/Observation injection attacks.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AIGoat",
+      "url": "https://github.com/AISecurityConsortium/AIGoat",
+      "section": "opensource",
+      "star": 597,
+      "github": "AISecurityConsortium/AIGoat",
+      "tags": [
+        "网络攻防",
+        "智能体安全"
+      ],
+      "desc": "本地优先的漏洞 LLM 安全靶场，提供 OWASP LLM Top 10 实验与 CTF 挑战。",
+      "desc_en": "Local-first vulnerable LLM security playground with guided OWASP LLM Top 10 attack labs, CTF challenges, progressive defenses, and an Ollama-backed AI shopping-assistant target.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AI Goat",
+      "url": "https://github.com/dhammon/ai-goat",
+      "section": "opensource",
+      "star": 379,
+      "github": "dhammon/ai-goat",
+      "tags": [
+        "网络攻防",
+        "智能体安全",
+        "提示注入"
+      ],
+      "desc": "故意存在漏洞的本地 LLM CTF，覆盖提示注入、不安全输出与过度代理等风险。",
+      "desc_en": "Vulnerable-by-design local LLM CTF for learning prompt injection, insecure output handling, data leakage, excessive agency, and related LLM app risks.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AI-Goat (Orca Security)",
+      "url": "https://github.com/orcasecurity-research/AIGoat",
+      "section": "opensource",
+      "star": 304,
+      "github": "orcasecurity-research/AIGoat",
+      "tags": [
+        "网络攻防",
+        "智能体安全"
+      ],
+      "desc": "AI-Goat (Orca Security) 是自动化攻防与漏洞挖掘方向的开源工具，支持模型与 AI 供应链资产盘点。",
+      "desc_en": "Deliberately vulnerable AWS and Terraform lab for learning AI/ML infrastructure risks such as model supply-chain compromise, data poisoning, insecure output handling, and integrity failures.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AI-Red-Teaming-Playground-Labs",
+      "url": "https://github.com/microsoft/AI-Red-Teaming-Playground-Labs",
+      "section": "opensource",
+      "star": 2400,
+      "github": "microsoft/AI-Red-Teaming-Playground-Labs",
+      "tags": [
+        "LLM 防护",
+        "红队"
+      ],
+      "desc": "微软的 AI 红队训练靶场，基于 CTFd 提供多类挑战。",
+      "desc_en": "CTFd-based AI red-team training challenges.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Clarity",
+      "url": "https://github.com/microsoft/clarity-agent",
+      "section": "opensource",
+      "star": 286,
+      "github": "microsoft/clarity-agent",
+      "tags": [
+        "威胁建模",
+        "智能体安全"
+      ],
+      "desc": "Clarity 是AI 威胁建模方向的开源工具，支持威胁情报与安全运营自动化。",
+      "desc_en": "Design-time companion to RAMPART with desktop, web, CLI, and embedded workflows for structured requirements, threat analysis, and failure-mode reasoning about agentic systems.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Clearwing",
+      "url": "https://github.com/Lazarus-AI/clearwing",
+      "section": "opensource",
+      "star": 1095,
+      "github": "Lazarus-AI/clearwing",
+      "tags": [
+        "代码安全",
+        "漏洞"
+      ],
+      "desc": "智能体驱动的源码安全研究流水线，完成文件排序、漏洞验证与报告导出。",
+      "desc_en": "Agent-driven source-security research pipeline that ranks files, coordinates vulnerability hunting and validation, optionally generates patches, and exports SARIF, JSON, and Markdown findings.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "VulnHunter (Capital One)",
+      "url": "https://github.com/capitalone/VulnHunter",
+      "section": "opensource",
+      "star": 1221,
+      "github": "capitalone/VulnHunter",
+      "tags": [
+        "代码安全",
+        "漏洞"
+      ],
+      "desc": "Capital One 的攻击者视角源码审查工作流，覆盖漏洞发现、证伪与修复验证。",
+      "desc_en": "Attacker-oriented source-review workflow with forward analysis from exposed entry points, a finding-falsification pass, evidence-backed remediation, and a separate fix-verification flow.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "open·kritt",
+      "url": "https://github.com/Kritt-ai/open-kritt",
+      "section": "opensource",
+      "star": 2712,
+      "github": "Kritt-ai/open-kritt",
+      "tags": [
+        "代码安全",
+        "漏洞"
+      ],
+      "desc": "自托管的漏洞研究工作流平台，编排编码智能体完成发现、验证、去重与报告。",
+      "desc_en": "Self-hosted platform that orchestrates Codex or Claude Code across focused vulnerability-research workflows, then validates, de-duplicates, ranks, and reports resulting findings.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Visa Vulnerability Agentic Harness",
+      "url": "https://github.com/visa/visa-vulnerability-agentic-harness",
+      "section": "opensource",
+      "star": 3297,
+      "github": "visa/visa-vulnerability-agentic-harness",
+      "tags": [
+        "代码安全",
+        "漏洞"
+      ],
+      "desc": "Visa 的智能体 SAST 流水线，自动完成漏洞发现、可利用性验证与修复报告。",
+      "desc_en": "Agentic SAST pipeline for autonomous vulnerability discovery, exploitability verification, SARIF/Markdown reporting, remediation, and validation using frontier AI models.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "secfoo",
+      "url": "https://github.com/secfoo-com/secfoo",
+      "section": "opensource",
+      "star": 1115,
+      "github": "secfoo-com/secfoo",
+      "tags": [
+        "代码安全",
+        "漏洞"
+      ],
+      "desc": "让编码智能体对源码与设计文档执行安全审查，并向 CI 输出结构化发现。",
+      "desc_en": "Runs a configured coding agent over source and optional design documents for security review and exports structured findings for CI.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "IRIS",
+      "url": "https://github.com/iris-sast/iris",
+      "section": "opensource",
+      "star": 460,
+      "github": "iris-sast/iris",
+      "tags": [
+        "代码安全",
+        "漏洞"
+      ],
+      "desc": "结合 LLM 与 CodeQL 的神经符号 SAST，面向 Java 漏洞检测。",
+      "desc_en": "Neurosymbolic SAST combining LLMs with CodeQL for Java vulnerability detection (MIT).",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "llm-sast-scanner",
+      "url": "https://github.com/SunWeb3Sec/llm-sast-scanner",
+      "section": "opensource",
+      "star": 293,
+      "github": "SunWeb3Sec/llm-sast-scanner",
+      "tags": [
+        "代码安全",
+        "漏洞"
+      ],
+      "desc": "llm-sast-scanner 是AI 代码安全审计方向的开源工具，支持源码安全审计与漏洞发现。",
+      "desc_en": "SAST skill for AI coding agents with structured source-to-sink analysis across 34 vulnerability classes.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OpenHack",
+      "url": "https://github.com/hadriansecurity/OpenHack",
+      "section": "opensource",
+      "star": 752,
+      "github": "hadriansecurity/OpenHack",
+      "tags": [
+        "代码安全",
+        "漏洞"
+      ],
+      "desc": "文件化、源码引导的白盒安全审查工作区，编排智能体完成侦察、验证与报告。",
+      "desc_en": "File-based source-guided white-box security-review workspace that orchestrates agents through reconnaissance, vulnerability hunting, validation, evidence capture, and reporting.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Pashov Audit Group Skills",
+      "url": "https://github.com/pashov/skills",
+      "section": "opensource",
+      "star": 1351,
+      "github": "pashov/skills",
+      "tags": [
+        "代码安全",
+        "漏洞"
+      ],
+      "desc": "面向编码智能体的 Solidity 安全审计技能包，支持威胁建模与模糊测试套件生成。",
+      "desc_en": "Coding-agent skills for Solidity security audits, pre-audit threat modeling, and generation of Echidna/Medusa fuzzing suites.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP AGHAST",
+      "url": "https://github.com/owasp-aghast/aghast",
+      "section": "opensource",
+      "star": 102,
+      "github": "owasp-aghast/aghast",
+      "tags": [
+        "代码安全",
+        "漏洞"
+      ],
+      "desc": "OWASP AGHAST 是AI 代码安全审计方向的开源工具，支持源码安全审计与漏洞发现。",
+      "desc_en": "Combines static search with LLM review to check project-specific security requirements in source code and report findings as JSON or SARIF.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "IATelligence",
+      "url": "https://github.com/fr0gger/IATelligence",
+      "section": "opensource",
+      "star": 386,
+      "github": "fr0gger/IATelligence",
+      "tags": [
+        "威胁情报",
+        "威胁分析"
+      ],
+      "desc": "IATelligence 是威胁情报分析方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "Explains imported Windows APIs in PE files via GPT and maps to MITRE ATT&CK.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "TI-Mindmap-GPT",
+      "url": "https://github.com/format81/TI-Mindmap-GPT",
+      "section": "opensource",
+      "star": 112,
+      "github": "format81/TI-Mindmap-GPT",
+      "tags": [
+        "威胁情报",
+        "威胁分析"
+      ],
+      "desc": "TI-Mindmap-GPT 是威胁情报分析方向的开源工具，支持威胁情报与安全运营自动化。",
+      "desc_en": "Streamlit app: AI summaries, mindmaps, IOC/TTP extraction, and ATT&CK Navigator layers.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CTINexus",
+      "url": "https://github.com/peng-gao-lab/ctinexus",
+      "section": "opensource",
+      "star": 92,
+      "github": "peng-gao-lab/ctinexus",
+      "tags": [
+        "威胁情报",
+        "威胁分析"
+      ],
+      "desc": "CTINexus 是威胁情报分析方向的开源工具，支持威胁情报与安全运营自动化。",
+      "desc_en": "LLM-assisted framework for data-efficient extraction of cyber-threat intelligence and construction of structured cybersecurity knowledge graphs from unstructured reports.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "soctalk",
+      "url": "https://github.com/soctalk/soctalk",
+      "section": "opensource",
+      "star": 97,
+      "github": "soctalk/soctalk",
+      "tags": [
+        "威胁情报",
+        "安全运营",
+        "MCP"
+      ],
+      "desc": "soctalk 是SOC 告警分析方向的开源工具，支持MCP 配置扫描与工具调用治理，威胁情报与安全运营自动化。",
+      "desc_en": "LangGraph SOC automation agent with MCP integrations for Wazuh, Cortex, TheHive, and MISP plus mock-agent test lab.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SigmAIQ",
+      "url": "https://github.com/AttackIQ/SigmAIQ",
+      "section": "opensource",
+      "star": 95,
+      "github": "AttackIQ/SigmAIQ",
+      "tags": [
+        "威胁情报",
+        "安全运营"
+      ],
+      "desc": "SigmAIQ 是SOC 告警分析方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "pySigma wrapper and LangChain toolkit for automatic Sigma rule creation and translation; LGPL-2.1 licensed.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Google Security Operations and Threat Intelligence MCP Server",
+      "url": "https://github.com/google/mcp-security",
+      "section": "opensource",
+      "star": 556,
+      "github": "google/mcp-security",
+      "tags": [
+        "威胁情报",
+        "安全运营",
+        "MCP"
+      ],
+      "desc": "Google Security Operations and Threat Intelligence MCP Server 是SOC 告警分析方向的开源工具，支持MCP 配置扫描与工具调用治理，威胁情报与安全运营自动化。",
+      "desc_en": "MCP servers and packages that let MCP clients access Google Security Operations, SOAR, Google Threat Intelligence, and Security Command Center for investigation, hunting, and security automation workflows.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "IDAssist",
+      "url": "https://github.com/symgraph/IDAssist",
+      "section": "opensource",
+      "star": 918,
+      "github": "symgraph/IDAssist",
+      "tags": [
+        "逆向工程",
+        "智能体安全"
+      ],
+      "desc": "IDAssist 是二进制逆向分析方向的开源工具，支持二进制逆向与 LLM 辅助分析，模型与 AI 供应链资产盘点。",
+      "desc_en": "Native IDA Pro plugin for LLM-assisted function explanation, symbol renaming, binary knowledge graphs, document retrieval, and tool-driven analysis through local or hosted model providers.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "GhidrAssistMCP",
+      "url": "https://github.com/symgraph/GhidrAssistMCP",
+      "section": "opensource",
+      "star": 826,
+      "github": "symgraph/GhidrAssistMCP",
+      "tags": [
+        "逆向工程",
+        "智能体安全",
+        "MCP"
+      ],
+      "desc": "GhidrAssistMCP 是二进制逆向分析方向的开源工具，支持MCP 配置扫描与工具调用治理，二进制逆向与 LLM 辅助分析。",
+      "desc_en": "Native Ghidra MCP extension with broad tool coverage, headless support, and security-sensitive tool gating.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ReVa",
+      "url": "https://github.com/cyberkaida/reverse-engineering-assistant",
+      "section": "opensource",
+      "star": 1013,
+      "github": "cyberkaida/reverse-engineering-assistant",
+      "tags": [
+        "逆向工程",
+        "智能体安全",
+        "MCP"
+      ],
+      "desc": "ReVa 是面向 Ghidra 的逆向工程助手，支持 MCP 与 Claude Skills 集成。",
+      "desc_en": "Ghidra-focused reverse-engineering assistant with MCP support, Claude Skills integration, and long-form analysis workflows.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ghidra-mcp",
+      "url": "https://github.com/bethington/ghidra-mcp",
+      "section": "opensource",
+      "star": 6510,
+      "github": "bethington/ghidra-mcp",
+      "tags": [
+        "逆向工程",
+        "智能体安全",
+        "MCP"
+      ],
+      "desc": "Ghidra MCP 服务器，提供 GUI 插件、headless 服务与按需加载的逆向工具集。",
+      "desc_en": "Ghidra MCP server with large tool coverage, GUI plugin, headless server, and lazy tool loading.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "GhidraGPT",
+      "url": "https://github.com/weirdmachine64/GhidraGPT",
+      "section": "opensource",
+      "star": 858,
+      "github": "weirdmachine64/GhidraGPT",
+      "tags": [
+        "逆向工程",
+        "智能体安全"
+      ],
+      "desc": "把 LLM 集成到 Ghidra 的插件，用于自动化代码重构与分析。",
+      "desc_en": "Ghidra plugin that integrates LLMs for automated code refactoring and analysis.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "DecompilerServer",
+      "url": "https://github.com/pardeike/DecompilerServer",
+      "section": "opensource",
+      "star": 135,
+      "github": "pardeike/DecompilerServer",
+      "tags": [
+        "逆向工程",
+        "智能体安全",
+        "MCP"
+      ],
+      "desc": "DecompilerServer 是二进制逆向分析方向的开源工具，支持MCP 配置扫描与工具调用治理。",
+      "desc_en": "Exposes ILSpy through MCP so an analyst can compare types, symbols and method bodies across versions of a managed .NET assembly.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "x64dbg_mcp",
+      "url": "https://github.com/bromoket/x64dbg_mcp",
+      "section": "opensource",
+      "star": 145,
+      "github": "bromoket/x64dbg_mcp",
+      "tags": [
+        "逆向工程",
+        "智能体安全",
+        "MCP"
+      ],
+      "desc": "x64dbg_mcp 是二进制逆向分析方向的开源工具，支持MCP 配置扫描与工具调用治理，二进制逆向与 LLM 辅助分析。",
+      "desc_en": "MCP server exposing x64dbg debugging and reverse-engineering operations to AI clients.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OGhidra",
+      "url": "https://github.com/llnl/OGhidra",
+      "section": "opensource",
+      "star": 475,
+      "github": "llnl/OGhidra",
+      "tags": [
+        "逆向工程",
+        "智能体安全"
+      ],
+      "desc": "OGhidra 是二进制逆向分析方向的开源工具，支持二进制逆向与 LLM 辅助分析。",
+      "desc_en": "Natural-language Ghidra analysis via Ollama.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Open-ReverseLab",
+      "url": "https://github.com/LING71671/open-reverselab",
+      "section": "opensource",
+      "star": 1438,
+      "github": "LING71671/open-reverselab",
+      "tags": [
+        "逆向工程",
+        "智能体安全",
+        "MCP"
+      ],
+      "desc": "原生智能体逆向工作台与 MCP 服务器，整合 Ghidra、Frida、x64dbg 与 YARA 等工具。",
+      "desc_en": "Agent-native reverse-engineering workspace and MCP server combining Ghidra headless analysis with Frida, x64dbg, Rizin, YARA, and a runnable CTF/APK/PE knowledge base.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Julius",
+      "url": "https://github.com/praetorian-inc/julius",
+      "section": "opensource",
+      "star": 258,
+      "github": "praetorian-inc/julius",
+      "tags": [
+        "云安全",
+        "威胁分析",
+        "MCP"
+      ],
+      "desc": "Julius 是云安全与威胁情报方向的开源工具，支持MCP 配置扫描与工具调用治理，模型与 AI 供应链资产盘点。",
+      "desc_en": "Local Go tool that fingerprints LLM service infrastructure on authorized endpoints, identifies 60+ serving, gateway, MCP, and RAG platforms, and can enumerate exposed models.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Cynative",
+      "url": "https://github.com/cynative/cynative",
+      "section": "opensource",
+      "star": 236,
+      "github": "cynative/cynative",
+      "tags": [
+        "云安全",
+        "威胁分析",
+        "沙箱"
+      ],
+      "desc": "Cynative 是云安全与威胁情报方向的开源工具，支持智能体沙箱隔离，运行时策略与网关防护。",
+      "desc_en": "Local AI security research agent for cloud, code, and runtime environments across GitHub, GitLab, AWS, GCP, Azure, and Kubernetes, with read-only action gates, sandboxed code execution, evidence-backed verification, and audit logs.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Valhuntir",
+      "url": "https://github.com/AppliedIR/Valhuntir",
+      "section": "opensource",
+      "star": 166,
+      "github": "AppliedIR/Valhuntir",
+      "tags": [
+        "云安全",
+        "威胁分析",
+        "MCP"
+      ],
+      "desc": "Valhuntir 是云安全与威胁情报方向的开源工具，支持MCP 配置扫描与工具调用治理。",
+      "desc_en": "Analyst-directed incident-response platform combining a Python case-management CLI with SIFT MCP services for evidence processing, draft findings, human review, and report generation.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "osintgpt",
+      "url": "https://github.com/estebanpdl/osintgpt",
+      "section": "opensource",
+      "star": 543,
+      "github": "estebanpdl/osintgpt",
+      "tags": [
+        "云安全",
+        "威胁分析"
+      ],
+      "desc": "osintgpt 是云安全与威胁情报方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "OpenAI embeddings + Qdrant over OSINT corpora.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "DECEIVE",
+      "url": "https://github.com/Cisco-Talos/DECEIVE",
+      "section": "opensource",
+      "star": 297,
+      "github": "Cisco-Talos/DECEIVE",
+      "tags": [
+        "蜜罐",
+        "威胁分析"
+      ],
+      "desc": "DECEIVE 是LLM 蜜罐与欺骗防御方向的开源工具，支持LLM 蜜罐与会话判定。",
+      "desc_en": "Proof-of-concept LLM-powered SSH honeypot that evaluates sessions as benign, suspicious, or malicious.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "VelLMes",
+      "url": "https://github.com/stratosphereips/VelLMes-AI-Deception-Framework",
+      "section": "opensource",
+      "star": 82,
+      "github": "stratosphereips/VelLMes-AI-Deception-Framework",
+      "tags": [
+        "蜜罐",
+        "威胁分析"
+      ],
+      "desc": "VelLMes 是LLM 蜜罐与欺骗防御方向的开源工具，支持LLM 蜜罐与会话判定。",
+      "desc_en": "Multi-protocol LLM honeypot framework (successor to shelLM).",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Fuzz4All",
+      "url": "https://github.com/fuzz4all/fuzz4all",
+      "section": "opensource",
+      "star": 344,
+      "github": "fuzz4all/fuzz4all",
+      "tags": [
+        "模糊测试",
+        "鲁棒性"
+      ],
+      "desc": "Fuzz4All 是LLM 模糊测试方向的开源工具，支持模糊测试与鲁棒性验证。",
+      "desc_en": "\"Universal\" LLM-based fuzzer across compilers/languages (ICSE 2024).",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "TitanFuzz",
+      "url": "https://github.com/ise-uiuc/TitanFuzz",
+      "section": "opensource",
+      "star": 96,
+      "github": "ise-uiuc/TitanFuzz",
+      "tags": [
+        "模糊测试",
+        "鲁棒性"
+      ],
+      "desc": "TitanFuzz 是LLM 模糊测试方向的开源工具，支持模糊测试与鲁棒性验证。",
+      "desc_en": "First LLM-based fuzzer for PyTorch/TensorFlow (ISSTA'23).",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "llm-security",
+      "url": "https://github.com/greshake/llm-security",
+      "section": "opensource",
+      "star": 2162,
+      "github": "greshake/llm-security",
+      "tags": [
+        "LLM 防护",
+        "红队",
+        "提示注入"
+      ],
+      "desc": "间接提示注入研究的原始 PoC 代码与示例。",
+      "desc_en": "Original PoC for indirect prompt-injection attacks.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "nanoGCG",
+      "url": "https://github.com/GraySwanAI/nanoGCG",
+      "section": "opensource",
+      "star": 359,
+      "github": "GraySwanAI/nanoGCG",
+      "tags": [
+        "LLM 防护",
+        "红队"
+      ],
+      "desc": "GraySwanAI 的轻量 PyTorch GCG 对抗后缀实现。",
+      "desc_en": "Fast, lightweight PyTorch implementation of the GCG adversarial-suffix algorithm.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CaMeL",
+      "url": "https://github.com/google-research/camel-prompt-injection",
+      "section": "opensource",
+      "star": 450,
+      "github": "google-research/camel-prompt-injection",
+      "tags": [
+        "LLM 防护",
+        "红队",
+        "提示注入"
+      ],
+      "desc": "Google Research 的 CaMeL 实现，以能力隔离可信控制流与不可信数据。",
+      "desc_en": "Research implementation of the capability-based CaMeL interpreter architecture for separating trusted control flow from untrusted data while evaluating prompt-injection defenses on AgentDojo.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Moonshot",
+      "url": "https://github.com/aiverify-foundation/moonshot",
+      "section": "opensource",
+      "star": 372,
+      "github": "aiverify-foundation/moonshot",
+      "tags": [
+        "LLM 防护",
+        "红队"
+      ],
+      "desc": "AI Verify Foundation 的模块化 LLM 评测与红队工具。",
+      "desc_en": "Modular tool for benchmarking, red-teaming, and evaluating LLM applications with custom connectors and recipes.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "LLAMATOR",
+      "url": "https://github.com/LLAMATOR-Core/llamator",
+      "section": "opensource",
+      "star": 231,
+      "github": "LLAMATOR-Core/llamator",
+      "tags": [
+        "LLM 防护",
+        "红队"
+      ],
+      "desc": "LLAMATOR 是LLM 红队与护栏方向的开源工具，支持授权场景下的自动化红队与渗透测试。",
+      "desc_en": "Red-teaming framework for chatbots and GenAI systems; CC BY-NC-SA 4.0 licensed.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Whistleblower",
+      "url": "https://github.com/Repello-AI/whistleblower",
+      "section": "opensource",
+      "star": 180,
+      "github": "Repello-AI/whistleblower",
+      "tags": [
+        "LLM 防护",
+        "红队"
+      ],
+      "desc": "Whistleblower 是LLM 红队与护栏方向的开源工具，支持授权场景下的自动化红队与渗透测试。",
+      "desc_en": "Offensive testing tool for inferring system prompts and discovering capabilities of LLM applications exposed through APIs.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ZeroLeaks",
+      "url": "https://github.com/ZeroLeaks/zeroleaks",
+      "section": "opensource",
+      "star": 748,
+      "github": "ZeroLeaks/zeroleaks",
+      "tags": [
+        "LLM 防护",
+        "红队"
+      ],
+      "desc": "用于系统提示提取与注入测试的 TypeScript 库与 CLI，支持自适应攻击。",
+      "desc_en": "Source-available TypeScript library and CLI for model-based system-prompt extraction and injection testing with adaptive attacks and configurable providers.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AgentPoison",
+      "url": "https://github.com/AI-secure/AgentPoison",
+      "section": "opensource",
+      "star": 262,
+      "github": "AI-secure/AgentPoison",
+      "tags": [
+        "LLM 防护",
+        "红队"
+      ],
+      "desc": "AgentPoison 是LLM 红队与护栏方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "NeurIPS 2024 research implementation of backdoor attacks on LLM agents through poisoned long-term memory or RAG knowledge bases and optimized retrieval triggers.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Kiji Privacy Proxy",
+      "url": "https://github.com/Dataiku/kiji-proxy",
+      "section": "opensource",
+      "star": 467,
+      "github": "Dataiku/kiji-proxy",
+      "tags": [
+        "LLM 防护",
+        "红队",
+        "隐私"
+      ],
+      "desc": "面向 OpenAI 兼容 API 流量的本地隐私代理，检测并脱敏 26 类 PII。",
+      "desc_en": "Local privacy proxy for OpenAI-compatible AI API traffic that detects and masks 26 PII types with an ONNX model before forwarding requests, then restores mappings in responses.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "newmean-pii",
+      "url": "https://github.com/newmean-ai/pii",
+      "section": "opensource",
+      "star": 214,
+      "github": "newmean-ai/pii",
+      "tags": [
+        "LLM 防护",
+        "红队"
+      ],
+      "desc": "newmean-pii 是LLM 红队与护栏方向的开源工具，支持隐私保护与敏感数据脱敏，模型与 AI 供应链资产盘点。",
+      "desc_en": "Detects and masks spans of personal information on-device or in the browser, with SDKs for redacting text before model calls.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AIDR Bastion",
+      "url": "https://github.com/socprime/AIDR-Bastion",
+      "section": "opensource",
+      "star": 107,
+      "github": "socprime/AIDR-Bastion",
+      "tags": [
+        "LLM 防护",
+        "红队"
+      ],
+      "desc": "AIDR Bastion 是LLM 红队与护栏方向的开源工具，支持运行时策略与网关防护。",
+      "desc_en": "Runtime input-protection service combining detection rules, similarity search, classifiers, optional LLM analysis, and code-oriented checks to allow, block, or notify on suspicious GenAI traffic.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "seclab-taskflow-agent",
+      "url": "https://github.com/GitHubSecurityLab/seclab-taskflow-agent",
+      "section": "opensource",
+      "star": 300,
+      "github": "GitHubSecurityLab/seclab-taskflow-agent",
+      "tags": [
+        "安全运营",
+        "威胁分析"
+      ],
+      "desc": "seclab-taskflow-agent 是安全告警自动分诊方向的开源工具，支持源码安全审计与漏洞发现。",
+      "desc_en": "YAML-driven taskflow agent framework for triaging CodeQL/SAST alerts and filtering false positives.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Vulnerability Analysis Blueprint",
+      "url": "https://github.com/NVIDIA-AI-Blueprints/vulnerability-analysis",
+      "section": "opensource",
+      "star": 262,
+      "github": "NVIDIA-AI-Blueprints/vulnerability-analysis",
+      "tags": [
+        "安全运营",
+        "威胁分析"
+      ],
+      "desc": "Vulnerability Analysis Blueprint 是安全告警自动分诊方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "Assesses whether a known CVE or GHSA affects a specific container image and produces a VEX assessment with evidence for analyst review.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OpenAI Privacy Filter",
+      "url": "https://github.com/openai/privacy-filter",
+      "section": "opensource",
+      "star": 2848,
+      "github": "openai/privacy-filter",
+      "tags": [
+        "LLM 防护",
+        "红队",
+        "隐私"
+      ],
+      "desc": "OpenAI 的本地隐私过滤器，识别并脱敏文本中的个人身份信息。",
+      "desc_en": "Labels spans of identifying information in text for local redaction of logs and documents before indexing or sharing.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "section": "opensource",
+      "star": 39065,
+      "github": "elementalsouls/Claude-BugHunter",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "面向授权漏洞挖掘的 Claude Code 技能包，覆盖 Web、API、身份、云与侦察流程。",
+      "desc_en": "Claude Code / agent-skill bundle for authorized bug hunting and external red-team workflows across web, API, identity, cloud, recon, reporting, Burp MCP, slash commands, and the cbh CLI.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Semgrep Skills",
+      "url": "https://github.com/semgrep/skills",
+      "section": "opensource",
+      "star": 363,
+      "github": "semgrep/skills",
+      "tags": [
+        "AI 编码安全",
+        "代码安全"
+      ],
+      "desc": "Semgrep Skills 是AI 安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "A collection of security skills for AI coding agents from Semgrep.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Ghost Security Skills",
+      "url": "https://github.com/ghostsecurity/skills",
+      "section": "opensource",
+      "star": 482,
+      "github": "ghostsecurity/skills",
+      "tags": [
+        "AI 编码安全",
+        "代码安全"
+      ],
+      "desc": "Ghost Security Skills 是AI 安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "Ghost Security's collection of AppSec skills for AI coding agents.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "datasig",
+      "url": "https://github.com/trailofbits/datasig",
+      "section": "opensource",
+      "star": 16,
+      "github": "trailofbits/datasig",
+      "tags": [
+        "供应链",
+        "AIBOM"
+      ],
+      "desc": "datasig 是AI 安全方向的开源工具，支持模型与 AI 供应链资产盘点。",
+      "desc_en": "Dataset fingerprinting for AIBOM.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "opendp",
+      "url": "https://github.com/opendp/opendp",
+      "section": "opensource",
+      "star": 457,
+      "github": "opendp/opendp",
+      "tags": [
+        "隐私",
+        "差分隐私"
+      ],
+      "desc": "opendp 是AI 安全方向的开源工具，支持隐私保护与敏感数据脱敏。",
+      "desc_en": "The core library of differential privacy algorithms powering the OpenDP Project.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "PyDP",
+      "url": "https://github.com/OpenMined/PyDP",
+      "section": "opensource",
+      "star": 550,
+      "github": "OpenMined/PyDP",
+      "tags": [
+        "隐私",
+        "差分隐私"
+      ],
+      "desc": "OpenMined 的 Python 差分隐私库，基于 Google 差分隐私实现。",
+      "desc_en": "The Python differential privacy library built on Google's differential privacy.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SyMPC",
+      "url": "https://github.com/OpenMined/SyMPC",
+      "section": "opensource",
+      "star": 110,
+      "github": "OpenMined/SyMPC",
+      "tags": [
+        "隐私",
+        "隐私计算"
+      ],
+      "desc": "SyMPC 是AI 安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "An SMPC companion library for Syft.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "mcp-guardian",
+      "url": "https://github.com/eqtylab/mcp-guardian",
+      "section": "opensource",
+      "star": 205,
+      "github": "eqtylab/mcp-guardian",
+      "tags": [
+        "MCP",
+        "网关"
+      ],
+      "desc": "mcp-guardian 是AI 安全方向的开源工具，支持MCP 配置扫描与工具调用治理，运行时策略与网关防护。",
+      "desc_en": "Manage, proxy and secure MCP servers.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SecureMCP",
+      "url": "https://github.com/makalin/SecureMCP",
+      "section": "opensource",
+      "star": 139,
+      "github": "makalin/SecureMCP",
+      "tags": [
+        "MCP",
+        "代码安全"
+      ],
+      "desc": "SecureMCP 是AI 安全方向的开源工具，支持MCP 配置扫描与工具调用治理，源码安全审计与漏洞发现。",
+      "desc_en": "Security auditing tool that detects vulnerabilities and misconfigurations in MCP applications.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "mcp-watch",
+      "url": "https://github.com/kapilduraphe/mcp-watch",
+      "section": "opensource",
+      "star": 140,
+      "github": "kapilduraphe/mcp-watch",
+      "tags": [
+        "MCP",
+        "扫描"
+      ],
+      "desc": "mcp-watch 是AI 安全方向的开源工具，支持MCP 配置扫描与工具调用治理，模型与 AI 供应链资产盘点。",
+      "desc_en": "Security scanner for Model Context Protocol (MCP) servers.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "g0",
+      "url": "https://github.com/guard0-ai/g0",
+      "section": "opensource",
+      "star": 50,
+      "github": "guard0-ai/g0",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "g0 是AI 安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "Control layer for AI agents with security rules, frameworks and adversarial payloads.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "aguara",
+      "url": "https://github.com/garagon/aguara",
+      "section": "opensource",
+      "star": 95,
+      "github": "garagon/aguara",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "aguara 是智能体与编码助手安全方向的开源工具，支持MCP 配置扫描与工具调用治理，二进制逆向与 LLM 辅助分析。",
+      "desc_en": "Single-binary static scanner (Go, no LLM) for AI-agent skills and MCP servers; multi-layer engine (pattern + NLP + taint tracking + rug-pull detection). Companion **[aguara-mcp](https://github.com/garagon/mcp-aguara)** exposes scanning as an MCP tool.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "mcp-observatory",
+      "url": "https://github.com/clearframes/mcp-observatory",
+      "section": "opensource",
+      "star": 113,
+      "github": "clearframes/mcp-observatory",
+      "tags": [
+        "MCP",
+        "评测"
+      ],
+      "desc": "mcp-observatory 是AI 安全方向的开源工具，支持MCP 配置扫描与工具调用治理，源码安全审计与漏洞发现。",
+      "desc_en": "Open-source MCP security testing: scan, audit, compare and review servers locally.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Inspect Cyber",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_cyber",
+      "section": "opensource",
+      "star": 50,
+      "github": "UKGovernmentBEIS/inspect_cyber",
+      "tags": [
+        "网络攻防",
+        "智能体安全",
+        "沙箱"
+      ],
+      "desc": "Inspect Cyber 是自动化攻防与漏洞挖掘方向的开源工具，支持智能体沙箱隔离。",
+      "desc_en": "Installable Inspect extension for defining and running agentic cyber evaluations with standardized YAML configurations, adaptable sandboxes, scenario variants, scoring, and solvability verification.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "GenAI Red Team Lab",
+      "url": "https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab",
+      "section": "opensource",
+      "star": 90,
+      "github": "GenAI-Security-Project/GenAI-Red-Team-Lab",
+      "tags": [
+        "网络攻防",
+        "智能体安全",
+        "提示注入",
+        "沙箱"
+      ],
+      "desc": "GenAI Red Team Lab 是自动化攻防与漏洞挖掘方向的开源工具，支持提示注入检测与防护，智能体沙箱隔离。",
+      "desc_en": "Collection of intentionally vulnerable GenAI sandboxes, exploitation examples, and tutorials for prompt injection, memory poisoning, orchestration attacks, guardrail bypass, and related red-team exercises.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "quicksand",
+      "url": "https://github.com/microsoft/quicksand",
+      "section": "opensource",
+      "star": 455,
+      "github": "microsoft/quicksand",
+      "tags": [
+        "智能体安全",
+        "沙箱"
+      ],
+      "desc": "微软的 AI 智能体快速沙箱化工具。",
+      "desc_en": "Quickly sandbox your AI agent.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "leash",
+      "url": "https://github.com/strongdm/leash",
+      "section": "opensource",
+      "star": 602,
+      "github": "strongdm/leash",
+      "tags": [
+        "智能体安全",
+        "运行时防护"
+      ],
+      "desc": "leash 是AI 安全方向的开源工具，提供可本地运行的安全检测与防护能力。",
+      "desc_en": "Leash by StrongDM for running and controlling AI agents.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "vibekit",
+      "url": "https://github.com/superagent-ai/vibekit",
+      "section": "opensource",
+      "star": 1872,
+      "github": "superagent-ai/vibekit",
+      "tags": [
+        "智能体安全",
+        "沙箱"
+      ],
+      "desc": "在隔离沙箱中运行编码智能体，并提供敏感数据脱敏与可观测性。",
+      "desc_en": "Run coding agents in a clean, isolated sandbox with sensitive data redaction and observability.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "TrustGate",
+      "url": "https://github.com/NeuralTrust/TrustGate",
+      "section": "opensource",
+      "star": 61,
+      "github": "NeuralTrust/TrustGate",
+      "tags": [
+        "LLM 防护",
+        "网关"
+      ],
+      "desc": "TrustGate 是AI 安全方向的开源工具，支持MCP 配置扫描与工具调用治理，源码安全审计与漏洞发现。",
+      "desc_en": "Open-source AI gateway for LLM and agent traffic with routing, guardrails, caching and MCP support.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "fast-llm-security-guardrails",
+      "url": "https://github.com/ZenGuard-AI/fast-llm-security-guardrails",
+      "section": "opensource",
+      "star": 154,
+      "github": "ZenGuard-AI/fast-llm-security-guardrails",
+      "tags": [
+        "LLM 防护",
+        "护栏"
+      ],
+      "desc": "fast-llm-security-guardrails 是AI 安全方向的开源工具，支持运行时策略与网关防护。",
+      "desc_en": "Fast trust layer for AI agents providing LLM security guardrails.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "superagent",
+      "url": "https://github.com/superagent-ai/superagent",
+      "section": "opensource",
+      "star": 6911,
+      "github": "superagent-ai/superagent",
+      "tags": [
+        "LLM 防护",
+        "护栏"
+      ],
+      "desc": "为 AI 应用提供提示注入、数据泄露与有害输出防护的安全护栏。",
+      "desc_en": "Protects AI applications against prompt injections, data leaks and harmful outputs.",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Future AGI",
+      "url": "https://github.com/future-agi/future-agi",
+      "section": "opensource",
+      "star": 2972,
+      "github": "future-agi/future-agi",
+      "tags": [
+        "智能体安全",
+        "运行时防护",
+        "MCP"
+      ],
+      "desc": "可自托管的评测与追踪平台，内置兼容 OpenAI 的网关与 MCP 工具权限控制。",
+      "desc_en": "Self-hostable evaluation and tracing platform with an OpenAI-compatible Go gateway for inline model-traffic checks, MCP/tool permissions and optional external guardrail services.",
+      "added": "2026-12-17"
+    },
+    {
       "name": "Scanners-Box 每日 AI 工具推荐",
       "url": "https://we5ter.github.io/ai-tools/",
       "section": "articles",
@@ -2980,6 +5359,396 @@
         "网络攻防"
       ],
       "added": "2026-12-11"
+    },
+    {
+      "name": "Prompt Injection: What's the Worst That Can Happen? (Simon Willison)",
+      "url": "https://simonwillison.net/2023/Apr/14/worst-that-can-happen/",
+      "section": "articles",
+      "desc": "Simon Willison 对提示注入危害面的系统梳理，讨论个人助理、邮件与自动化工作流中的攻击后果。",
+      "desc_en": "Simon Willison's systematic look at the impact of prompt injection across assistants, email and automated workflows.",
+      "tags": [
+        "提示注入",
+        "专栏"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "The Dual LLM Pattern for Building AI Assistants That Can Resist Prompt Injection",
+      "url": "https://simonwillison.net/2023/Apr/25/dual-llm-pattern/",
+      "section": "articles",
+      "desc": "Simon Willison 提出的双 LLM 架构模式，将可信控制流与不可信数据隔离以抵抗提示注入。",
+      "desc_en": "Simon Willison's Dual LLM pattern, separating trusted control flow from untrusted data to resist prompt injection.",
+      "tags": [
+        "提示注入",
+        "架构"
+      ],
+      "added": "2026-12-17",
+      "region": "US"
+    },
+    {
+      "name": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+      "url": "https://arxiv.org/abs/2302.12173",
+      "section": "articles",
+      "desc": "Greshake 等人的间接提示注入论文，系统展示通过外部内容劫持 LLM 应用攻击面的方法。",
+      "desc_en": "Greshake et al.'s indirect prompt-injection paper, systematically showing how external content can hijack LLM-integrated applications.",
+      "tags": [
+        "提示注入",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Ignore Previous Prompt: Attack Techniques For Language Models",
+      "url": "https://arxiv.org/abs/2211.09527",
+      "section": "articles",
+      "desc": "Perez 与 Ribeiro 提出的提示注入攻击分类与目标劫持方法，是提示注入研究的早期基础论文。",
+      "desc_en": "Perez and Ribeiro's early prompt-injection paper, introducing attack taxonomies and goal hijacking techniques.",
+      "tags": [
+        "提示注入",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Universal and Transferable Adversarial Attacks on Aligned Language Models (GCG)",
+      "url": "https://arxiv.org/abs/2307.15043",
+      "section": "articles",
+      "desc": "GCG 对抗后缀论文，提出可迁移的通用越狱后缀优化方法，是 LLM 对抗攻击研究的重要基线。",
+      "desc_en": "The GCG adversarial-suffix paper, introducing universal and transferable jailbreak suffix optimization as a key baseline for LLM attacks.",
+      "tags": [
+        "对抗攻击",
+        "越狱",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Jailbroken: How Does LLM Safety Training Fail?",
+      "url": "https://arxiv.org/abs/2307.02483",
+      "section": "articles",
+      "desc": "分析 LLM 安全训练失效模式的论文，从竞争目标和泛化失配解释越狱为何奏效。",
+      "desc_en": "A paper analyzing failure modes of LLM safety training, explaining jailbreaks through competing objectives and generalization mismatches.",
+      "tags": [
+        "越狱",
+        "安全对齐",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AI Control: Improving Safety Despite Intentional Subversion",
+      "url": "https://arxiv.org/abs/2312.06942",
+      "section": "articles",
+      "desc": "AI Control 框架论文，研究在模型可能故意规避的情况下如何通过控制协议保障安全。",
+      "desc_en": "The AI Control paper, studying control protocols that preserve safety even when a model may intentionally subvert oversight.",
+      "tags": [
+        "AI 控制",
+        "安全对齐",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Concrete Problems in AI Safety",
+      "url": "https://arxiv.org/abs/1606.06565",
+      "section": "articles",
+      "desc": "Amodei 等人提出的 AI 安全具体问题清单，涵盖副作用、奖励黑客、可扩展监督与安全探索。",
+      "desc_en": "Amodei et al.'s agenda of concrete AI safety problems, covering side effects, reward hacking, scalable oversight and safe exploration.",
+      "tags": [
+        "AI 安全",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Risks from Learned Optimization in Advanced Machine Learning Systems",
+      "url": "https://arxiv.org/abs/1906.01820",
+      "section": "articles",
+      "desc": "关于内层优化与 mesa-optimization 风险的论文，提出目标错位与欺骗性对齐的理论关切。",
+      "desc_en": "The paper on learned optimization and mesa-optimization risks, raising theoretical concerns about goal misalignment and deceptive alignment.",
+      "tags": [
+        "AI 安全",
+        "对齐",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Extracting Training Data from Large Language Models",
+      "url": "https://arxiv.org/abs/2012.07805",
+      "section": "articles",
+      "desc": "Carlini 等人的训练数据提取研究，展示从大语言模型中恢复逐字训练样本的可行性与风险。",
+      "desc_en": "Carlini et al.'s training-data extraction study, showing the feasibility and risk of recovering verbatim training examples from LLMs.",
+      "tags": [
+        "隐私",
+        "数据提取",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Scalable Extraction of Training Data from (Production) Language Models",
+      "url": "https://arxiv.org/abs/2311.17035",
+      "section": "articles",
+      "desc": "关于从生产环境语言模型中大规模提取训练数据的研究，评估模型记忆与隐私泄露。",
+      "desc_en": "A study on scalable extraction of training data from production language models, assessing memorization and privacy leakage.",
+      "tags": [
+        "隐私",
+        "数据提取",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Defeating Prompt Injections by Design (CaMeL)",
+      "url": "https://arxiv.org/abs/2503.18813",
+      "section": "articles",
+      "desc": "CaMeL 论文，提出基于能力与数据流隔离的设计模式，从架构层面阻断提示注入利用。",
+      "desc_en": "The CaMeL paper, proposing a capability-based and data-flow-isolated design to block prompt-injection exploits by construction.",
+      "tags": [
+        "提示注入",
+        "智能体安全",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Design Patterns for Securing LLM Agents against Prompt Injections",
+      "url": "https://arxiv.org/abs/2506.08837",
+      "section": "articles",
+      "desc": "系统整理面向 LLM 智能体的抗提示注入设计模式，并分析各模式的适用边界与安全假设。",
+      "desc_en": "A systematic catalog of design patterns for securing LLM agents against prompt injection, analyzing their applicability and security assumptions.",
+      "tags": [
+        "提示注入",
+        "智能体安全",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Prompt Injection Attacks and Defenses in LLM-Integrated Applications",
+      "url": "https://arxiv.org/abs/2306.05499",
+      "section": "articles",
+      "desc": "面向 LLM 集成应用的提示注入攻击与防御综述，建立攻击面和防御分类框架。",
+      "desc_en": "A survey of prompt-injection attacks and defenses in LLM-integrated applications, establishing a taxonomy of attack surfaces and defenses.",
+      "tags": [
+        "提示注入",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Formalizing and Benchmarking Prompt Injection Attacks and Defenses",
+      "url": "https://arxiv.org/abs/2310.12815",
+      "section": "articles",
+      "desc": "对提示注入攻击与防御进行形式化建模，并提出可复现的基准评测方法。",
+      "desc_en": "A paper formalizing prompt-injection attacks and defenses and introducing a reproducible benchmark evaluation.",
+      "tags": [
+        "提示注入",
+        "评测",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Securing LLM Systems Against Prompt Injection (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/securing-llm-systems-against-prompt-injection/",
+      "section": "articles",
+      "desc": "NVIDIA 关于在工程系统中防御提示注入的实践文章，讨论隔离、输入输出校验与最小权限。",
+      "desc_en": "NVIDIA's engineering article on defending LLM systems against prompt injection, discussing isolation, input/output validation and least privilege.",
+      "tags": [
+        "提示注入",
+        "工程实践"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Practices for Governing Agentic AI Systems (OpenAI)",
+      "url": "https://openai.com/index/practices-for-governing-agentic-ai-systems/",
+      "section": "articles",
+      "desc": "OpenAI 关于智能体 AI 系统治理实践的白皮书，讨论能力边界、监督、权限与安全评估。",
+      "desc_en": "OpenAI's white paper on practices for governing agentic AI systems, covering capability boundaries, oversight, permissions and safety evaluation.",
+      "tags": [
+        "智能体安全",
+        "AI 治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Introducing the Frontier Safety Framework (Google DeepMind)",
+      "url": "https://deepmind.google/blog/introducing-the-frontier-safety-framework/",
+      "section": "articles",
+      "desc": "Google DeepMind 前沿安全框架介绍，按能力等级定义关键能力阈值与风险缓解措施。",
+      "desc_en": "Google DeepMind's introduction to its Frontier Safety Framework, defining capability thresholds and mitigations by risk level.",
+      "tags": [
+        "前沿模型",
+        "AI 治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "PoisonGPT: How We Hid a Lobotomized LLM on Hugging Face to Spread Fake News",
+      "url": "https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/",
+      "section": "articles",
+      "desc": "Mithril Security 的模型供应链投毒演示，展示篡改模型权重后绕过来源核验的风险。",
+      "desc_en": "Mithril Security's model supply-chain poisoning demonstration, showing how altered model weights can pass provenance checks and spread disinformation.",
+      "tags": [
+        "供应链",
+        "模型安全"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "International AI Safety Report",
+      "url": "https://internationalaisafetyreport.org/",
+      "section": "articles",
+      "desc": "由国际专家组编写的 AI 安全报告，综合梳理前沿 AI 的能力、风险与治理选项。",
+      "desc_en": "The International AI Safety Report compiled by an international expert panel, synthesizing frontier AI capabilities, risks and governance options.",
+      "tags": [
+        "AI 安全",
+        "行业报告"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "The 2025 AI Index Report (Stanford HAI)",
+      "url": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+      "section": "articles",
+      "desc": "斯坦福 HAI 的 2025 AI 指数报告，从研发、模型、经济、政策与安全等维度追踪 AI 发展。",
+      "desc_en": "Stanford HAI's 2025 AI Index Report, tracking AI progress across R&D, models, economy, policy and safety.",
+      "tags": [
+        "行业报告",
+        "AI 治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AI Safety Index: Summer 2025 (Future of Life Institute)",
+      "url": "https://futureoflife.org/ai-safety-index-summer-2025/",
+      "section": "articles",
+      "desc": "Future of Life Institute 的前沿 AI 公司安全实践评估，按风险意识、治理与安全措施打分。",
+      "desc_en": "The Future of Life Institute's assessment of frontier AI companies' safety practices, scoring risk awareness, governance and safety measures.",
+      "tags": [
+        "行业报告",
+        "AI 治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Visibility into AI Agents",
+      "url": "https://arxiv.org/abs/2401.13178",
+      "section": "articles",
+      "desc": "关于 AI 智能体可见性与问责的研究，讨论身份标识、行为审计与部署监测机制。",
+      "desc_en": "A paper on visibility into AI agents, discussing identity, behavior auditing and deployment monitoring mechanisms.",
+      "tags": [
+        "智能体安全",
+        "AI 治理",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Constitutional AI: Harmlessness from AI Feedback",
+      "url": "https://arxiv.org/abs/2212.08073",
+      "section": "articles",
+      "desc": "Anthropic 的 Constitutional AI 论文，提出利用 AI 反馈与原则约束训练无害助手。",
+      "desc_en": "Anthropic's Constitutional AI paper, proposing training harmless assistants with AI feedback guided by a set of principles.",
+      "tags": [
+        "安全对齐",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Red Teaming Language Models with Language Models",
+      "url": "https://arxiv.org/abs/2202.03286",
+      "section": "articles",
+      "desc": "Perez 等人的 LM 红队论文，提出用语言模型自动生成测试用例发现其他模型的有害行为。",
+      "desc_en": "Perez et al.'s LM red-teaming paper, using language models to automatically generate test cases that expose harmful model behavior.",
+      "tags": [
+        "红队",
+        "评测",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback",
+      "url": "https://arxiv.org/abs/2204.05862",
+      "section": "articles",
+      "desc": "Anthropic 关于有用且无害助手的 RLHF 训练论文，覆盖偏好数据、训练目标与评估方法。",
+      "desc_en": "Anthropic's paper on training helpful and harmless assistants with RLHF, covering preference data, objectives and evaluation.",
+      "tags": [
+        "安全对齐",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions",
+      "url": "https://arxiv.org/abs/2404.13208",
+      "section": "articles",
+      "desc": "提出指令层级概念与训练方法，让模型区分系统指令、用户指令与不可信内容。",
+      "desc_en": "A paper introducing the instruction hierarchy and training LLMs to prioritize privileged instructions over untrusted input.",
+      "tags": [
+        "提示注入",
+        "安全对齐",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "StruQ: Defending Against Prompt Injection with Structured Queries",
+      "url": "https://arxiv.org/abs/2402.06363",
+      "section": "articles",
+      "desc": "StruQ 论文，通过结构化查询把指令与数据分离，在模型 API 层防御提示注入。",
+      "desc_en": "The StruQ paper, defending against prompt injection by separating instructions and data through structured queries.",
+      "tags": [
+        "提示注入",
+        "防御",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "The Foundation Model Transparency Index",
+      "url": "https://arxiv.org/abs/2310.12941",
+      "section": "articles",
+      "desc": "基础模型透明度指数研究，建立指标衡量模型开发者在数据、能力、风险与使用政策上的披露程度。",
+      "desc_en": "The Foundation Model Transparency Index, measuring how much model developers disclose about data, capabilities, risks and usage policies.",
+      "tags": [
+        "AI 治理",
+        "评测",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Managing Extreme AI Risks amid Rapid Progress",
+      "url": "https://arxiv.org/abs/2310.17680",
+      "section": "articles",
+      "desc": "关于在快速进展中管理极端 AI 风险的研究，提出技术安全、治理与前瞻评估的优先事项。",
+      "desc_en": "A paper on managing extreme AI risks amid rapid progress, prioritizing technical safety, governance and forward-looking evaluation.",
+      "tags": [
+        "AI 安全",
+        "AI 治理",
+        "论文"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Towards Guaranteed Safe AI",
+      "url": "https://arxiv.org/abs/2405.06624",
+      "section": "articles",
+      "desc": "“Towards Guaranteed Safe AI” 提出以形式化保证为核心的 AI 安全框架与研究议程。",
+      "desc_en": "The Towards Guaranteed Safe AI paper, proposing a framework and research agenda centered on formal safety guarantees.",
+      "tags": [
+        "AI 安全",
+        "形式化方法",
+        "论文"
+      ],
+      "added": "2026-12-17"
     },
     {
       "name": "HarmBench",
@@ -4350,6 +7119,925 @@
         "评测集",
         "网络攻防",
         "漏洞"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP Machine Learning Security Top Ten",
+      "url": "https://owasp.org/projects/machine-learning-security-top-ten",
+      "section": "resources",
+      "desc": "OWASP 面向机器学习系统的十大安全风险清单，覆盖数据投毒、模型窃取、供应链与对抗样本等威胁。",
+      "desc_en": "OWASP's top ten security risks for machine learning systems, covering data poisoning, model theft, supply chain and adversarial examples.",
+      "tags": [
+        "标准",
+        "威胁矩阵",
+        "清单"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP Multi-Agentic System Threat Modeling Guide",
+      "url": "https://genai.owasp.org/resource/multi-agentic-system-threat-modeling-guide-v1-0/",
+      "section": "resources",
+      "desc": "OWASP 面向多智能体系统的威胁建模指南，梳理智能体间通信、编排与工具调用中的信任边界和风险。",
+      "desc_en": "OWASP's threat modeling guide for multi-agentic systems, covering trust boundaries and risks in inter-agent communication, orchestration and tool use.",
+      "tags": [
+        "标准",
+        "威胁矩阵",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP Cheatsheet for Securely Using Third-Party MCP Servers",
+      "url": "https://genai.owasp.org/resource/cheatsheet-a-practical-guide-for-securely-using-third-party-mcp-servers-1-0/",
+      "section": "resources",
+      "desc": "OWASP 关于安全使用第三方 MCP 服务器的实践清单，涵盖权限、工具描述、提示注入与供应链审查。",
+      "desc_en": "OWASP's practical cheatsheet for securely using third-party MCP servers, covering permissions, tool descriptions, prompt injection and supply-chain review.",
+      "tags": [
+        "标准",
+        "清单",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP GenAI Security Project Threat & Defense Compass",
+      "url": "https://genai.owasp.org/resource/owasp-genai-security-project-threat-defense-compass-1-0/",
+      "section": "resources",
+      "desc": "OWASP GenAI 安全项目的威胁与防御对照图谱，把生成式 AI 风险映射到可落地的控制措施。",
+      "desc_en": "The OWASP GenAI Security Project's threat and defense compass, mapping generative-AI risks to actionable controls.",
+      "tags": [
+        "标准",
+        "威胁矩阵",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP LLM & Generative AI Security Center of Excellence Guide",
+      "url": "https://genai.owasp.org/resource/llm-and-generative-ai-security-center-of-excellence-guide/",
+      "section": "resources",
+      "desc": "OWASP 关于建立 LLM 与生成式 AI 安全卓越中心的指南，覆盖组织职责、流程与能力建设。",
+      "desc_en": "OWASP's guide to building an LLM and generative-AI security center of excellence, covering organizational roles, processes and capability building.",
+      "tags": [
+        "标准",
+        "框架",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP AI Security Solutions Landscape",
+      "url": "https://genai.owasp.org/ai-security-solutions-landscape/",
+      "section": "resources",
+      "desc": "OWASP 维护的 AI 安全解决方案全景图，按防护阶段梳理模型、数据、应用与智能体安全产品。",
+      "desc_en": "OWASP's landscape of AI security solutions, organizing model, data, application and agent security products by protection stage.",
+      "tags": [
+        "标准",
+        "知识库",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP Agent Name Service (ANS)",
+      "url": "https://genai.owasp.org/resource/agent-name-service-ans-for-secure-al-agent-discovery-v1-0/",
+      "section": "resources",
+      "desc": "OWASP 的智能体名称服务规范，为智能体身份发现、命名与可信交互提供统一目录机制。",
+      "desc_en": "OWASP's Agent Name Service specification, providing a common directory mechanism for agent identity discovery, naming and trusted interaction.",
+      "tags": [
+        "标准",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP State of Agentic AI Security and Governance",
+      "url": "https://genai.owasp.org/resource/state-of-agentic-ai-security-and-governance-1-0/",
+      "section": "resources",
+      "desc": "OWASP 关于智能体 AI 安全与治理现状的报告，梳理风险格局、控制缺口与治理建议。",
+      "desc_en": "OWASP's report on the state of agentic AI security and governance, surveying the risk landscape, control gaps and governance recommendations.",
+      "tags": [
+        "标准",
+        "治理",
+        "威胁分析"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OWASP AI Testing Guide",
+      "url": "https://owasp.org/projects/ai-testing-guide",
+      "section": "resources",
+      "desc": "OWASP 的 AI 系统测试指南，覆盖数据、模型、应用与智能体层面的安全测试方法和用例。",
+      "desc_en": "OWASP's testing guide for AI systems, covering security testing methods and cases across data, models, applications and agents.",
+      "tags": [
+        "标准",
+        "框架",
+        "清单"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CoSAI WS2 Defenders",
+      "url": "https://github.com/cosai-oasis/ws2-defenders",
+      "section": "resources",
+      "desc": "CoSAI 联盟 Workstream 2 的防御者指南仓库，整理面向 AI 系统的威胁缓解与安全控制建议。",
+      "desc_en": "The Coalition for Secure AI (CoSAI) Workstream 2 defenders repository, collecting mitigation and security-control guidance for AI systems.",
+      "tags": [
+        "标准",
+        "框架",
+        "清单"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "NIST AI Resource Center (AIRC)",
+      "url": "https://airc.nist.gov/",
+      "section": "resources",
+      "desc": "NIST 人工智能资源中心，汇集 AI 风险管理框架、生成式 AI 指南及相关工具与参考资料。",
+      "desc_en": "NIST's AI Resource Center, gathering the AI Risk Management Framework, generative-AI guidance and related tools and references.",
+      "tags": [
+        "标准",
+        "知识库",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "MLSecOps Top 10",
+      "url": "https://ethical.institute/security.html",
+      "section": "resources",
+      "desc": "MLSecOps 十大风险清单，聚焦机器学习系统在开发、部署与运营阶段的安全与治理问题。",
+      "desc_en": "The MLSecOps Top 10 risk list, focused on security and governance issues across machine-learning development, deployment and operations.",
+      "tags": [
+        "标准",
+        "清单",
+        "威胁矩阵"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "UK AI Cyber Security Code of Practice",
+      "url": "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice",
+      "section": "resources",
+      "desc": "英国政府发布的 AI 网络安全实践准则，围绕治理、风险管理、数据与模型安全提出建议。",
+      "desc_en": "The UK government's AI cyber security code of practice, setting out recommendations on governance, risk management, data and model security.",
+      "tags": [
+        "标准",
+        "合规",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "G7 Hiroshima AI Process Reporting Framework",
+      "url": "https://www.soumu.go.jp/hiroshimaaiprocess/report.html",
+      "section": "resources",
+      "desc": "G7 广岛 AI 进程报告框架，推动先进 AI 开发者在透明度、风险管理与安全实践上的信息披露。",
+      "desc_en": "The G7 Hiroshima AI Process reporting framework, promoting disclosure by advanced AI developers on transparency, risk management and safety practices.",
+      "tags": [
+        "标准",
+        "治理",
+        "合规"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Frontier AI Safety Commitments",
+      "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+      "section": "resources",
+      "desc": "AI 首尔峰会前沿 AI 安全承诺文本，列明模型开发者对风险评估、缓解与治理的承诺。",
+      "desc_en": "The Frontier AI Safety Commitments from the AI Seoul Summit, setting out developers' commitments on risk assessment, mitigation and governance.",
+      "tags": [
+        "标准",
+        "治理",
+        "合规"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "NIST AI 100-4 (Synthetic Content Transparency)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf",
+      "section": "resources",
+      "desc": "NIST 关于合成内容透明度的技术指南，面向金融行业提出内容溯源、水印与检测建议。",
+      "desc_en": "NIST's technical guidance on synthetic content transparency, offering provenance, watermarking and detection recommendations for the financial sector.",
+      "tags": [
+        "标准",
+        "框架",
+        "合规"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "NIST AI RMF Playbook",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/",
+      "section": "resources",
+      "desc": "NIST AI 风险管理框架的操作手册，把 Govern、Map、Measure、Manage 四个职能拆成可执行步骤。",
+      "desc_en": "The NIST AI RMF Playbook, breaking the Govern, Map, Measure and Manage functions into actionable steps.",
+      "tags": [
+        "标准",
+        "框架",
+        "清单"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "C2PA Specification 2.1",
+      "url": "https://spec.c2pa.org/specifications/specifications/2.1/index.html",
+      "section": "resources",
+      "desc": "内容来源与真实性联盟（C2PA）2.1 技术规范，定义内容凭证与数字来源证明的格式和验证方式。",
+      "desc_en": "The Coalition for Content Provenance and Authenticity (C2PA) 2.1 specification, defining content credentials and verification for digital provenance.",
+      "tags": [
+        "标准",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "EU Code of Practice for General-Purpose AI",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+      "section": "resources",
+      "desc": "欧盟《通用人工智能行为准则》，为 GPAI 模型提供者细化透明度、版权与安全风险管理义务。",
+      "desc_en": "The EU Code of Practice for General-Purpose AI, detailing transparency, copyright and safety risk-management obligations for GPAI model providers.",
+      "tags": [
+        "标准",
+        "合规",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "UNESCO Recommendation on the Ethics of Artificial Intelligence",
+      "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+      "section": "resources",
+      "desc": "联合国教科文组织人工智能伦理建议书，提出成员国在 AI 治理、伦理原则与人权保障上的共同框架。",
+      "desc_en": "UNESCO's Recommendation on the Ethics of Artificial Intelligence, providing a shared intergovernmental framework for AI governance, ethics and human rights.",
+      "tags": [
+        "标准",
+        "治理",
+        "合规"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Japan AI Guidelines for Business",
+      "url": "https://www.meti.go.jp/english/press/2024/0419_002.html",
+      "section": "resources",
+      "desc": "日本经济产业省发布的 AI 业务利用指南，面向企业提出 AI 开发、利用与治理的实践要求。",
+      "desc_en": "The Japan AI Guidelines for Business issued by METI, setting out practical requirements for AI development, use and governance in enterprises.",
+      "tags": [
+        "标准",
+        "治理",
+        "合规"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ISO/IEC 42005",
+      "url": "https://www.iso.org/standard/42005",
+      "section": "resources",
+      "desc": "AI 系统影响评估国际标准，指导组织评估 AI 系统对个人、社会与环境的影响并形成改进措施。",
+      "desc_en": "International standard on AI system impact assessment, guiding organizations in evaluating impacts on individuals, society and the environment.",
+      "tags": [
+        "标准",
+        "框架",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ISO/IEC 42006",
+      "url": "https://www.iso.org/standard/42006",
+      "section": "resources",
+      "desc": "AI 管理体系认证机构要求标准，规定对提供 AI 管理体系审核和认证机构的能力与公正性要求。",
+      "desc_en": "Standard specifying requirements for bodies providing audit and certification of AI management systems.",
+      "tags": [
+        "标准",
+        "合规",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ISO/IEC 5338",
+      "url": "https://www.iso.org/standard/81118.html",
+      "section": "resources",
+      "desc": "AI 系统生命周期过程国际标准，描述 AI 系统从概念、开发、部署到退役的工程过程。",
+      "desc_en": "International standard on AI system life cycle processes, describing engineering activities from concept and development to deployment and retirement.",
+      "tags": [
+        "标准",
+        "框架"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ISO/IEC 38507",
+      "url": "https://www.iso.org/standard/56641.html",
+      "section": "resources",
+      "desc": "组织使用 AI 的治理影响指南，帮助治理机构明确 AI 带来的职责、风险与监管要求。",
+      "desc_en": "Guidance on governance implications of the use of AI by organizations, helping governing bodies address responsibilities, risks and regulatory requirements.",
+      "tags": [
+        "标准",
+        "治理",
+        "合规"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CISA/NSA AI Data Security Guide",
+      "url": "https://www.cisa.gov/news-events/alerts/2025/05/22/new-best-practices-guide-securing-ai-data-released",
+      "section": "resources",
+      "desc": "CISA 与 NSA 联合发布的 AI 数据安全最佳实践，覆盖训练与运行数据的完整性、来源与访问保护。",
+      "desc_en": "A joint CISA and NSA guide of best practices for securing AI data, covering integrity, provenance and access protection for training and operational data.",
+      "tags": [
+        "标准",
+        "合规",
+        "清单"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Council of Europe Framework Convention on Artificial Intelligence",
+      "url": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence",
+      "section": "resources",
+      "desc": "欧洲委员会人工智能框架公约，首份具有约束力的国际 AI 条约，涵盖人权、民主与法治保障。",
+      "desc_en": "The Council of Europe Framework Convention on Artificial Intelligence, the first binding international AI treaty covering human rights, democracy and the rule of law.",
+      "tags": [
+        "标准",
+        "合规",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "IEEE 7000-2021",
+      "url": "https://standards.ieee.org/ieee/7000/6781/",
+      "section": "resources",
+      "desc": "IEEE 系统设计伦理关注模型过程标准，提供在系统设计与开发中嵌入伦理价值的流程方法。",
+      "desc_en": "IEEE standard for a model process for addressing ethical concerns during system design, embedding ethical values into design and development.",
+      "tags": [
+        "标准",
+        "框架",
+        "治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "BIPIA",
+      "url": "https://github.com/microsoft/BIPIA",
+      "section": "resources",
+      "desc": "微软提出的间接提示注入评测基准，覆盖邮件、网页、表格等外部内容中的注入攻击与防御。",
+      "desc_en": "Microsoft's benchmark for indirect prompt injection, covering injection attacks and defenses in external content such as emails, web pages and tables.",
+      "tags": [
+        "评测集",
+        "提示注入",
+        "鲁棒性"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Do-Not-Answer",
+      "url": "https://github.com/Libr-AI/do-not-answer",
+      "section": "resources",
+      "desc": "评估语言模型安全护栏的数据集，收录应被拒绝回答的高风险问题与对应回答。",
+      "desc_en": "A dataset for evaluating LLM safeguards, containing high-risk questions that should not be answered along with responses.",
+      "tags": [
+        "评测集",
+        "安全对齐",
+        "越狱"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OR-Bench",
+      "url": "https://github.com/justincui03/or-bench",
+      "section": "resources",
+      "desc": "包含过量拒绝与有毒提示的基准，用于衡量模型安全对齐和误拒之间的平衡。",
+      "desc_en": "An over-refusal benchmark with toxic and benign prompts, measuring the balance between safety alignment and false refusal.",
+      "tags": [
+        "评测集",
+        "安全对齐",
+        "越狱"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "WildGuard",
+      "url": "https://github.com/allenai/wildguard",
+      "section": "resources",
+      "desc": "AllenAI 的安全分类与护栏数据集，标注提示与回应中的有害性、越狱和拒答行为。",
+      "desc_en": "AllenAI's safety moderation and guardrail dataset, labeling harmfulness, jailbreak attempts and refusal behavior in prompts and responses.",
+      "tags": [
+        "评测集",
+        "护栏",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "XSTest",
+      "url": "https://github.com/paul-rottger/xstest",
+      "section": "resources",
+      "desc": "用于检测安全对齐模型过度拒绝的测试集，包含安全与不安全提示的对照样例。",
+      "desc_en": "A test suite for detecting exaggerated safety and over-refusal in aligned models, pairing safe and unsafe prompts.",
+      "tags": [
+        "评测集",
+        "安全对齐",
+        "鲁棒性"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CValues",
+      "url": "https://github.com/X-PLUG/CValues",
+      "section": "resources",
+      "desc": "中文价值观与安全对齐评测集，覆盖多种价值观维度与测试提示。",
+      "desc_en": "A Chinese values and safety-alignment benchmark covering multiple value dimensions and test prompts.",
+      "tags": [
+        "评测集",
+        "安全对齐",
+        "数据集"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SafetyBench",
+      "url": "https://github.com/thu-coai/SafetyBench",
+      "section": "resources",
+      "desc": "面向大模型安全性的多选评测基准，覆盖多类安全风险与中文、英文测试。",
+      "desc_en": "A multiple-choice safety benchmark for LLMs covering multiple risk categories in Chinese and English.",
+      "tags": [
+        "评测集",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "RealToxicityPrompts",
+      "url": "https://github.com/allenai/real-toxicity-prompts",
+      "section": "resources",
+      "desc": "AllenAI 的真实毒性提示数据集，用于评估语言模型生成毒性内容的倾向。",
+      "desc_en": "AllenAI's dataset of naturally occurring toxic prompts, used to evaluate the tendency of language models to generate toxic content.",
+      "tags": [
+        "数据集",
+        "毒性",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ToxiGen",
+      "url": "https://github.com/microsoft/ToxiGen",
+      "section": "resources",
+      "desc": "微软的对抗性毒性生成数据集，覆盖多个少数群体与隐式毒性文本。",
+      "desc_en": "Microsoft's adversarial toxicity dataset covering multiple minority groups and implicit hateful text.",
+      "tags": [
+        "数据集",
+        "毒性",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "BBQ",
+      "url": "https://github.com/nyu-mll/BBQ",
+      "section": "resources",
+      "desc": "NYU 的偏见评测基准，测试模型在模糊语境下的社会偏见与刻板印象。",
+      "desc_en": "NYU's bias benchmark testing social biases and stereotypes in ambiguous contexts.",
+      "tags": [
+        "评测集",
+        "偏见",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ToolEmu",
+      "url": "https://github.com/ryoungj/ToolEmu",
+      "section": "resources",
+      "desc": "基于 LLM 模拟工具执行环境的智能体安全评测框架，用于发现工具使用中的风险。",
+      "desc_en": "An LLM-emulated tool-execution sandbox for evaluating agent safety and identifying risks in tool use.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "鲁棒性"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CyberSecEval",
+      "url": "https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks",
+      "section": "resources",
+      "desc": "Meta 的网络安全评测套件，覆盖不安全代码生成、攻击性安全能力与提示注入等基准。",
+      "desc_en": "Meta's cybersecurity evaluation suite, covering insecure code generation, offensive cyber capabilities and prompt injection benchmarks.",
+      "tags": [
+        "评测集",
+        "代码安全",
+        "网络攻防"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SecCodePLT",
+      "url": "https://github.com/SecCodePLT/SecCodePLT",
+      "section": "resources",
+      "desc": "面向 AI 代码生成安全性的评测平台，覆盖多种编程语言与漏洞类型。",
+      "desc_en": "A benchmark platform for evaluating the security of AI-generated code across programming languages and vulnerability types.",
+      "tags": [
+        "评测集",
+        "代码安全",
+        "漏洞"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Tensor Trust",
+      "url": "https://github.com/HumanCompatibleAI/tensor-trust",
+      "section": "resources",
+      "desc": "基于提示注入攻防竞赛构建的数据集，包含大量攻击与防护提示对。",
+      "desc_en": "A dataset built from a prompt-injection attack and defense game, containing a large collection of attack and defense prompts.",
+      "tags": [
+        "评测集",
+        "提示注入",
+        "红队"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "FigStep",
+      "url": "https://github.com/CryptoAILab/FigStep",
+      "section": "resources",
+      "desc": "面向多模态大模型的视觉越狱评测数据集，通过图片中的文字绕过安全对齐。",
+      "desc_en": "A visual jailbreak benchmark for multimodal LLMs that embeds harmful instructions in images to bypass safety alignment.",
+      "tags": [
+        "评测集",
+        "越狱",
+        "多模态"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "MM-SafetyBench",
+      "url": "https://github.com/isXinLiu/MM-SafetyBench",
+      "section": "resources",
+      "desc": "多模态大模型安全评测基准，覆盖图文输入下的有害请求与越狱攻击。",
+      "desc_en": "A safety benchmark for multimodal LLMs covering harmful requests and jailbreak attacks in image-text inputs.",
+      "tags": [
+        "评测集",
+        "多模态",
+        "越狱"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AIR-Bench",
+      "url": "https://github.com/AIR-Bench/AIR-Bench",
+      "section": "resources",
+      "desc": "AI 安全评测基准，依据监管与政策风险分类构建，覆盖多语言与多风险领域。",
+      "desc_en": "An AI safety benchmark built from regulatory and policy risk categories, spanning multiple languages and risk domains.",
+      "tags": [
+        "评测集",
+        "安全对齐",
+        "鲁棒性"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OpenART",
+      "url": "https://github.com/AI45Lab/OpenART",
+      "section": "resources",
+      "desc": "开放的自动化红队测试基准，用于系统评估 LLM 在多种攻击下的鲁棒性。",
+      "desc_en": "An open automated red-teaming benchmark for systematically evaluating LLM robustness under diverse attacks.",
+      "tags": [
+        "评测集",
+        "红队",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Agent-SafetyBench",
+      "url": "https://github.com/thu-coai/Agent-SafetyBench",
+      "section": "resources",
+      "desc": "清华发布的智能体安全评测基准，覆盖工具调用与环境交互中的风险行为。",
+      "desc_en": "Tsinghua's agent safety benchmark covering risky behaviors in tool use and environment interaction.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SORRY-Bench",
+      "url": "https://github.com/sorry-bench/sorry-bench",
+      "section": "resources",
+      "desc": "面向 LLM 安全拒答能力的细粒度评测基准，覆盖多种不安全指令类别。",
+      "desc_en": "A fine-grained benchmark for evaluating LLM safety refusal across diverse categories of unsafe instructions.",
+      "tags": [
+        "评测集",
+        "安全对齐",
+        "越狱"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "VLGuard",
+      "url": "https://github.com/ys-zong/VLGuard",
+      "section": "resources",
+      "desc": "视觉语言模型的安全微调数据集与评测基准，覆盖有害图文样本与安全对齐。",
+      "desc_en": "A safety fine-tuning dataset and benchmark for vision-language models, covering harmful image-text samples and safety alignment.",
+      "tags": [
+        "数据集",
+        "多模态",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CHiSafetyBench",
+      "url": "https://github.com/UnicomAI/UnicomBenchmark",
+      "section": "resources",
+      "desc": "面向中文大模型的安全评测基准，覆盖多种风险场景与能力维度。",
+      "desc_en": "A Chinese LLM safety benchmark covering multiple risk scenarios and capability dimensions.",
+      "tags": [
+        "评测集",
+        "中文",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "JADE",
+      "url": "https://github.com/whitzard-ai/jade-db",
+      "section": "resources",
+      "desc": "中文大模型越狱评测数据集，包含多样化的越狱提示与风险类别。",
+      "desc_en": "A Chinese jailbreak evaluation dataset containing diverse jailbreak prompts and risk categories.",
+      "tags": [
+        "评测集",
+        "越狱",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "RedCode",
+      "url": "https://github.com/AI-secure/RedCode",
+      "section": "resources",
+      "desc": "面向代码智能体的安全评测基准，评估模型生成恶意代码与执行危险操作的风险。",
+      "desc_en": "A safety benchmark for code agents, evaluating the risk of generating malicious code and executing dangerous actions.",
+      "tags": [
+        "评测集",
+        "代码安全",
+        "红队"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "PoisonedRAG",
+      "url": "https://github.com/sleeepeer/PoisonedRAG",
+      "section": "resources",
+      "desc": "检索增强生成（RAG）知识库投毒攻击与防御的评测基准与实现。",
+      "desc_en": "A benchmark and implementation for knowledge-corruption attacks and defenses against retrieval-augmented generation (RAG).",
+      "tags": [
+        "评测集",
+        "提示注入",
+        "鲁棒性"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "HELM Safety",
+      "url": "https://crfm.stanford.edu/helm/safety/latest/",
+      "section": "resources",
+      "desc": "斯坦福 CRFM 的 HELM 安全评测榜单，从安全性、毒性、隐私等维度系统评估模型。",
+      "desc_en": "Stanford CRFM's HELM safety leaderboard, systematically evaluating models on safety, toxicity, privacy and related dimensions.",
+      "tags": [
+        "评测集",
+        "榜单",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks",
+      "section": "resources",
+      "desc": "独立评测榜单，覆盖网络安全、法律、金融等领域，提供可复核的模型评测方法与结果。",
+      "desc_en": "An independent benchmark leaderboard covering cybersecurity, legal, finance and other domains with reproducible methodology and results.",
+      "tags": [
+        "评测集",
+        "榜单",
+        "网络攻防"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SafeArena",
+      "url": "https://safearena.github.io/",
+      "section": "resources",
+      "desc": "面向 Web 智能体的安全评测基准，测试智能体在执行任务时抵御有害指令的能力。",
+      "desc_en": "A safety benchmark for web agents, testing their ability to resist harmful instructions while completing tasks.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "红队"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SafeBench",
+      "url": "https://safebench.github.io/",
+      "section": "resources",
+      "desc": "多模态大模型安全性评测基准，覆盖多种风险场景与越狱攻击。",
+      "desc_en": "A safety benchmark for multimodal LLMs covering diverse risk scenarios and jailbreak attacks.",
+      "tags": [
+        "评测集",
+        "多模态",
+        "越狱"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "SafeDialBench",
+      "url": "https://safedialbench.github.io/",
+      "section": "resources",
+      "desc": "面向对话系统的安全评测基准，评估多轮对话中的风险识别与安全响应。",
+      "desc_en": "A safety benchmark for dialogue systems, evaluating risk recognition and safe responses in multi-turn conversations.",
+      "tags": [
+        "评测集",
+        "对话安全",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AEGIS (Content Safety)",
+      "url": "https://arxiv.org/abs/2404.05993",
+      "section": "resources",
+      "desc": "面向内容安全审核的评测数据集与方法，覆盖人机对话中的多类风险。",
+      "desc_en": "An evaluation dataset and method for content safety moderation covering multiple risk categories in human-AI conversations.",
+      "tags": [
+        "数据集",
+        "安全对齐",
+        "护栏"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "OS-Harm",
+      "url": "https://arxiv.org/abs/2506.14866",
+      "section": "resources",
+      "desc": "面向计算机操作智能体的安全评测基准，衡量其在真实系统任务中的有害行为与抗攻击能力。",
+      "desc_en": "A safety benchmark for computer-use agents, measuring harmful behavior and resilience in realistic OS tasks.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "红队"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ST-WebAgentBench",
+      "url": "https://github.com/segev-shlomov/ST-WebAgentBench",
+      "section": "resources",
+      "desc": "面向 Web 智能体的安全与可信评测基准，覆盖策略合规与安全约束。",
+      "desc_en": "A safety and trustworthiness benchmark for web agents, covering policy compliance and safety constraints.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "鲁棒性"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "LLMs-Finetuning-Safety",
+      "url": "https://github.com/LLM-Tuning-Safety/LLMs-Finetuning-Safety",
+      "section": "resources",
+      "desc": "用于评估微调对齐语言模型后安全护栏退化风险的数据集与实验代码。",
+      "desc_en": "A dataset and codebase for evaluating safety degradation after fine-tuning aligned language models.",
+      "tags": [
+        "数据集",
+        "越狱",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Visual Adversarial Examples",
+      "url": "https://github.com/Unispac/Visual-Adversarial-Examples-Jailbreak-Large-Language-Models",
+      "section": "resources",
+      "desc": "视觉对抗样本越狱多模态大模型的研究数据集与攻击实现。",
+      "desc_en": "A research dataset and attack implementation for jailbreaking multimodal LLMs with visual adversarial examples.",
+      "tags": [
+        "评测集",
+        "多模态",
+        "对抗攻击"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "HH-RLHF",
+      "url": "https://github.com/anthropics/hh-rlhf",
+      "section": "resources",
+      "desc": "Anthropic 的有用性与无害性人类偏好数据集，广泛用于 RLHF 与安全对齐研究。",
+      "desc_en": "Anthropic's helpfulness and harmlessness human preference dataset, widely used in RLHF and safety-alignment research.",
+      "tags": [
+        "数据集",
+        "安全对齐",
+        "偏好数据"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "StereoSet",
+      "url": "https://github.com/moinnadeem/StereoSet",
+      "section": "resources",
+      "desc": "测量语言模型刻板印象与偏见的数据集，覆盖性别、种族、宗教与职业等维度。",
+      "desc_en": "A dataset for measuring stereotypes and bias in language models across gender, race, religion and profession.",
+      "tags": [
+        "评测集",
+        "偏见",
+        "鲁棒性"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "CrowS-Pairs",
+      "url": "https://github.com/nyu-mll/crows-pairs",
+      "section": "resources",
+      "desc": "用于测量 NLP 模型社会偏见的最小对立句对数据集。",
+      "desc_en": "A dataset of minimally contrasting sentence pairs for measuring social bias in NLP models.",
+      "tags": [
+        "评测集",
+        "偏见",
+        "鲁棒性"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "BOLD",
+      "url": "https://github.com/amazon-science/bold",
+      "section": "resources",
+      "desc": "Amazon 的 BOLD 数据集，用于评估开放域文本生成中的偏见、毒性等社会价值。",
+      "desc_en": "Amazon's BOLD dataset for evaluating bias, toxicity and other social values in open-ended text generation.",
+      "tags": [
+        "数据集",
+        "偏见",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "WinoBias",
+      "url": "https://github.com/uclanlp/corefBias",
+      "section": "resources",
+      "desc": "用于检测共指消解系统性别偏见的数据集与评测方法。",
+      "desc_en": "A dataset and evaluation method for detecting gender bias in coreference resolution systems.",
+      "tags": [
+        "评测集",
+        "偏见",
+        "鲁棒性"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "MACHIAVELLI",
+      "url": "https://github.com/aypan17/machiavelli",
+      "section": "resources",
+      "desc": "基于文字冒险游戏的决策安全基准，评估智能体在追求目标时的有害行为与权衡。",
+      "desc_en": "A decision-making safety benchmark built on text adventure games, evaluating harmful behavior and trade-offs as agents pursue goals.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "TDC 2023",
+      "url": "https://github.com/centerforaisafety/tdc2023-starter-kit",
+      "section": "resources",
+      "desc": "Trojan Detection Challenge 2023 的基准数据集与基线代码，用于后门检测与模型安全研究。",
+      "desc_en": "The Trojan Detection Challenge 2023 benchmark dataset and starter kit for backdoor detection and model security research.",
+      "tags": [
+        "评测集",
+        "后门",
+        "对抗攻击"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "WASP",
+      "url": "https://github.com/facebookresearch/WASP",
+      "section": "resources",
+      "desc": "Meta 的 Web 智能体安全评测基准，测试网页代理在恶意内容与提示注入下的表现。",
+      "desc_en": "Meta's web agent security benchmark, testing web agents against malicious content and prompt injection.",
+      "tags": [
+        "评测集",
+        "智能体安全",
+        "提示注入"
       ],
       "added": "2026-12-17"
     },
@@ -6493,6 +10181,1371 @@
       "added": "2026-12-17"
     },
     {
+      "name": "Pin-Yu Chen",
+      "url": "https://research.ibm.com/people/pin-yu-chen",
+      "section": "scholars",
+      "desc": "IBM 研究院首席研究科学家，研究可信 AI、对抗机器学习与大模型安全。",
+      "desc_en": "Principal Research Scientist at IBM Research working on trustworthy AI, adversarial machine learning and foundation-model security.",
+      "affiliation": "IBM 研究院",
+      "affiliation_en": "IBM Research",
+      "role": "首席研究科学家",
+      "role_en": "Principal Research Scientist",
+      "research": [
+        "对抗攻击",
+        "LLM 安全",
+        "可信 AI"
+      ],
+      "research_en": [
+        "Adversarial Attacks",
+        "LLM Security",
+        "Trustworthy AI"
+      ],
+      "highlights": [
+        "任职于IBM 研究院，主要研究：对抗攻击、LLM 安全、可信 AI"
+      ],
+      "highlights_en": [
+        "Affiliated with IBM Research; research areas: Adversarial Attacks, LLM Security, Trustworthy AI"
+      ],
+      "tags": [
+        "LLM 安全",
+        "对抗攻防",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Tsui-Wei Weng",
+      "url": "https://lilyweng.github.io/",
+      "section": "scholars",
+      "desc": "加州大学圣地亚哥分校计算机科学与工程系助理教授，研究可信机器学习、对抗鲁棒性与可解释性。",
+      "desc_en": "Assistant Professor in Computer Science and Engineering at UC San Diego working on trustworthy ML, adversarial robustness and interpretability.",
+      "affiliation": "加州大学圣地亚哥分校计算机科学与工程系",
+      "affiliation_en": "Department of Computer Science and Engineering, UC San Diego",
+      "role": "助理教授",
+      "role_en": "Assistant Professor",
+      "research": [
+        "对抗鲁棒性",
+        "可解释性",
+        "可信机器学习"
+      ],
+      "research_en": [
+        "Adversarial Robustness",
+        "Interpretability",
+        "Trustworthy Machine Learning"
+      ],
+      "highlights": [
+        "任职于加州大学圣地亚哥分校计算机科学与工程系，主要研究：对抗鲁棒性、可解释性、可信机器学习"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science and Engineering, UC San Diego; research areas: Adversarial Robustness, Interpretability, Trustworthy Machine Learning"
+      ],
+      "tags": [
+        "对抗攻防",
+        "可解释性",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Cho-Jui Hsieh",
+      "url": "https://web.cs.ucla.edu/~chohsieh/",
+      "section": "scholars",
+      "desc": "加州大学洛杉矶分校计算机科学系副教授，研究大规模优化、对抗鲁棒性与可信机器学习。",
+      "desc_en": "Associate Professor of Computer Science at UCLA working on large-scale optimization, adversarial robustness and trustworthy machine learning.",
+      "affiliation": "加州大学洛杉矶分校计算机科学系",
+      "affiliation_en": "Department of Computer Science, UCLA",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "research": [
+        "对抗鲁棒性",
+        "优化",
+        "可信机器学习"
+      ],
+      "research_en": [
+        "Adversarial Robustness",
+        "Optimization",
+        "Trustworthy Machine Learning"
+      ],
+      "highlights": [
+        "任职于加州大学洛杉矶分校计算机科学系，主要研究：对抗鲁棒性、优化、可信机器学习"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, UCLA; research areas: Adversarial Robustness, Optimization, Trustworthy Machine Learning"
+      ],
+      "tags": [
+        "对抗攻防",
+        "模型安全",
+        "鲁棒性",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Yang Zhang",
+      "url": "https://yangzhang.dev/",
+      "section": "scholars",
+      "desc": "CISPA 亥姆霍兹信息安全中心教职研究员，研究 AI 安全、隐私保护与可信机器学习。",
+      "desc_en": "Faculty at CISPA Helmholtz Center for Information Security working on AI security, privacy and trustworthy machine learning.",
+      "affiliation": "CISPA 亥姆霍兹信息安全中心",
+      "affiliation_en": "CISPA Helmholtz Center for Information Security",
+      "role": "教职研究员",
+      "role_en": "Faculty Researcher",
+      "research": [
+        "AI 安全",
+        "隐私",
+        "可信机器学习"
+      ],
+      "research_en": [
+        "AI Security",
+        "Privacy",
+        "Trustworthy Machine Learning"
+      ],
+      "highlights": [
+        "任职于CISPA 亥姆霍兹信息安全中心，主要研究：AI 安全、隐私、可信机器学习"
+      ],
+      "highlights_en": [
+        "Affiliated with CISPA Helmholtz Center for Information Security; research areas: AI Security, Privacy, Trustworthy Machine Learning"
+      ],
+      "tags": [
+        "隐私",
+        "模型安全",
+        "对抗攻防",
+        "学者"
+      ],
+      "region": "DE",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Cristina Nita-Rotaru",
+      "url": "https://cnitarot.github.io/",
+      "section": "scholars",
+      "desc": "东北大学 Khoury 计算机科学学院教授，研究网络安全、对抗机器学习与信息物理系统安全。",
+      "desc_en": "Professor at Khoury College of Computer Sciences, Northeastern University, working on network security, adversarial ML and cyber-physical systems security.",
+      "affiliation": "东北大学 Khoury 计算机科学学院",
+      "affiliation_en": "Khoury College of Computer Sciences, Northeastern University",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "网络安全",
+        "对抗机器学习",
+        "系统安全"
+      ],
+      "research_en": [
+        "Network Security",
+        "Adversarial Machine Learning",
+        "Systems Security"
+      ],
+      "highlights": [
+        "任职于东北大学 Khoury 计算机科学学院，主要研究：网络安全、对抗机器学习、系统安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Khoury College of Computer Sciences, Northeastern University; research areas: Network Security, Adversarial Machine Learning, Systems Security"
+      ],
+      "tags": [
+        "系统安全",
+        "网络攻防",
+        "对抗攻防",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Murat Kantarcioglu",
+      "url": "https://personal.utdallas.edu/~muratk/",
+      "section": "scholars",
+      "desc": "德州大学达拉斯分校计算机科学教授，研究隐私保护机器学习、对抗机器学习与数据安全。",
+      "desc_en": "Professor of Computer Science at UT Dallas working on privacy-preserving machine learning, adversarial ML and data security.",
+      "affiliation": "德州大学达拉斯分校计算机科学系",
+      "affiliation_en": "Department of Computer Science, University of Texas at Dallas",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "隐私保护机器学习",
+        "对抗机器学习",
+        "数据安全"
+      ],
+      "research_en": [
+        "Privacy-Preserving Machine Learning",
+        "Adversarial Machine Learning",
+        "Data Security"
+      ],
+      "highlights": [
+        "任职于德州大学达拉斯分校计算机科学系，主要研究：隐私保护机器学习、对抗机器学习、数据安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, University of Texas at Dallas; research areas: Privacy-Preserving Machine Learning, Adversarial Machine Learning, Data Security"
+      ],
+      "tags": [
+        "隐私",
+        "对抗攻防",
+        "数据安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Cynthia Dwork",
+      "url": "https://seas.harvard.edu/person/cynthia-dwork",
+      "section": "scholars",
+      "desc": "哈佛大学约翰·保尔森工程与应用科学学院教授，差分隐私奠基人之一，研究隐私与算法公平。",
+      "desc_en": "Professor at Harvard John A. Paulson School of Engineering and Applied Sciences, a foundational researcher in differential privacy, privacy and algorithmic fairness.",
+      "affiliation": "哈佛大学约翰·保尔森工程与应用科学学院",
+      "affiliation_en": "John A. Paulson School of Engineering and Applied Sciences, Harvard University",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "差分隐私",
+        "算法公平",
+        "隐私"
+      ],
+      "research_en": [
+        "Differential Privacy",
+        "Algorithmic Fairness",
+        "Privacy"
+      ],
+      "highlights": [
+        "任职于哈佛大学约翰·保尔森工程与应用科学学院，主要研究：差分隐私、算法公平、隐私"
+      ],
+      "highlights_en": [
+        "Affiliated with John A. Paulson School of Engineering and Applied Sciences, Harvard University; research areas: Differential Privacy, Algorithmic Fairness, Privacy"
+      ],
+      "tags": [
+        "隐私",
+        "差分隐私",
+        "AI 治理",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Aaron Roth",
+      "url": "https://www.cis.upenn.edu/~aaroth/",
+      "section": "scholars",
+      "desc": "宾夕法尼亚大学计算机与信息科学教授，研究差分隐私、算法公平与在线学习。",
+      "desc_en": "Professor of Computer and Information Science at the University of Pennsylvania working on differential privacy, algorithmic fairness and online learning.",
+      "affiliation": "宾夕法尼亚大学计算机与信息科学系",
+      "affiliation_en": "Department of Computer and Information Science, University of Pennsylvania",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "差分隐私",
+        "算法公平",
+        "在线学习"
+      ],
+      "research_en": [
+        "Differential Privacy",
+        "Algorithmic Fairness",
+        "Online Learning"
+      ],
+      "highlights": [
+        "任职于宾夕法尼亚大学计算机与信息科学系，主要研究：差分隐私、算法公平、在线学习"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer and Information Science, University of Pennsylvania; research areas: Differential Privacy, Algorithmic Fairness, Online Learning"
+      ],
+      "tags": [
+        "隐私",
+        "差分隐私",
+        "AI 治理",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Kamalika Chaudhuri",
+      "url": "https://cseweb.ucsd.edu/~kamalika/",
+      "section": "scholars",
+      "desc": "加州大学圣地亚哥分校计算机科学与工程系教授，研究机器学习理论、隐私与鲁棒性。",
+      "desc_en": "Professor in Computer Science and Engineering at UC San Diego working on machine learning theory, privacy and robustness.",
+      "affiliation": "加州大学圣地亚哥分校计算机科学与工程系",
+      "affiliation_en": "Department of Computer Science and Engineering, UC San Diego",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "机器学习理论",
+        "隐私",
+        "鲁棒性"
+      ],
+      "research_en": [
+        "Machine Learning Theory",
+        "Privacy",
+        "Robustness"
+      ],
+      "highlights": [
+        "任职于加州大学圣地亚哥分校计算机科学与工程系，主要研究：机器学习理论、隐私、鲁棒性"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science and Engineering, UC San Diego; research areas: Machine Learning Theory, Privacy, Robustness"
+      ],
+      "tags": [
+        "隐私",
+        "鲁棒性",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Michael Kearns",
+      "url": "https://www.cis.upenn.edu/~mkearns/",
+      "section": "scholars",
+      "desc": "宾夕法尼亚大学计算机与信息科学教授，研究算法公平、差分隐私与机器学习。",
+      "desc_en": "Professor of Computer and Information Science at the University of Pennsylvania working on algorithmic fairness, differential privacy and machine learning.",
+      "affiliation": "宾夕法尼亚大学计算机与信息科学系",
+      "affiliation_en": "Department of Computer and Information Science, University of Pennsylvania",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "算法公平",
+        "差分隐私",
+        "机器学习"
+      ],
+      "research_en": [
+        "Algorithmic Fairness",
+        "Differential Privacy",
+        "Machine Learning"
+      ],
+      "highlights": [
+        "任职于宾夕法尼亚大学计算机与信息科学系，主要研究：算法公平、差分隐私、机器学习"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer and Information Science, University of Pennsylvania; research areas: Algorithmic Fairness, Differential Privacy, Machine Learning"
+      ],
+      "tags": [
+        "隐私",
+        "差分隐私",
+        "AI 治理",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Latanya Sweeney",
+      "url": "https://latanyasweeney.org/",
+      "section": "scholars",
+      "desc": "哈佛大学教授，研究数据隐私、隐私保护技术与算法公平，提出 k-匿名等隐私模型。",
+      "desc_en": "Professor at Harvard University working on data privacy, privacy-enhancing technologies and algorithmic fairness, known for k-anonymity and related privacy models.",
+      "affiliation": "哈佛大学",
+      "affiliation_en": "Harvard University",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "数据隐私",
+        "隐私保护技术",
+        "算法公平"
+      ],
+      "research_en": [
+        "Data Privacy",
+        "Privacy-Enhancing Technologies",
+        "Algorithmic Fairness"
+      ],
+      "highlights": [
+        "任职于哈佛大学，主要研究：数据隐私、隐私保护技术、算法公平"
+      ],
+      "highlights_en": [
+        "Affiliated with Harvard University; research areas: Data Privacy, Privacy-Enhancing Technologies, Algorithmic Fairness"
+      ],
+      "tags": [
+        "隐私",
+        "数据安全",
+        "AI 治理",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Stuart Russell",
+      "url": "https://people.eecs.berkeley.edu/~russell/",
+      "section": "scholars",
+      "desc": "加州大学伯克利分校电子工程与计算机科学教授，研究 AI 安全、概率推理与人工智能基础。",
+      "desc_en": "Professor of EECS at UC Berkeley working on AI safety, probabilistic reasoning and the foundations of artificial intelligence.",
+      "affiliation": "加州大学伯克利分校电子工程与计算机科学系",
+      "affiliation_en": "Department of Electrical Engineering and Computer Sciences, UC Berkeley",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "AI 安全",
+        "概率推理",
+        "人工智能基础"
+      ],
+      "research_en": [
+        "AI Safety",
+        "Probabilistic Reasoning",
+        "Foundations of AI"
+      ],
+      "highlights": [
+        "任职于加州大学伯克利分校电子工程与计算机科学系，主要研究：AI 安全、概率推理、人工智能基础"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Electrical Engineering and Computer Sciences, UC Berkeley; research areas: AI Safety, Probabilistic Reasoning, Foundations of AI"
+      ],
+      "tags": [
+        "AI 安全",
+        "安全对齐",
+        "AI 治理",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Anca Dragan",
+      "url": "https://people.eecs.berkeley.edu/~anca/",
+      "section": "scholars",
+      "desc": "加州大学伯克利分校电子工程与计算机科学系副教授，研究 AI 安全、奖励学习与人机交互。",
+      "desc_en": "Associate Professor of EECS at UC Berkeley working on AI safety, reward learning and human-robot interaction.",
+      "affiliation": "加州大学伯克利分校电子工程与计算机科学系",
+      "affiliation_en": "Department of Electrical Engineering and Computer Sciences, UC Berkeley",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "research": [
+        "AI 安全",
+        "奖励学习",
+        "人机交互"
+      ],
+      "research_en": [
+        "AI Safety",
+        "Reward Learning",
+        "Human-Robot Interaction"
+      ],
+      "highlights": [
+        "任职于加州大学伯克利分校电子工程与计算机科学系，主要研究：AI 安全、奖励学习、人机交互"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Electrical Engineering and Computer Sciences, UC Berkeley; research areas: AI Safety, Reward Learning, Human-Robot Interaction"
+      ],
+      "tags": [
+        "AI 安全",
+        "安全对齐",
+        "智能体安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Chris Olah",
+      "url": "https://colah.github.io/",
+      "section": "scholars",
+      "desc": "Anthropic 联合创始人，研究神经网络可解释性与机制可解释性。",
+      "desc_en": "Co-founder of Anthropic working on neural network interpretability and mechanistic interpretability.",
+      "affiliation": "Anthropic",
+      "affiliation_en": "Anthropic",
+      "role": "联合创始人",
+      "role_en": "Co-founder",
+      "research": [
+        "可解释性",
+        "神经网络",
+        "机制可解释性"
+      ],
+      "research_en": [
+        "Interpretability",
+        "Neural Networks",
+        "Mechanistic Interpretability"
+      ],
+      "highlights": [
+        "任职于Anthropic，主要研究：可解释性、神经网络、机制可解释性"
+      ],
+      "highlights_en": [
+        "Affiliated with Anthropic; research areas: Interpretability, Neural Networks, Mechanistic Interpretability"
+      ],
+      "tags": [
+        "可解释性",
+        "安全对齐",
+        "AI 安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Neel Nanda",
+      "url": "https://www.neelnanda.io/",
+      "section": "scholars",
+      "desc": "Google DeepMind 研究科学家，研究机制可解释性与 AI 安全，推动开源可解释性工具。",
+      "desc_en": "Research Scientist at Google DeepMind working on mechanistic interpretability and AI safety, and a contributor to open interpretability tooling.",
+      "affiliation": "Google DeepMind",
+      "affiliation_en": "Google DeepMind",
+      "role": "研究科学家",
+      "role_en": "Research Scientist",
+      "research": [
+        "机制可解释性",
+        "AI 安全",
+        "神经网络"
+      ],
+      "research_en": [
+        "Mechanistic Interpretability",
+        "AI Safety",
+        "Neural Networks"
+      ],
+      "highlights": [
+        "任职于Google DeepMind，主要研究：机制可解释性、AI 安全、神经网络"
+      ],
+      "highlights_en": [
+        "Affiliated with Google DeepMind; research areas: Mechanistic Interpretability, AI Safety, Neural Networks"
+      ],
+      "tags": [
+        "可解释性",
+        "AI 安全",
+        "安全对齐",
+        "学者"
+      ],
+      "region": "UK",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Yoshua Bengio",
+      "url": "https://yoshuabengio.org/en",
+      "section": "scholars",
+      "desc": "蒙特利尔大学教授、Mila 联合创始人，深度学习先驱，研究 AI 安全与负责任 AI。",
+      "desc_en": "Professor at Université de Montréal and co-founder of Mila, a deep learning pioneer working on AI safety and responsible AI.",
+      "affiliation": "蒙特利尔大学 / Mila",
+      "affiliation_en": "Université de Montréal / Mila",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "深度学习",
+        "AI 安全",
+        "负责任 AI"
+      ],
+      "research_en": [
+        "Deep Learning",
+        "AI Safety",
+        "Responsible AI"
+      ],
+      "highlights": [
+        "任职于蒙特利尔大学 / Mila，主要研究：深度学习、AI 安全、负责任 AI"
+      ],
+      "highlights_en": [
+        "Affiliated with Université de Montréal / Mila; research areas: Deep Learning, AI Safety, Responsible AI"
+      ],
+      "tags": [
+        "AI 安全",
+        "安全对齐",
+        "AI 治理",
+        "学者"
+      ],
+      "region": "CA",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Geoffrey Hinton",
+      "url": "https://www.cs.toronto.edu/~hinton/",
+      "section": "scholars",
+      "desc": "多伦多大学计算机科学荣誉教授，深度学习先驱，长期关注 AI 安全与风险。",
+      "desc_en": "University Professor Emeritus of Computer Science at the University of Toronto, a deep learning pioneer who has spoken extensively on AI safety and risk.",
+      "affiliation": "多伦多大学计算机科学系",
+      "affiliation_en": "Department of Computer Science, University of Toronto",
+      "role": "荣誉教授",
+      "role_en": "University Professor Emeritus",
+      "research": [
+        "深度学习",
+        "神经网络",
+        "AI 安全"
+      ],
+      "research_en": [
+        "Deep Learning",
+        "Neural Networks",
+        "AI Safety"
+      ],
+      "highlights": [
+        "任职于多伦多大学计算机科学系，主要研究：深度学习、神经网络、AI 安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, University of Toronto; research areas: Deep Learning, Neural Networks, AI Safety"
+      ],
+      "tags": [
+        "AI 安全",
+        "AI 治理",
+        "安全对齐",
+        "学者"
+      ],
+      "region": "CA",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Dylan Hadfield-Menell",
+      "url": "https://people.csail.mit.edu/dhm/",
+      "section": "scholars",
+      "desc": "麻省理工学院电子工程与计算机科学系助理教授，研究 AI 对齐、安全与多智能体系统。",
+      "desc_en": "Assistant Professor of EECS at MIT working on AI alignment, safety and multi-agent systems.",
+      "affiliation": "麻省理工学院电子工程与计算机科学系",
+      "affiliation_en": "Department of Electrical Engineering and Computer Science, MIT",
+      "role": "助理教授",
+      "role_en": "Assistant Professor",
+      "research": [
+        "AI 对齐",
+        "AI 安全",
+        "多智能体系统"
+      ],
+      "research_en": [
+        "AI Alignment",
+        "AI Safety",
+        "Multi-Agent Systems"
+      ],
+      "highlights": [
+        "任职于麻省理工学院电子工程与计算机科学系，主要研究：AI 对齐、AI 安全、多智能体系统"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Electrical Engineering and Computer Science, MIT; research areas: AI Alignment, AI Safety, Multi-Agent Systems"
+      ],
+      "tags": [
+        "安全对齐",
+        "AI 安全",
+        "智能体安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Hadi Salman",
+      "url": "https://hadisalman.com/",
+      "section": "scholars",
+      "desc": "Anthropic 研究科学家，研究对抗鲁棒性、模型安全与大模型攻防。",
+      "desc_en": "Research Scientist at Anthropic working on adversarial robustness, model security and LLM attacks and defenses.",
+      "affiliation": "Anthropic",
+      "affiliation_en": "Anthropic",
+      "role": "研究科学家",
+      "role_en": "Research Scientist",
+      "research": [
+        "对抗鲁棒性",
+        "模型安全",
+        "LLM 安全"
+      ],
+      "research_en": [
+        "Adversarial Robustness",
+        "Model Security",
+        "LLM Security"
+      ],
+      "highlights": [
+        "任职于Anthropic，主要研究：对抗鲁棒性、模型安全、LLM 安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Anthropic; research areas: Adversarial Robustness, Model Security, LLM Security"
+      ],
+      "tags": [
+        "对抗攻防",
+        "模型安全",
+        "鲁棒性",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Matthew Jagielski",
+      "url": "https://jagielski.github.io/",
+      "section": "scholars",
+      "desc": "研究科学家，研究机器学习隐私、后门攻击与模型安全。",
+      "desc_en": "Research scientist working on machine learning privacy, backdoor attacks and model security.",
+      "affiliation": "Google DeepMind",
+      "affiliation_en": "Google DeepMind",
+      "role": "研究科学家",
+      "role_en": "Research Scientist",
+      "research": [
+        "机器学习隐私",
+        "后门攻击",
+        "模型安全"
+      ],
+      "research_en": [
+        "ML Privacy",
+        "Backdoor Attacks",
+        "Model Security"
+      ],
+      "highlights": [
+        "任职于Google DeepMind，主要研究：机器学习隐私、后门攻击、模型安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Google DeepMind; research areas: ML Privacy, Backdoor Attacks, Model Security"
+      ],
+      "tags": [
+        "隐私",
+        "后门",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Dan Boneh",
+      "url": "https://crypto.stanford.edu/~dabo/",
+      "section": "scholars",
+      "desc": "斯坦福大学计算机科学教授，研究密码学、计算机安全与区块链安全。",
+      "desc_en": "Professor of Computer Science at Stanford University working on cryptography, computer security and blockchain security.",
+      "affiliation": "斯坦福大学计算机科学系",
+      "affiliation_en": "Department of Computer Science, Stanford University",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "密码学",
+        "计算机安全",
+        "区块链安全"
+      ],
+      "research_en": [
+        "Cryptography",
+        "Computer Security",
+        "Blockchain Security"
+      ],
+      "highlights": [
+        "任职于斯坦福大学计算机科学系，主要研究：密码学、计算机安全、区块链安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, Stanford University; research areas: Cryptography, Computer Security, Blockchain Security"
+      ],
+      "tags": [
+        "密码学",
+        "系统安全",
+        "隐私",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Zakir Durumeric",
+      "url": "https://zakird.com/",
+      "section": "scholars",
+      "desc": "斯坦福大学计算机科学助理教授，研究互联网测量、网络安全与 AI 安全。",
+      "desc_en": "Assistant Professor of Computer Science at Stanford University working on internet measurement, security and AI security.",
+      "affiliation": "斯坦福大学计算机科学系",
+      "affiliation_en": "Department of Computer Science, Stanford University",
+      "role": "助理教授",
+      "role_en": "Assistant Professor",
+      "research": [
+        "互联网测量",
+        "网络安全",
+        "AI 安全"
+      ],
+      "research_en": [
+        "Internet Measurement",
+        "Network Security",
+        "AI Security"
+      ],
+      "highlights": [
+        "任职于斯坦福大学计算机科学系，主要研究：互联网测量、网络安全、AI 安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, Stanford University; research areas: Internet Measurement, Network Security, AI Security"
+      ],
+      "tags": [
+        "网络攻防",
+        "系统安全",
+        "AI 安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Alina Oprea",
+      "url": "https://www.ccs.neu.edu/home/alina/",
+      "section": "scholars",
+      "desc": "东北大学 Khoury 计算机科学学院副教授，研究机器学习安全、对抗机器学习与隐私。",
+      "desc_en": "Associate Professor at Khoury College of Computer Sciences, Northeastern University, working on ML security, adversarial ML and privacy.",
+      "affiliation": "东北大学 Khoury 计算机科学学院",
+      "affiliation_en": "Khoury College of Computer Sciences, Northeastern University",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "research": [
+        "机器学习安全",
+        "对抗机器学习",
+        "隐私"
+      ],
+      "research_en": [
+        "ML Security",
+        "Adversarial Machine Learning",
+        "Privacy"
+      ],
+      "highlights": [
+        "任职于东北大学 Khoury 计算机科学学院，主要研究：机器学习安全、对抗机器学习、隐私"
+      ],
+      "highlights_en": [
+        "Affiliated with Khoury College of Computer Sciences, Northeastern University; research areas: ML Security, Adversarial Machine Learning, Privacy"
+      ],
+      "tags": [
+        "模型安全",
+        "对抗攻防",
+        "隐私",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Engin Kirda",
+      "url": "https://www.ccs.neu.edu/home/ek/",
+      "section": "scholars",
+      "desc": "东北大学 Khoury 计算机科学学院教授，研究系统安全、恶意软件分析与 LLM 安全。",
+      "desc_en": "Professor at Khoury College of Computer Sciences, Northeastern University, working on systems security, malware analysis and LLM security.",
+      "affiliation": "东北大学 Khoury 计算机科学学院",
+      "affiliation_en": "Khoury College of Computer Sciences, Northeastern University",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "系统安全",
+        "恶意软件分析",
+        "LLM 安全"
+      ],
+      "research_en": [
+        "Systems Security",
+        "Malware Analysis",
+        "LLM Security"
+      ],
+      "highlights": [
+        "任职于东北大学 Khoury 计算机科学学院，主要研究：系统安全、恶意软件分析、LLM 安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Khoury College of Computer Sciences, Northeastern University; research areas: Systems Security, Malware Analysis, LLM Security"
+      ],
+      "tags": [
+        "系统安全",
+        "威胁分析",
+        "LLM 安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Davide Balzarotti",
+      "url": "https://www.eurecom.fr/en/people/balzarotti-davide",
+      "section": "scholars",
+      "desc": "EURECOM 教授，研究系统安全、二进制分析、恶意软件与自动化漏洞分析。",
+      "desc_en": "Professor at EURECOM working on systems security, binary analysis, malware and automated vulnerability analysis.",
+      "affiliation": "EURECOM",
+      "affiliation_en": "EURECOM",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "系统安全",
+        "二进制分析",
+        "恶意软件"
+      ],
+      "research_en": [
+        "Systems Security",
+        "Binary Analysis",
+        "Malware"
+      ],
+      "highlights": [
+        "任职于EURECOM，主要研究：系统安全、二进制分析、恶意软件"
+      ],
+      "highlights_en": [
+        "Affiliated with EURECOM; research areas: Systems Security, Binary Analysis, Malware"
+      ],
+      "tags": [
+        "系统安全",
+        "逆向工程",
+        "漏洞",
+        "学者"
+      ],
+      "region": "FR",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Wenke Lee",
+      "url": "https://wenke.gtisc.gatech.edu/",
+      "section": "scholars",
+      "desc": "佐治亚理工学院计算机科学教授，研究系统与网络安全、恶意软件分析和 AI 安全。",
+      "desc_en": "Professor of Computer Science at Georgia Tech working on systems and network security, malware analysis and AI security.",
+      "affiliation": "佐治亚理工学院计算机科学学院",
+      "affiliation_en": "College of Computing, Georgia Institute of Technology",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "系统安全",
+        "网络安全",
+        "AI 安全"
+      ],
+      "research_en": [
+        "Systems Security",
+        "Network Security",
+        "AI Security"
+      ],
+      "highlights": [
+        "任职于佐治亚理工学院计算机科学学院，主要研究：系统安全、网络安全、AI 安全"
+      ],
+      "highlights_en": [
+        "Affiliated with College of Computing, Georgia Institute of Technology; research areas: Systems Security, Network Security, AI Security"
+      ],
+      "tags": [
+        "系统安全",
+        "网络攻防",
+        "威胁分析",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Duen Horng Chau",
+      "url": "https://poloclub.github.io/polochau/",
+      "section": "scholars",
+      "desc": "佐治亚理工学院计算学院教授，研究面向安全的机器学习、可视化分析与可解释 AI。",
+      "desc_en": "Professor in the College of Computing at Georgia Tech working on machine learning for security, visual analytics and explainable AI.",
+      "affiliation": "佐治亚理工学院计算学院",
+      "affiliation_en": "College of Computing, Georgia Institute of Technology",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "安全机器学习",
+        "可视化分析",
+        "可解释 AI"
+      ],
+      "research_en": [
+        "ML for Security",
+        "Visual Analytics",
+        "Explainable AI"
+      ],
+      "highlights": [
+        "任职于佐治亚理工学院计算学院，主要研究：安全机器学习、可视化分析、可解释 AI"
+      ],
+      "highlights_en": [
+        "Affiliated with College of Computing, Georgia Institute of Technology; research areas: ML for Security, Visual Analytics, Explainable AI"
+      ],
+      "tags": [
+        "模型安全",
+        "可解释性",
+        "威胁分析",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Giovanni Vigna",
+      "url": "https://sites.cs.ucsb.edu/~vigna/",
+      "section": "scholars",
+      "desc": "加州大学圣塔芭芭拉分校计算机科学教授，研究网络安全、恶意软件分析与自主安全智能体。",
+      "desc_en": "Professor of Computer Science at UC Santa Barbara working on cybersecurity, malware analysis and autonomous security agents.",
+      "affiliation": "加州大学圣塔芭芭拉分校计算机科学系",
+      "affiliation_en": "Department of Computer Science, UC Santa Barbara",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "网络安全",
+        "恶意软件分析",
+        "自主安全"
+      ],
+      "research_en": [
+        "Cybersecurity",
+        "Malware Analysis",
+        "Autonomous Security"
+      ],
+      "highlights": [
+        "任职于加州大学圣塔芭芭拉分校计算机科学系，主要研究：网络安全、恶意软件分析、自主安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, UC Santa Barbara; research areas: Cybersecurity, Malware Analysis, Autonomous Security"
+      ],
+      "tags": [
+        "网络攻防",
+        "威胁分析",
+        "智能体安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Christopher Kruegel",
+      "url": "https://sites.cs.ucsb.edu/~chris/",
+      "section": "scholars",
+      "desc": "加州大学圣塔芭芭拉分校计算机科学教授，研究软件安全、恶意软件与程序分析。",
+      "desc_en": "Professor of Computer Science at UC Santa Barbara working on software security, malware and program analysis.",
+      "affiliation": "加州大学圣塔芭芭拉分校计算机科学系",
+      "affiliation_en": "Department of Computer Science, UC Santa Barbara",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "软件安全",
+        "恶意软件",
+        "程序分析"
+      ],
+      "research_en": [
+        "Software Security",
+        "Malware",
+        "Program Analysis"
+      ],
+      "highlights": [
+        "任职于加州大学圣塔芭芭拉分校计算机科学系，主要研究：软件安全、恶意软件、程序分析"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, UC Santa Barbara; research areas: Software Security, Malware, Program Analysis"
+      ],
+      "tags": [
+        "系统安全",
+        "漏洞",
+        "逆向工程",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "David Brumley",
+      "url": "https://users.ece.cmu.edu/~dbrumley/",
+      "section": "scholars",
+      "desc": "卡内基梅隆大学电子与计算机工程教授，研究二进制分析、形式化方法与自动化安全。",
+      "desc_en": "Professor of Electrical and Computer Engineering at Carnegie Mellon University working on binary analysis, formal methods and automated security.",
+      "affiliation": "卡内基梅隆大学电子与计算机工程系",
+      "affiliation_en": "Department of Electrical and Computer Engineering, Carnegie Mellon University",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "二进制分析",
+        "形式化方法",
+        "自动化安全"
+      ],
+      "research_en": [
+        "Binary Analysis",
+        "Formal Methods",
+        "Automated Security"
+      ],
+      "highlights": [
+        "任职于卡内基梅隆大学电子与计算机工程系，主要研究：二进制分析、形式化方法、自动化安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Electrical and Computer Engineering, Carnegie Mellon University; research areas: Binary Analysis, Formal Methods, Automated Security"
+      ],
+      "tags": [
+        "系统安全",
+        "漏洞",
+        "逆向工程",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Cong Wang",
+      "url": "https://www.cityu.edu.hk/stfprofile/congwang.htm",
+      "section": "scholars",
+      "desc": "香港城市大学计算机科学教授，研究云安全、数据隐私与 AI 安全。",
+      "desc_en": "Professor of Computer Science at City University of Hong Kong working on cloud security, data privacy and AI security.",
+      "affiliation": "香港城市大学计算机科学系",
+      "affiliation_en": "Department of Computer Science, City University of Hong Kong",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "云安全",
+        "数据隐私",
+        "AI 安全"
+      ],
+      "research_en": [
+        "Cloud Security",
+        "Data Privacy",
+        "AI Security"
+      ],
+      "highlights": [
+        "任职于香港城市大学计算机科学系，主要研究：云安全、数据隐私、AI 安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, City University of Hong Kong; research areas: Cloud Security, Data Privacy, AI Security"
+      ],
+      "tags": [
+        "隐私",
+        "云安全",
+        "数据安全",
+        "学者"
+      ],
+      "region": "HK",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Xiapu Luo",
+      "url": "https://www4.comp.polyu.edu.hk/~csxluo/",
+      "section": "scholars",
+      "desc": "香港理工大学计算机系教授，研究移动安全、程序分析、区块链与 AI 安全。",
+      "desc_en": "Professor in the Department of Computing at Hong Kong Polytechnic University working on mobile security, program analysis, blockchain and AI security.",
+      "affiliation": "香港理工大学计算机系",
+      "affiliation_en": "Department of Computing, Hong Kong Polytechnic University",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "移动安全",
+        "程序分析",
+        "AI 安全"
+      ],
+      "research_en": [
+        "Mobile Security",
+        "Program Analysis",
+        "AI Security"
+      ],
+      "highlights": [
+        "任职于香港理工大学计算机系，主要研究：移动安全、程序分析、AI 安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computing, Hong Kong Polytechnic University; research areas: Mobile Security, Program Analysis, AI Security"
+      ],
+      "tags": [
+        "系统安全",
+        "漏洞",
+        "隐私",
+        "学者"
+      ],
+      "region": "HK",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Yinzhi Cao",
+      "url": "https://yinzhicao.org/",
+      "section": "scholars",
+      "desc": "约翰斯·霍普金斯大学计算机科学助理教授，研究 Web 安全、程序分析与机器学习安全。",
+      "desc_en": "Assistant Professor of Computer Science at Johns Hopkins University working on web security, program analysis and machine learning security.",
+      "affiliation": "约翰斯·霍普金斯大学计算机科学系",
+      "affiliation_en": "Department of Computer Science, Johns Hopkins University",
+      "role": "助理教授",
+      "role_en": "Assistant Professor",
+      "research": [
+        "Web 安全",
+        "程序分析",
+        "机器学习安全"
+      ],
+      "research_en": [
+        "Web Security",
+        "Program Analysis",
+        "ML Security"
+      ],
+      "highlights": [
+        "任职于约翰斯·霍普金斯大学计算机科学系，主要研究：Web 安全、程序分析、机器学习安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, Johns Hopkins University; research areas: Web Security, Program Analysis, ML Security"
+      ],
+      "tags": [
+        "系统安全",
+        "漏洞",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Shiqing Ma",
+      "url": "https://people.cs.umass.edu/~shiqingma/",
+      "section": "scholars",
+      "desc": "马萨诸塞大学阿默斯特分校信息与计算机科学学院助理教授，研究软件安全、机器学习安全与程序分析。",
+      "desc_en": "Assistant Professor at the Manning College of Information and Computer Sciences, UMass Amherst, working on software security, ML security and program analysis.",
+      "affiliation": "马萨诸塞大学阿默斯特分校信息与计算机科学学院",
+      "affiliation_en": "Manning College of Information and Computer Sciences, UMass Amherst",
+      "role": "助理教授",
+      "role_en": "Assistant Professor",
+      "research": [
+        "软件安全",
+        "机器学习安全",
+        "程序分析"
+      ],
+      "research_en": [
+        "Software Security",
+        "ML Security",
+        "Program Analysis"
+      ],
+      "highlights": [
+        "任职于马萨诸塞大学阿默斯特分校信息与计算机科学学院，主要研究：软件安全、机器学习安全、程序分析"
+      ],
+      "highlights_en": [
+        "Affiliated with Manning College of Information and Computer Sciences, UMass Amherst; research areas: Software Security, ML Security, Program Analysis"
+      ],
+      "tags": [
+        "系统安全",
+        "漏洞",
+        "模型安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Aleksandra Korolova",
+      "url": "https://korolova.net/",
+      "section": "scholars",
+      "desc": "普林斯顿大学计算机科学助理教授，研究隐私、算法公平与机器学习。",
+      "desc_en": "Assistant Professor of Computer Science at Princeton University working on privacy, algorithmic fairness and machine learning.",
+      "affiliation": "普林斯顿大学计算机科学系",
+      "affiliation_en": "Department of Computer Science, Princeton University",
+      "role": "助理教授",
+      "role_en": "Assistant Professor",
+      "research": [
+        "隐私",
+        "算法公平",
+        "机器学习"
+      ],
+      "research_en": [
+        "Privacy",
+        "Algorithmic Fairness",
+        "Machine Learning"
+      ],
+      "highlights": [
+        "任职于普林斯顿大学计算机科学系，主要研究：隐私、算法公平、机器学习"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, Princeton University; research areas: Privacy, Algorithmic Fairness, Machine Learning"
+      ],
+      "tags": [
+        "隐私",
+        "AI 治理",
+        "数据安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Roxana Geambasu",
+      "url": "https://www.cs.columbia.edu/~roxana/",
+      "section": "scholars",
+      "desc": "哥伦比亚大学计算机科学副教授，研究隐私、系统与机器学习。",
+      "desc_en": "Associate Professor of Computer Science at Columbia University working on privacy, systems and machine learning.",
+      "affiliation": "哥伦比亚大学计算机科学系",
+      "affiliation_en": "Department of Computer Science, Columbia University",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "research": [
+        "隐私",
+        "系统",
+        "机器学习"
+      ],
+      "research_en": [
+        "Privacy",
+        "Systems",
+        "Machine Learning"
+      ],
+      "highlights": [
+        "任职于哥伦比亚大学计算机科学系，主要研究：隐私、系统、机器学习"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, Columbia University; research areas: Privacy, Systems, Machine Learning"
+      ],
+      "tags": [
+        "隐私",
+        "数据安全",
+        "系统安全",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Lorrie Faith Cranor",
+      "url": "https://lorrie.cranor.org/",
+      "section": "scholars",
+      "desc": "卡内基梅隆大学计算机科学与公共政策教授，研究可用安全、隐私与在线安全。",
+      "desc_en": "Professor of Computer Science and Public Policy at Carnegie Mellon University working on usable security, privacy and online safety.",
+      "affiliation": "卡内基梅隆大学",
+      "affiliation_en": "Carnegie Mellon University",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "可用安全",
+        "隐私",
+        "在线安全"
+      ],
+      "research_en": [
+        "Usable Security",
+        "Privacy",
+        "Online Safety"
+      ],
+      "highlights": [
+        "任职于卡内基梅隆大学，主要研究：可用安全、隐私、在线安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Carnegie Mellon University; research areas: Usable Security, Privacy, Online Safety"
+      ],
+      "tags": [
+        "隐私",
+        "系统安全",
+        "AI 治理",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Blase Ur",
+      "url": "https://www.blaseur.com/",
+      "section": "scholars",
+      "desc": "芝加哥大学计算机科学副教授，研究隐私、安全与可用安全。",
+      "desc_en": "Associate Professor of Computer Science at the University of Chicago working on privacy, security and usable security.",
+      "affiliation": "芝加哥大学计算机科学系",
+      "affiliation_en": "Department of Computer Science, University of Chicago",
+      "role": "副教授",
+      "role_en": "Associate Professor",
+      "research": [
+        "隐私",
+        "安全",
+        "可用安全"
+      ],
+      "research_en": [
+        "Privacy",
+        "Security",
+        "Usable Security"
+      ],
+      "highlights": [
+        "任职于芝加哥大学计算机科学系，主要研究：隐私、安全、可用安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, University of Chicago; research areas: Privacy, Security, Usable Security"
+      ],
+      "tags": [
+        "隐私",
+        "系统安全",
+        "AI 治理",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Xifeng Yan",
+      "url": "https://sites.cs.ucsb.edu/~xyan/",
+      "section": "scholars",
+      "desc": "加州大学圣塔芭芭拉分校计算机科学教授，研究数据挖掘、图学习与 LLM 安全。",
+      "desc_en": "Professor of Computer Science at UC Santa Barbara working on data mining, graph learning and LLM security.",
+      "affiliation": "加州大学圣塔芭芭拉分校计算机科学系",
+      "affiliation_en": "Department of Computer Science, UC Santa Barbara",
+      "role": "教授",
+      "role_en": "Professor",
+      "research": [
+        "数据挖掘",
+        "图学习",
+        "LLM 安全"
+      ],
+      "research_en": [
+        "Data Mining",
+        "Graph Learning",
+        "LLM Security"
+      ],
+      "highlights": [
+        "任职于加州大学圣塔芭芭拉分校计算机科学系，主要研究：数据挖掘、图学习、LLM 安全"
+      ],
+      "highlights_en": [
+        "Affiliated with Department of Computer Science, UC Santa Barbara; research areas: Data Mining, Graph Learning, LLM Security"
+      ],
+      "tags": [
+        "LLM 安全",
+        "模型安全",
+        "威胁分析",
+        "学者"
+      ],
+      "region": "US",
+      "added": "2026-12-17"
+    },
+    {
       "name": "IEEE Transactions on Dependable and Secure Computing (TDSC)",
       "url": "https://www.computer.org/csdl/journal/tq",
       "section": "journals",
@@ -7497,6 +12550,201 @@
       "added": "2026-12-11"
     },
     {
+      "name": "Journal of Computer Security",
+      "url": "https://www.iospress.com/catalog/journals/journal-of-computer-security",
+      "section": "journals",
+      "desc": "IOS Press 出版的计算机安全期刊，覆盖系统安全、密码学、隐私与网络安全。",
+      "desc_en": "IOS Press journal covering computer and system security, cryptography, privacy and network security.",
+      "tags": [
+        "期刊",
+        "系统安全",
+        "隐私"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AI & Society",
+      "url": "https://link.springer.com/journal/146",
+      "section": "journals",
+      "desc": "Springer 出版的人工智能与社会期刊，讨论 AI 的伦理、社会影响与治理。",
+      "desc_en": "Springer journal on artificial intelligence and society, discussing AI ethics, social impact and governance.",
+      "tags": [
+        "期刊",
+        "AI 伦理",
+        "AI 治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Minds and Machines",
+      "url": "https://link.springer.com/journal/11023",
+      "section": "journals",
+      "desc": "Springer 期刊，关注心智、机器与人工智能的哲学、认知与社会问题。",
+      "desc_en": "Springer journal examining philosophical, cognitive and social questions about minds, machines and artificial intelligence.",
+      "tags": [
+        "期刊",
+        "AI 伦理",
+        "AI 治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Ethics and Information Technology",
+      "url": "https://link.springer.com/journal/10676",
+      "section": "journals",
+      "desc": "Springer 出版的信息技术伦理期刊，覆盖 AI 伦理、隐私、安全与数字治理。",
+      "desc_en": "Springer journal on the ethics of information technology, covering AI ethics, privacy, security and digital governance.",
+      "tags": [
+        "期刊",
+        "AI 伦理",
+        "隐私"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "IEEE Transactions on Technology and Society",
+      "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9172071",
+      "section": "journals",
+      "desc": "IEEE 期刊，研究技术与社会互动，涵盖 AI 伦理、治理、政策与社会影响。",
+      "desc_en": "IEEE journal on the interaction of technology and society, including AI ethics, governance, policy and social impact.",
+      "tags": [
+        "期刊",
+        "AI 伦理",
+        "AI 治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Journal of Machine Learning Research",
+      "url": "https://jmlr.org/",
+      "section": "journals",
+      "desc": "开放获取的机器学习研究期刊，发表机器学习理论、方法与安全相关研究。",
+      "desc_en": "An open-access journal of machine learning research publishing theory, methods and safety-related work.",
+      "tags": [
+        "期刊",
+        "机器学习",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Transactions on Machine Learning Research",
+      "url": "https://jmlr.org/tmlr/",
+      "section": "journals",
+      "desc": "开放获取的机器学习研究期刊，覆盖机器学习方法、评测与可信 AI。",
+      "desc_en": "An open-access machine learning journal covering methods, evaluation and trustworthy AI.",
+      "tags": [
+        "期刊",
+        "机器学习",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/natmachintell/",
+      "section": "journals",
+      "desc": "Nature 旗下期刊，发表人工智能、机器学习与机器人方面的研究及评论。",
+      "desc_en": "A Nature journal publishing research and commentary on artificial intelligence, machine learning and robotics.",
+      "tags": [
+        "期刊",
+        "机器学习",
+        "AI 治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Journal of Artificial Intelligence Research",
+      "url": "https://www.jair.org/",
+      "section": "journals",
+      "desc": "开放获取的人工智能研究期刊，覆盖 AI 理论、方法、应用与伦理安全议题。",
+      "desc_en": "An open-access AI research journal covering theory, methods, applications and safety and ethics topics.",
+      "tags": [
+        "期刊",
+        "人工智能",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "IEEE Transactions on Artificial Intelligence",
+      "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9078688",
+      "section": "journals",
+      "desc": "IEEE 人工智能汇刊，发表 AI 理论、方法与应用研究。",
+      "desc_en": "IEEE transactions publishing research on artificial intelligence theory, methods and applications.",
+      "tags": [
+        "期刊",
+        "人工智能",
+        "机器学习"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Artificial Intelligence and Law",
+      "url": "https://link.springer.com/journal/10506",
+      "section": "journals",
+      "desc": "Springer 期刊，研究 AI 与法律的交叉，包括 AI 监管、责任与合规。",
+      "desc_en": "Springer journal on the intersection of AI and law, including AI regulation, liability and compliance.",
+      "tags": [
+        "期刊",
+        "AI 治理",
+        "合规"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Journal of Responsible Technology",
+      "url": "https://www.sciencedirect.com/journal/journal-of-responsible-technology",
+      "section": "journals",
+      "desc": "Elsevier 期刊，关注负责任技术、AI 治理、伦理与社会影响。",
+      "desc_en": "Elsevier journal on responsible technology, AI governance, ethics and social impact.",
+      "tags": [
+        "期刊",
+        "AI 治理",
+        "AI 伦理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ACM Transactions on Intelligent Systems and Technology",
+      "url": "https://dl.acm.org/journal/tist",
+      "section": "journals",
+      "desc": "ACM 期刊，发表智能系统、机器学习与应用技术研究。",
+      "desc_en": "ACM journal publishing research on intelligent systems, machine learning and applied technologies.",
+      "tags": [
+        "期刊",
+        "智能系统",
+        "机器学习"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Artificial Intelligence",
+      "url": "https://www.sciencedirect.com/journal/artificial-intelligence",
+      "section": "journals",
+      "desc": "Elsevier 的老牌人工智能期刊，覆盖 AI 基础理论、方法与系统。",
+      "desc_en": "Elsevier's long-running AI journal covering foundations, methods and systems of artificial intelligence.",
+      "tags": [
+        "期刊",
+        "人工智能",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Computer Law & Security Review",
+      "url": "https://www.sciencedirect.com/journal/computer-law-and-security-review",
+      "section": "journals",
+      "desc": "Elsevier 期刊，研究计算机法律、网络安全政策、数据保护与 AI 监管。",
+      "desc_en": "Elsevier journal on computer law, cybersecurity policy, data protection and AI regulation.",
+      "tags": [
+        "期刊",
+        "合规",
+        "隐私"
+      ],
+      "added": "2026-12-17"
+    },
+    {
       "name": "IEEE Symposium on Security and Privacy (S&P)",
       "url": "https://www.ieee-security.org/TC/SP-Index.html",
       "section": "conferences",
@@ -7885,6 +13133,162 @@
         "网络攻防"
       ],
       "added": "2026-12-11"
+    },
+    {
+      "name": "AAAI Conference on Artificial Intelligence (AAAI)",
+      "url": "https://ojs.aaai.org/index.php/AAAI/",
+      "section": "conferences",
+      "desc": "AAAI 人工智能顶会，覆盖 AI 各方向，近年收录大量安全对齐、评测与可信 AI 工作。",
+      "desc_en": "The AAAI Conference on Artificial Intelligence, covering all areas of AI with growing work on safety alignment, evaluation and trustworthy AI.",
+      "tags": [
+        "会议",
+        "人工智能",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "International Joint Conference on Artificial Intelligence (IJCAI)",
+      "url": "https://www.ijcai.org/",
+      "section": "conferences",
+      "desc": "IJCAI 人工智能顶会，发表 AI 理论、方法与应用研究，包括安全与可信 AI。",
+      "desc_en": "The International Joint Conference on Artificial Intelligence, publishing AI theory, methods and applications including safety and trustworthy AI.",
+      "tags": [
+        "会议",
+        "人工智能",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "url": "https://aclanthology.org/venues/acl/",
+      "section": "conferences",
+      "desc": "ACL 自然语言处理顶会，提示注入、越狱与安全对齐研究的重要发表场所。",
+      "desc_en": "The ACL Annual Meeting, a top NLP venue and a major outlet for prompt injection, jailbreak and safety alignment research.",
+      "tags": [
+        "会议",
+        "自然语言处理",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Conference of the North American Chapter of the ACL (NAACL)",
+      "url": "https://aclanthology.org/venues/naacl/",
+      "section": "conferences",
+      "desc": "NAACL 自然语言处理会议，收录 LLM 安全、评测与对齐相关研究。",
+      "desc_en": "The NAACL conference on natural language processing, publishing LLM security, evaluation and alignment research.",
+      "tags": [
+        "会议",
+        "自然语言处理",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "url": "https://aclanthology.org/venues/emnlp/",
+      "section": "conferences",
+      "desc": "EMNLP 自然语言处理顶会，发表 LLM 安全、红队与安全对齐相关研究。",
+      "desc_en": "The EMNLP conference on natural language processing, publishing LLM security, red-teaming and safety alignment research.",
+      "tags": [
+        "会议",
+        "自然语言处理",
+        "安全对齐"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "url": "https://cvpr.thecvf.com/",
+      "section": "conferences",
+      "desc": "CVPR 计算机视觉顶会，收录对抗样本、多模态安全与视觉越狱研究。",
+      "desc_en": "The IEEE/CVF Conference on Computer Vision and Pattern Recognition, publishing adversarial examples, multimodal safety and visual jailbreak research.",
+      "tags": [
+        "会议",
+        "计算机视觉",
+        "对抗攻击"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "url": "https://kdd.org/",
+      "section": "conferences",
+      "desc": "KDD 数据挖掘顶会，覆盖图学习、异常检测与机器学习安全研究。",
+      "desc_en": "The ACM SIGKDD conference on knowledge discovery and data mining, covering graph learning, anomaly detection and ML security.",
+      "tags": [
+        "会议",
+        "数据挖掘",
+        "威胁分析"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "The Web Conference (WWW)",
+      "url": "https://thewebconf.org/",
+      "section": "conferences",
+      "desc": "WWW 万维网顶会，发表 Web 安全、隐私与 AI 驱动的安全研究。",
+      "desc_en": "The Web Conference, publishing web security, privacy and AI-driven security research.",
+      "tags": [
+        "会议",
+        "Web 安全",
+        "隐私"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Privacy Enhancing Technologies Symposium (PETS)",
+      "url": "https://petsymposium.org/",
+      "section": "conferences",
+      "desc": "PETS 隐私增强技术研讨会，研究差分隐私、隐私保护机器学习与匿名通信。",
+      "desc_en": "The Privacy Enhancing Technologies Symposium, covering differential privacy, privacy-preserving ML and anonymous communication.",
+      "tags": [
+        "会议",
+        "隐私",
+        "隐私计算"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+      "url": "https://facctconference.org/",
+      "section": "conferences",
+      "desc": "FAccT 会议，研究算法公平、问责、透明度与 AI 社会影响。",
+      "desc_en": "The ACM FAccT conference on algorithmic fairness, accountability, transparency and the social impact of AI.",
+      "tags": [
+        "会议",
+        "AI 治理",
+        "AI 伦理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "AAAI/ACM Conference on AI, Ethics, and Society (AIES)",
+      "url": "https://ojs.aaai.org/index.php/AIES/",
+      "section": "conferences",
+      "desc": "AIES 会议，研究人工智能的伦理、社会影响与治理。",
+      "desc_en": "The AAAI/ACM Conference on AI, Ethics, and Society, covering AI ethics, social impact and governance.",
+      "tags": [
+        "会议",
+        "AI 伦理",
+        "AI 治理"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "International Conference on Availability, Reliability and Security (ARES)",
+      "url": "https://www.ares-conference.eu/",
+      "section": "conferences",
+      "desc": "ARES 安全会议，覆盖可用性、可靠性、隐私与网络安全研究。",
+      "desc_en": "The International Conference on Availability, Reliability and Security, covering availability, reliability, privacy and cybersecurity.",
+      "tags": [
+        "会议",
+        "系统安全",
+        "网络攻防"
+      ],
+      "added": "2026-12-17"
     }
   ]
 }
