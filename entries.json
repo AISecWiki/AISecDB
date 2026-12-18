@@ -2,7 +2,7 @@
   "$schema": "./schema.json",
   "name": "AISecDB",
   "description": "AI 安全知识图谱数据集：企业、开源项目、文章与专栏、标准与数据集、学者、期刊与会议，以及它们之间的标签关系。",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "sections": [
     {
       "key": "companies",
@@ -35,6 +35,14 @@
       "color": "#8c6520",
       "desc": "框架、威胁矩阵、评测集 —— 写方案和做检测时绕不开的那几份。",
       "desc_en": "Frameworks, threat matrices and eval sets — the handful you cannot avoid when writing a plan or building detections."
+    },
+    {
+      "key": "cyber-models",
+      "zh": "网络安全专用模型",
+      "en": "Cyber security models",
+      "color": "#7b4b94",
+      "desc": "只做网络安全的大模型：漏洞挖掘、利用验证、威胁情报与攻防推理。厂商受限访问与开源权重都在这里。",
+      "desc_en": "Models built specifically for cybersecurity — vulnerability discovery, exploit validation, threat intelligence and attack/defence reasoning, both vendor-gated and open-weight."
     },
     {
       "key": "scholars",
@@ -1898,20 +1906,6 @@
       ],
       "star": 1191,
       "github": "https://github.com/berylliumsec/nebula",
-      "added": "2026-12-17"
-    },
-    {
-      "name": "SecGPT",
-      "url": "https://github.com/Clouditera/SecGPT",
-      "section": "opensource",
-      "desc": "面向网络安全的开源大模型系列，覆盖漏洞分析、日志与流量研判、异常检测与攻防推理。",
-      "desc_en": "An open cybersecurity-tuned LLM family for vulnerability analysis, log and traffic investigation, anomaly detection and attack/defence reasoning.",
-      "tags": [
-        "模型安全",
-        "威胁分析"
-      ],
-      "star": 3142,
-      "github": "https://github.com/Clouditera/SecGPT",
       "added": "2026-12-17"
     },
     {
@@ -13288,6 +13282,221 @@
         "系统安全",
         "网络攻防"
       ],
+      "added": "2026-12-17"
+    },
+    {
+      "name": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "section": "cyber-models",
+      "desc": "Google DeepMind 的网络安全前沿模型，面向漏洞发现、利用验证、补丁生成、恶意软件逆向与 AI 红队；经 Fairwind Beacon 最高审核层级向关键基础设施、政府与授权安全团队限量开放。",
+      "desc_en": "Google DeepMind's frontier cybersecurity model for vulnerability discovery, exploit validation, patching, malware reverse engineering and AI red teaming, gated behind the Fairwind Beacon tier for critical infrastructure, governments and vetted security teams.",
+      "tags": [
+        "网络安全模型",
+        "漏洞挖掘",
+        "逆向工程",
+        "网络攻防",
+        "模型安全"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "Gemini 3.8 Flash Cyber",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
+      "section": "cyber-models",
+      "desc": "基于 Gemini 3.8 Flash 的网络安全模型，主打漏洞检测与自动打补丁，通过 Fairwind Program 向可信防御者开放。",
+      "desc_en": "A cybersecurity variant of Gemini 3.8 Flash focused on vulnerability detection and automated patching, available to trusted defenders through the Fairwind Program.",
+      "tags": [
+        "网络安全模型",
+        "漏洞挖掘",
+        "代码安全",
+        "漏洞"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "Gemini 3.5 Flash Cyber",
+      "url": "https://deepmind.google/blog/introducing-gemini-3-5-cyber-flash/",
+      "section": "cyber-models",
+      "desc": "基于 Gemini 3.5 Flash 的安全模型，通过 CodeMender 以限量试点方式提供给政府与可信安全伙伴，用于漏洞发现与修复。",
+      "desc_en": "A security-tuned Gemini 3.5 Flash released in a limited pilot through CodeMender for governments and trusted security partners, aimed at vulnerability discovery and remediation.",
+      "tags": [
+        "网络安全模型",
+        "漏洞挖掘",
+        "代码安全"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "Sec-Gemini v1",
+      "url": "https://security.googleblog.com/2025/04/google-launches-sec-gemini-v1-new.html",
+      "section": "cyber-models",
+      "desc": "Google 结合 Gemini 与全球威胁情报、OSV 漏洞库和 Mandiant 数据打造的实验性网络安全模型，面向安全机构与研究者开放申请。",
+      "desc_en": "Google's experimental cybersecurity model combining Gemini with global threat intelligence, the OSV vulnerability database and Mandiant data, open by application to security organisations and researchers.",
+      "tags": [
+        "网络安全模型",
+        "威胁情报",
+        "威胁分析",
+        "漏洞"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "GPT-6 Cyber",
+      "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+      "section": "cyber-models",
+      "desc": "OpenAI 面向攻防场景打造的网络安全专用模型，在漏洞利用、Web 漏洞发现与远程利用上大幅领先前代，初期仅通过 API 与 Codex 向获批的 Daybreak Red 客户开放。",
+      "desc_en": "OpenAI's cybersecurity-specialised model with sharp gains in exploit validation, web vulnerability discovery and remote exploitation, initially limited through API and Codex to approved Daybreak Red customers.",
+      "tags": [
+        "网络安全模型",
+        "漏洞挖掘",
+        "网络攻防",
+        "模型安全"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "GPT-5.6 Cyber",
+      "url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows/",
+      "section": "cyber-models",
+      "desc": "基于 GPT-5.6 Sol 的网络安全模型，通过 Daybreak Red 计划向获批防御者提供，主打高级网络安全任务补全与真实漏洞利用能力。",
+      "desc_en": "A GPT-5.6 Sol-based cybersecurity model offered to vetted defenders under the Daybreak Red programme, focused on advanced cybersecurity task completion and real-world exploit work.",
+      "tags": [
+        "网络安全模型",
+        "漏洞挖掘",
+        "漏洞",
+        "网络攻防"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "GPT-5.5-Cyber",
+      "url": "https://openai.com/index/daybreak-securing-the-world/",
+      "section": "cyber-models",
+      "desc": "OpenAI 通过 Daybreak 计划限量发布给可信防御者的网络安全模型，在 CyberGym、ExploitGym 和 SEC-bench Pro 等安全基准上明显领先通用模型。",
+      "desc_en": "OpenAI's cybersecurity model released in limited numbers to trusted defenders through the Daybreak programme, beating general models on CyberGym, ExploitGym and SEC-bench Pro.",
+      "tags": [
+        "网络安全模型",
+        "漏洞挖掘",
+        "漏洞",
+        "代码安全"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "GPT-5.4-Cyber",
+      "url": "https://openai.com/index/scaling-trusted-access-for-cyber-defense/",
+      "section": "cyber-models",
+      "desc": "基于 GPT-5.4 微调的网络安全许可版本，放宽合法安全工作的拒答边界并支持二进制逆向，只通过 Trusted Access 最高层级向少量机构与研究者开放。",
+      "desc_en": "A cyber-permissive fine-tune of GPT-5.4 with loosened refusals for legitimate security work and binary reverse engineering, limited through the highest Trusted Access tier to a small set of organisations and researchers.",
+      "tags": [
+        "网络安全模型",
+        "漏洞挖掘",
+        "逆向工程",
+        "网络攻防"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "Claude Mythos 5.2",
+      "url": "https://www.anthropic.com/claude/mythos",
+      "section": "cyber-models",
+      "desc": "Anthropic 面向网络安全与生命科学研究的专用模型类，与 Fable 5.2 同底座但采用不同安全防护，需通过 Cyber Verification Program 等审核后才能访问。",
+      "desc_en": "Anthropic's model class for cybersecurity and life-sciences research, sharing Fable 5.2's base with different safeguards and gated behind the Cyber Verification Program and similar reviews.",
+      "tags": [
+        "网络安全模型",
+        "漏洞挖掘",
+        "网络攻防",
+        "生物安全"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "MAI Cyber 2 Flash",
+      "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+      "section": "cyber-models",
+      "desc": "微软在 Ignite 2026 发布的网络安全模型，主打端到端漏洞挖掘与利用验证，百万 token 上下文，初期只用于 MDASH 等微软安全产品，不单独开放 API。",
+      "desc_en": "Microsoft's cybersecurity model announced at Ignite 2026 with end-to-end vulnerability discovery, exploit validation and a 1M-token context, initially used inside Microsoft security products such as MDASH rather than sold as a standalone API.",
+      "tags": [
+        "网络安全模型",
+        "威胁分析",
+        "漏洞挖掘",
+        "威胁情报"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "Foundation-Sec-8B",
+      "url": "https://blogs.cisco.com/security/foundation-sec-cisco-foundation-ai-first-open-source-security-model",
+      "section": "cyber-models",
+      "desc": "Cisco Foundation AI 基于 Llama 3.1 打造的开源网络安全模型，覆盖威胁情报、威胁推理与安全运营任务，开放权重可自部署。",
+      "desc_en": "Cisco Foundation AI's open-weight cybersecurity model built on Llama 3.1 for threat intelligence, threat reasoning and security operations, released for self-hosting.",
+      "tags": [
+        "网络安全模型",
+        "开源",
+        "威胁情报",
+        "代码安全",
+        "模型安全"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "Foundation-Sec-8B-Reasoning",
+      "url": "https://huggingface.co/fdtn-ai/Foundation-Sec-8B-Reasoning",
+      "section": "cyber-models",
+      "desc": "Foundation-Sec-8B 的推理增强版本，以推理链思路处理威胁情报与安全运营问题，已集成到 Cisco XDR。",
+      "desc_en": "The reasoning-tuned variant of Foundation-Sec-8B for threat intelligence and security operations tasks, integrated into Cisco XDR.",
+      "tags": [
+        "网络安全模型",
+        "开源",
+        "威胁情报",
+        "安全推理",
+        "模型安全"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "WhiteRabbitNeo",
+      "url": "https://huggingface.co/WhiteRabbitNeo",
+      "section": "cyber-models",
+      "desc": "面向攻防两用的开源网络安全模型系列，覆盖 7B 到 70B 多个规模，供安全测试、漏洞分析和红队演练自部署使用。",
+      "desc_en": "An open-weight cybersecurity model family spanning 7B to 70B sizes for both offensive and defensive work such as security testing, vulnerability analysis and red-team exercises.",
+      "tags": [
+        "网络安全模型",
+        "开源",
+        "网络攻防",
+        "漏洞",
+        "逆向工程"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "Trend Cybertron",
+      "url": "https://www.trendmicro.com/en_us/research/25/c/cybertron-ai-security.html",
+      "section": "cyber-models",
+      "desc": "趋势科技的网络安全模型与数据集系列，基于 Llama 3.1 在安全语料上继续预训练，面向威胁分析、风险评估与安全运营，配套开放模型与数据集。",
+      "desc_en": "Trend Micro's cybersecurity LLM and dataset family, continuing pre-training on security corpora from Llama 3.1 for threat analysis, risk assessment and security operations, with models and datasets released openly.",
+      "tags": [
+        "网络安全模型",
+        "开源",
+        "威胁情报",
+        "威胁分析"
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "name": "SecGPT",
+      "url": "https://github.com/Clouditera/SecGPT",
+      "section": "cyber-models",
+      "desc": "面向网络安全的开源大模型系列，覆盖漏洞分析、日志与流量研判、异常检测与攻防推理。",
+      "desc_en": "An open cybersecurity-tuned LLM family for vulnerability analysis, log and traffic investigation, anomaly detection and attack/defence reasoning.",
+      "tags": [
+        "网络安全模型",
+        "开源",
+        "模型安全",
+        "威胁分析"
+      ],
+      "star": 3142,
+      "github": "https://github.com/Clouditera/SecGPT",
       "added": "2026-12-17"
     }
   ]
